@@ -1,0 +1,388 @@
+/* Core colours are inherited by forms, menus, charts and the tool guide. */
+.public,
+.onboarding {
+  --paper: #f5f5ff;
+  --ink: #282651;
+  --green: #5940ca;
+  --gold: #ff855e;
+  --line: #d8d8f2;
+  --body: #545574;
+  --surface: white;
+  --focus: #f88432;
+  color: var(--ink);
+}
+.shell.explorers,
+.avatar.explorers {
+  --hue: #7946db;
+  --green: #6933c2;
+  --paper: #dfd2ff;
+  --ink: #36235b;
+  --pop: #ffcf46;
+  --chart-alt: #ec7399;
+  --surface: #fffcff;
+  --radius: 25px;
+}
+.shell {
+  --body: color-mix(in srgb, var(--ink) 78%, #848397);
+  --line: color-mix(in srgb, var(--hue) 23%, white);
+  --tint: color-mix(in srgb, var(--hue) 10%, white);
+  --surface: white;
+  --focus: var(--ink);
+}
+.shell.explorers {
+  color: var(--ink);
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--hue) 24%, var(--paper)),
+    var(--paper) 47%,
+    color-mix(in srgb, var(--paper) 63%, white)
+  );
+}
+:is(.public, .onboarding, .shell) .btn:not(.secondary):hover {
+  background: color-mix(in srgb, var(--green) 76%, black);
+}
+:is(.onboarding, .shell)
+  :is(.btn.secondary, .chip, .icon, .record):is(a, button):hover {
+  background: color-mix(in srgb, var(--green) 12%, white);
+}
+:is(.public, .onboarding, .shell) :is(.kicker, .text-button),
+.shell .record > i:first-child {
+  color: var(--green);
+}
+:is(.onboarding, .shell)
+  :is(input:not([type="range"], [type="checkbox"]), textarea, select) {
+  background: white;
+  border-color: color-mix(in srgb, var(--green) 34%, white);
+}
+:is(.onboarding, .shell) :is(.selected, .choice.selected, .chip.selected) {
+  background: color-mix(in srgb, var(--green) 12%, white);
+  border-color: var(--green);
+  color: var(--green);
+}
+:is(.onboarding, .shell) .choice:not(.selected) {
+  background: white;
+}
+:is(.onboarding, .shell) progress::-webkit-progress-bar {
+  background: color-mix(in srgb, var(--green) 11%, white);
+}
+:is(.onboarding, .shell) progress::-webkit-progress-value {
+  background: var(--hue, var(--green));
+}
+:is(.onboarding, .shell) progress::-moz-progress-bar {
+  background: var(--hue, var(--green));
+}
+:is(.public, .onboarding, .shell) .bookmark-logo {
+  background: var(--green);
+}
+:is(.public, .onboarding, .shell) .bookmark-logo b:first-child {
+  background: var(--pop, #ffd659);
+}
+:is(.public, .onboarding, .shell) .brand > span:last-child {
+  background: var(--pop, #ffda69);
+  border: 0;
+  color: var(--ink);
+}
+.avatar.explorers {
+  background: var(--hue);
+  color: white;
+}
+:is(.onboarding, .shell) dialog {
+  background: var(--surface);
+  box-shadow: 0 24px 80px #17103145;
+}
+dialog::backdrop {
+  background: #221e4a65;
+  backdrop-filter: blur(4px);
+}
+.demo-list button:hover {
+  background: color-mix(in srgb, var(--green) 6%, white);
+}
+.shell .panel,
+.shell .metric {
+  box-shadow: 0 5px 12px color-mix(in srgb, var(--ink) 5%, transparent);
+  border-color: #ffffff9e;
+}
+.shell .panel .panel {
+  border-color: var(--line);
+}
+.shell .panel h2 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.shell
+  :is(
+    .empty,
+    .user-msg,
+    .mic,
+    .subject-symbol,
+    .formula,
+    .feedback,
+    .report-title,
+    .result-banner,
+    .status,
+    .timer,
+    .option-letter,
+    .dropzone,
+    .flashcard
+  ) {
+  background: var(--tint);
+  border-color: var(--line);
+}
+.shell :is(.answer-msg, .flashcard.flipped) {
+  background: var(--paper);
+}
+.shell :is(.subject-symbol, .timer, .status) {
+  color: var(--green);
+  font-weight: 700;
+}
+.shell .bar-chart {
+  max-width: 100%;
+}
+.shell .metric strong {
+  color: var(--green);
+  font-weight: 700;
+}
+.shell .metric {
+  border-radius: var(--radius);
+}
+.shell .workspace-main h1 {
+  overflow-wrap: anywhere;
+}
+.shell .stack > h1 {
+  margin-top: 5px;
+}
+.shell .page-guide {
+  display: flex;
+  gap: 8px 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.shell .crumb {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 700;
+}
+.shell .crumb a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.shell .page-guide p {
+  font-size: 14px;
+  color: var(--ink);
+}
+.shell .sidebar {
+  width: var(--nav);
+  border: 0;
+  gap: 10px;
+  background: linear-gradient(165deg, var(--hue), var(--green));
+  color: white;
+}
+.shell .sidebar .brand {
+  margin-bottom: 10px;
+}
+.shell .sidebar .bookmark-logo {
+  background: #ffffff29;
+}
+.shell .sidebar nav {
+  gap: 16px;
+}
+.shell .appbar .icon[aria-label="Open navigation"] {
+  display: none;
+}
+.shell .appbar .sidebar-toggle {
+  display: inline-flex;
+}
+@media (max-width: 760px) {
+  .shell .appbar .icon[aria-label="Open navigation"] {
+    display: inline-flex;
+  }
+  .shell .appbar .sidebar-toggle {
+    display: none;
+  }
+}
+.shell .side-label {
+  color: #ffffffce;
+  margin: 6px 11px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+}
+.shell .sidebar nav a {
+  font-weight: 500;
+  min-height: 44px;
+  border-radius: min(var(--radius), 12px);
+  line-height: 1.35;
+}
+.shell .sidebar nav a:hover,
+.shell .sidebar > button:hover {
+  background: #ffffff24;
+}
+.shell .sidebar nav .current {
+  background: white;
+  color: var(--green);
+  font-weight: 700;
+}
+.shell .sidebar :focus-visible {
+  outline-color: var(--pop);
+  outline-offset: -3px;
+}
+.shell .sidebar .guide-button {
+  background: #ffffff1a;
+  border: 1px solid #ffffff5c;
+  font-weight: 700;
+}
+.shell .sidebar > button i {
+  font-size: 18px;
+}
+.shell.compact .sidebar > button {
+  gap: 0;
+  justify-content: center;
+  padding-inline: 0;
+}
+.shell .appbar {
+  background: var(--surface);
+  border: 0;
+  gap: 8px;
+}
+.shell .appbar .icon {
+  background: var(--tint);
+  color: var(--green);
+}
+.shell .appbar .notice-control b {
+  background: #ff673a;
+}
+.shell .appbar .workspace-name {
+  letter-spacing: -0.025em;
+  font-size: clamp(15px, 1.4vw, 21px);
+  line-height: 1.15;
+}
+.shell .profile-button > span:last-child {
+  max-width: 146px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.guide-trigger {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 9px 14px;
+  background: var(--tint);
+  color: var(--green);
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  min-height: 42px;
+}
+.guide-trigger:hover {
+  background: var(--paper);
+}
+.shell .bottom-nav {
+  background: var(--surface);
+  box-shadow: 0 -3px 10px #23134e0a;
+}
+.shell .bottom-nav .current {
+  background: var(--hue);
+  color: white;
+  font-weight: 700;
+}
+.shell dialog:has(.tool-guide) {
+  width: min(750px, 94vw);
+}
+.tool-guide label {
+  margin-top: 14px;
+}
+.tool-guide h3 {
+  font-size: 17px;
+  color: var(--green);
+  margin-top: 20px;
+}
+.tool-guide .drawer-links {
+  gap: 8px;
+  margin-block: 9px 16px;
+}
+.tool-guide .drawer-links a {
+  align-items: flex-start;
+  border: 1px solid var(--line);
+  font-weight: 700;
+  padding: 13px;
+  border-radius: 12px;
+}
+.tool-guide .drawer-links a > i {
+  color: var(--green);
+  font-size: 18px;
+}
+.tool-guide .drawer-links small {
+  font-weight: 400;
+  line-height: 1.35;
+  margin-top: 2px;
+}
+.tool-guide .drawer-links :is(a:hover, .current) {
+  background: var(--tint);
+  color: var(--green);
+  border-color: var(--green);
+}
+@media (max-width: 1050px) {
+  .shell .sidebar .brand {
+    font-size: 20px;
+    gap: 4px;
+    margin-left: 4px;
+  }
+  .shell .sidebar nav a {
+    font-size: 13px;
+    padding-inline: 8px;
+    gap: 8px;
+  }
+  .shell .appbar .profile-button > span:last-child {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  .shell .guide-trigger {
+    display: none;
+  }
+  .shell.explorers .appbar .icon[aria-label="Open navigation"] {
+    display: inline-flex;
+  }
+}
+@media (max-width: 760px) {
+  .shell .appbar {
+    background: var(--hue);
+    color: white;
+  }
+  .shell .appbar .icon {
+    background: #ffffff21;
+    color: white;
+  }
+  .shell .appbar .avatar {
+    background: var(--pop);
+    color: var(--ink);
+  }
+  .shell .appbar .row {
+    flex-wrap: nowrap;
+  }
+  .shell .appbar .brand > span:last-child {
+    display: none;
+  }
+  .shell .appbar .bookmark-logo {
+    background: #ffffff21;
+  }
+  .shell .page-guide {
+    margin-bottom: 12px;
+    gap: 3px;
+  }
+  .shell .page-guide p {
+    font-size: 13px;
+  }
+  .shell .workspace-main {
+    padding-inline: 4%;
+  }
+}
+@media print {
+  .shell .page-guide {
+    display: none;
+  }
+  .shell.explorers {
+    background: white;
+  }
+}

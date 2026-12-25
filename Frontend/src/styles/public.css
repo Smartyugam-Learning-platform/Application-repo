@@ -1,0 +1,225 @@
+.nav-wrap {
+  min-height: 77px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 25px;
+  letter-spacing: -1.25px;
+  line-height: 1;
+}
+.brand > span:last-child {
+  font-size: 11px;
+  background: #e6ecdc;
+  border: 1px solid #d6dfcd;
+  border-radius: 5px;
+  padding: 4px 5px;
+  letter-spacing: 0;
+  align-self: flex-start;
+  margin-top: 3px;
+}
+.bookmark-logo {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 37px;
+  border-radius: 10px;
+  background: #2e6049;
+  transform: rotate(-5deg);
+  margin-right: 3px;
+}
+.bookmark-logo b {
+  display: block;
+  width: 10px;
+  height: 17px;
+  background: #d2e6a4;
+  border-radius: 1px 3px 1px 2px;
+  transform: skewY(15deg);
+}
+.bookmark-logo b + b {
+  transform: skewY(-16deg);
+  background: #fff3ce;
+}
+@keyframes islandFloat {
+  50% {
+    transform: translateY(-7px);
+  }
+}
+.onboard-grid aside h2 {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 500;
+}
+.onboarding {
+  min-height: 100dvh;
+  background: linear-gradient(142deg, #5036b0, #405fbd 67%, #188194);
+  padding-bottom: 1px;
+}
+.onboard-grid {
+  width: min(1030px, 90%);
+  margin: 4vh auto 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+.onboard-grid aside {
+  text-align: center;
+}
+.onboard-grid aside h2 {
+  font-size: 32px;
+}
+.onboard-form {
+  padding: 34px;
+}
+.google-auth {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  gap: 8px;
+  text-align: center;
+}
+.google-button-host,
+.google-fallback {
+  width: min(100%, 400px);
+  min-height: 40px;
+}
+.google-fallback,
+.google-connected {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 9px 12px;
+  background: white;
+  color: #1f1f1f;
+  border: 1px solid #747775;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.google-fallback:disabled {
+  opacity: 1;
+  cursor: not-allowed;
+  border-color: #c4c7c5;
+}
+.google-connected {
+  flex-wrap: wrap;
+  border-color: var(--line);
+}
+.google-connected .text-button {
+  margin-left: auto;
+}
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  color: var(--body);
+  font-size: 14px;
+}
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.onboard-form h1 {
+  font:
+    500 38px/1.1 Fraunces,
+    serif;
+  letter-spacing: -0.04em;
+}
+.onboard-form > .choice {
+  margin-top: 9px;
+}
+.onboard-form .actions .btn:last-child {
+  flex: 1;
+}
+@media (max-width: 760px) {
+  .nav-wrap {
+    min-height: 65px;
+    gap: 10px;
+  }
+  .brand {
+    font-size: 22px;
+    gap: 6px;
+  }
+  .bookmark-logo {
+    width: 31px;
+    height: 33px;
+  }
+  .onboard-grid {
+    grid-template-columns: 1fr;
+    margin-top: 14px;
+    gap: 0;
+  }
+  .onboard-grid aside {
+    display: none;
+  }
+  .onboard-form {
+    padding: 22px;
+  }
+  .onboard-form h1 {
+    font-size: 33px;
+  }
+  .kicker {
+    font-size: 9px;
+  }
+}
+.onboarding header,
+.onboard-grid aside {
+  color: white;
+}
+.onboarding .onboard-grid aside .art {
+  filter: saturate(1.4);
+  animation: islandFloat 8s ease-in-out infinite;
+}
+.onboard-form {
+  box-shadow: 0 14px 30px #2a218731;
+}
+.onboard-form .choice small {
+  font-size: 12px;
+}
+
+.onboarding .onboard-form {
+  min-width: 0;
+  max-width: 100%;
+}
+.onboarding .onboard-form label {
+  display: grid;
+  gap: 8px;
+}
+.onboard-form p {
+  font-size: 15px;
+}
+.onboard-form [role="alert"] {
+  color: #8c2d27;
+}
+.onboarding .nav-wrap > a:last-child {
+  font-weight: 600;
+}
+.onboarding .back-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 600;
+}
+.onboarding .back-home:hover {
+  text-decoration: underline;
+}
+@media (max-width: 480px) {
+  .onboarding .nav-wrap .brand {
+    font-size: 18px;
+  }
+}
