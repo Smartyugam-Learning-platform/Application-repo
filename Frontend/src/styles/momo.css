@@ -1,0 +1,656 @@
+/* Sizes are relative to the character box so every joint scales with the figure. */
+.momo {
+  position: relative;
+  display: block;
+  isolation: isolate;
+  aspect-ratio: 1.07;
+  container-type: inline-size;
+  --purple: #bda2e3;
+  --edge: #8973ae;
+  --ear: #f0b876;
+}
+.momo span,
+.momo i,
+.momo b {
+  position: absolute;
+  display: block;
+  box-sizing: border-box;
+}
+.m-shadow {
+  left: 19%;
+  top: 89%;
+  width: 66%;
+  height: 7%;
+  border-radius: 50%;
+  background: #45684332;
+  animation: m-shadow 3.7s ease-in-out infinite;
+}
+.m-rig {
+  inset: 2% 3% 5%;
+  transform-origin: 50% 91%;
+  animation: m-breathe 3.7s ease-in-out infinite;
+}
+.m-torso {
+  left: 30%;
+  top: 52%;
+  width: 43%;
+  height: 39%;
+  border-radius: 45% 48% 38% 38%;
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at 38% 30%,
+    #e4c8ef,
+    #baa1d7 65%,
+    #927db2
+  );
+  border: 1px solid #9076ac65;
+}
+.m-belly {
+  inset: 22% 17% 10%;
+  background: #e3c9ed;
+  border-radius: 49%;
+  opacity: 0.7;
+}
+.m-strap {
+  left: 48%;
+  top: -24%;
+  height: 148%;
+  width: 10%;
+  transform: rotate(39deg);
+  background: #b17841;
+  border-inline: 1px solid #9b683956;
+}
+.m-pocket {
+  left: 3%;
+  bottom: 7%;
+  height: 33%;
+  width: 48%;
+  background: linear-gradient(#dfae67 0 48%, #c5904e 48%);
+  border: 1px solid #9d6e3d;
+  border-radius: 18% 18% 24% 24%;
+  transform: rotate(-7deg);
+}
+.m-pocket:after {
+  content: "";
+  position: absolute;
+  inset: 43% 39% 25%;
+  border-radius: 2px;
+  background: #fff1bb;
+}
+.m-leg {
+  height: 21%;
+  width: 16%;
+  top: 76%;
+  border-radius: 45% 46% 32% 32%;
+  background: linear-gradient(90deg, #ac90c8, #c9aada 50%, #af91c8);
+  border-bottom: 2px solid #967fae;
+  transform-origin: 50% 5%;
+}
+.m-near {
+  left: 32%;
+}
+.m-far {
+  left: 55%;
+}
+.m-leg i {
+  left: 12%;
+  bottom: 0;
+  width: 70%;
+  height: 23%;
+  background:
+    radial-gradient(ellipse at 23% 100%, #ecd8ec 23%, transparent 26%),
+    radial-gradient(ellipse at 70% 100%, #e9d1e8 23%, transparent 26%);
+}
+.m-tail {
+  left: 17%;
+  top: 68%;
+  width: 22%;
+  height: 12%;
+  border: 1.8cqw solid #ab8dc4;
+  border-top: 0;
+  border-right: 0;
+  border-radius: 0 0 40% 72%;
+  transform-origin: 100% 75%;
+  animation: m-tail 4.5s ease-in-out infinite;
+}
+.m-tail b {
+  left: -28%;
+  top: -40%;
+  width: 49%;
+  height: 57%;
+  background: #9b79b8;
+  border-radius: 80% 10% 68% 30%;
+  transform: rotate(20deg);
+}
+.m-arm {
+  width: 13%;
+  height: 27%;
+  top: 61%;
+  border-radius: 48%;
+  transform-origin: 50% 10%;
+  background: linear-gradient(90deg, #aa8dc6, #ceb0df 70%, #bd9cd3);
+  box-shadow: inset 0 -1px 1px #826d9f50;
+}
+.m-arm-left {
+  left: 27%;
+  transform: rotate(23deg);
+  animation: m-idle-arm-l 3.7s ease-in-out infinite;
+}
+.m-arm-right {
+  left: 63%;
+  transform: rotate(-23deg);
+  animation: m-idle-arm-r 3.7s ease-in-out infinite;
+}
+.m-hand {
+  left: -4%;
+  bottom: -1%;
+  width: 108%;
+  height: 47%;
+  border-radius: 45% 47% 50% 50%;
+  background: linear-gradient(120deg, #d0afe0, #af90c6);
+  box-shadow: inset 0 -1px 0 #9177aa70;
+  transform-origin: 50% 10%;
+}
+.m-hand:before {
+  content: "";
+  position: absolute;
+  width: 38%;
+  height: 52%;
+  border-radius: 55%;
+  background: #c8a6d7;
+  left: -12%;
+  top: 13%;
+}
+.m-hand::after {
+  content: "";
+  position: absolute;
+  width: 66%;
+  height: 25%;
+  left: 17%;
+  bottom: 8%;
+  background:
+    radial-gradient(ellipse at 17% 100%, #ead4eb 19%, transparent 22%),
+    radial-gradient(ellipse at 53% 100%, #ead4eb 20%, transparent 23%),
+    radial-gradient(ellipse at 87% 100%, #ead4eb 17%, transparent 20%);
+}
+.momo:is([data-mood="greeting"], [data-mood="celebrating"]) .m-arm-right {
+  z-index: 1;
+}
+.momo[data-mood="speaking"] .m-brow {
+  animation: m-raise 1.7s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-eye b {
+  animation: m-glance 3.2s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-pocket {
+  animation: m-satchel 1.35s ease-in-out infinite;
+}
+@keyframes m-raise {
+  38%,
+  56% {
+    translate: 0 -28%;
+  }
+}
+@keyframes m-glance {
+  20%,
+  70% {
+    translate: -17% 2%;
+  }
+}
+@keyframes m-satchel {
+  50% {
+    transform: rotate(2deg) translateY(-6%);
+  }
+}
+.m-scarf {
+  left: 36%;
+  top: 56%;
+  width: 30%;
+  height: 8%;
+  background: #35958a;
+  border-radius: 40% 39% 50% 50%;
+  transform: rotate(3deg);
+  box-shadow: inset 0 -2px 0 #25776f;
+}
+.m-scarf i {
+  right: 0;
+  top: 65%;
+  width: 28%;
+  height: 154%;
+  background: #54aea0;
+  clip-path: polygon(0 0, 60% 4%, 100% 70%, 41% 100%);
+}
+.m-head {
+  left: 8%;
+  top: 6%;
+  width: 85%;
+  height: 57%;
+  transform-origin: 50% 85%;
+  animation: m-head-idle 4.3s ease-in-out infinite;
+}
+.m-face {
+  left: 20%;
+  top: 10%;
+  width: 61%;
+  height: 94%;
+  border-radius: 44% 47% 47% 44%;
+  background: radial-gradient(
+    ellipse at 40% 22%,
+    #e5c9f0 2%,
+    #c6a5dd 61%,
+    #ae8fc8 99%
+  );
+  box-shadow: inset -0.9cqw -0.8cqw 0 #8b72a620;
+}
+.m-ear {
+  top: 27%;
+  height: 68%;
+  width: 32%;
+  background: linear-gradient(140deg, #cfb0e3, #af90cb 75%);
+  border: 1px solid #9b80b546;
+  box-shadow: inset 0 -1cqw 0 #9677b027;
+}
+.m-ear i {
+  inset: 14% 14% 16%;
+  border-radius: inherit;
+  background: radial-gradient(
+    ellipse at 62% 69%,
+    #fbd69f,
+    #e9b17d 77%,
+    #d89872
+  );
+}
+.m-ear-left {
+  left: 1%;
+  border-radius: 53% 45% 42% 50%;
+  transform-origin: 90% 43%;
+  animation: m-ear-l 5.1s ease-in-out infinite;
+}
+.m-ear-right {
+  right: 0;
+  border-radius: 45% 55% 50% 42%;
+  transform-origin: 10% 42%;
+  animation: m-ear-r 4.7s ease-in-out infinite;
+}
+.m-cheek {
+  top: 67%;
+  height: 10%;
+  width: 17%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #e99db2 5%, #dba9c5 70%, transparent);
+}
+.m-cheek-left {
+  left: 8%;
+}
+.m-cheek-right {
+  right: 7%;
+}
+.m-brow {
+  top: 26%;
+  height: 6%;
+  width: 16%;
+  border-radius: 70%;
+  background: #775c90;
+}
+.m-brow-left {
+  left: 19%;
+  transform: rotate(-10deg);
+}
+.m-brow-right {
+  right: 17%;
+  transform: rotate(12deg);
+}
+.m-eye {
+  top: 36%;
+  width: 21%;
+  height: 28%;
+  border-radius: 49%;
+  background: #fffdf9;
+  box-shadow: inset 0 0.8cqw 0 #9878ad88;
+  overflow: hidden;
+  animation: m-blink 5.3s infinite;
+  transform-origin: 50% 53%;
+}
+.m-eye-left {
+  left: 17%;
+}
+.m-eye-right {
+  right: 15%;
+}
+.m-eye b {
+  left: 29%;
+  top: 18%;
+  width: 63%;
+  height: 76%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 65% 23%, white 0 13%, transparent 15%),
+    radial-gradient(circle at 27% 69%, #e5def1 0 6%, transparent 7%),
+    radial-gradient(ellipse at 50% 50%, #392e49 50%, #695274 53%, #554164 90%);
+}
+.m-mouth {
+  left: 30%;
+  top: 73%;
+  width: 26%;
+  height: 10%;
+  border-radius: 10% 20% 70% 70%;
+  transform: rotate(7deg);
+  background: #6b4560;
+  overflow: hidden;
+  transform-origin: 50% 5%;
+}
+.m-mouth b {
+  width: 73%;
+  height: 53%;
+  left: 17%;
+  bottom: -13%;
+  border-radius: 70%;
+  background: #ed9aac;
+}
+.m-trunk {
+  left: 47%;
+  top: 54%;
+  height: 57%;
+  width: 24%;
+  border-radius: 50% 40% 55% 68%;
+  background: linear-gradient(90deg, #d5b5e6, #c7a6db 55%, #b292c8);
+  transform-origin: 47% 9%;
+  transform: rotate(-10deg);
+  animation: m-trunk-idle 3.9s ease-in-out infinite;
+}
+.m-trunk:before {
+  content: "";
+  position: absolute;
+  inset: 31% 24% 57% 10%;
+  border-bottom: 1px solid #a086b7;
+  border-radius: 45%;
+}
+.m-trunk b {
+  left: 24%;
+  bottom: -1%;
+  width: 121%;
+  height: 35%;
+  border-radius: 18% 56% 60% 70%;
+  background: linear-gradient(170deg, #c8a6dc, #b090c7);
+  transform: rotate(-19deg);
+}
+.m-trunk b:after {
+  content: "";
+  position: absolute;
+  right: 8%;
+  top: 20%;
+  width: 26%;
+  height: 26%;
+  border-radius: 50%;
+  background: #967aa9;
+}
+.m-hat {
+  left: 27%;
+  top: -4%;
+  width: 43%;
+  height: 30%;
+  border-radius: 46% 47% 22% 24%;
+  background: linear-gradient(110deg, #f8dc91, #e5bd71 68%, #d5a65a);
+  transform: rotate(-8deg);
+  box-shadow: inset 0 -1.6cqw 0 #b68647;
+}
+.m-hat:before {
+  content: "";
+  position: absolute;
+  left: -19%;
+  bottom: -10%;
+  width: 139%;
+  height: 26%;
+  border-radius: 50%;
+  background: linear-gradient(#f8df9c, #cba362);
+  box-shadow: 0 1px 1px #8b704264;
+}
+.m-hat i {
+  height: 64%;
+  width: 29%;
+  background: #5b9d77;
+  right: 1%;
+  top: -13%;
+  border-radius: 95% 0 90% 8%;
+  transform: rotate(18deg);
+}
+@keyframes m-breathe {
+  50% {
+    transform: translateY(-1.6%) rotate(-0.8deg) scale(1.012, 1.018);
+  }
+}
+@keyframes m-shadow {
+  50% {
+    transform: scaleX(0.93);
+    opacity: 0.8;
+  }
+}
+@keyframes m-head-idle {
+  50% {
+    transform: rotate(2.5deg) translateY(-0.7%);
+  }
+}
+@keyframes m-ear-l {
+  45%,
+  63% {
+    transform: rotate(-5deg);
+  }
+  54% {
+    transform: rotate(4deg);
+  }
+}
+@keyframes m-ear-r {
+  44%,
+  61% {
+    transform: rotate(6deg);
+  }
+  53% {
+    transform: rotate(-3deg);
+  }
+}
+@keyframes m-tail {
+  50% {
+    transform: rotate(15deg);
+  }
+}
+@keyframes m-blink {
+  0%,
+  38%,
+  42%,
+  92%,
+  96%,
+  100% {
+    transform: scaleY(1);
+  }
+  40%,
+  94% {
+    transform: scaleY(0.09);
+  }
+}
+@keyframes m-idle-arm-l {
+  50% {
+    transform: rotate(31deg);
+  }
+}
+@keyframes m-idle-arm-r {
+  50% {
+    transform: rotate(-31deg);
+  }
+}
+@keyframes m-trunk-idle {
+  50% {
+    transform: rotate(-4deg);
+  }
+}
+.momo[data-mood="speaking"] .m-rig {
+  animation: m-talk-body 1.35s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-head {
+  animation: m-talk-head 0.91s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-arm-left {
+  animation: m-talk-left 1.6s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-arm-right {
+  animation: m-talk-right 1.9s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-hand {
+  animation: m-hand 0.66s ease-in-out infinite alternate;
+}
+.momo[data-mood="speaking"] .m-mouth {
+  animation: m-words 0.38s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-trunk {
+  animation: m-talk-trunk 1.2s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-ear-left,
+.momo[data-mood="listening"] .m-ear-left {
+  animation: m-ear-l 1.7s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-ear-right,
+.momo[data-mood="listening"] .m-ear-right {
+  animation: m-ear-r 1.8s ease-in-out infinite;
+}
+.momo[data-mood="speaking"] .m-far {
+  animation: m-foot 0.9s ease-in-out infinite alternate;
+}
+.momo[data-mood="greeting"] .m-arm-right,
+.momo[data-mood="celebrating"] .m-arm-right {
+  animation: m-wave 0.72s ease-in-out infinite alternate;
+}
+.momo[data-mood="greeting"] .m-head,
+.momo[data-mood="encouraging"] .m-head {
+  animation: m-talk-head 1.1s ease-in-out infinite;
+}
+.momo[data-mood="greeting"] .m-trunk,
+.momo[data-mood="happy"] .m-trunk {
+  animation: m-talk-trunk 1.2s ease-in-out infinite;
+}
+.momo[data-mood="walking"] .m-rig,
+.momo[data-mood="celebrating"] .m-rig,
+.momo[data-mood="happy"] .m-rig {
+  animation: m-hop 0.52s ease-in-out infinite alternate;
+}
+.momo[data-mood="walking"] .m-near,
+.momo[data-mood="walking"] .m-arm-right {
+  animation: m-step 0.32s ease-in-out infinite alternate;
+}
+.momo[data-mood="walking"] .m-far,
+.momo[data-mood="walking"] .m-arm-left {
+  animation: m-step 0.32s ease-in-out infinite alternate-reverse;
+}
+.momo[data-mood="listening"] .m-head {
+  animation: none;
+  transform: rotate(7deg);
+}
+.momo[data-mood="thinking"] .m-eye b {
+  top: 6%;
+  left: 12%;
+}
+.momo[data-mood="thinking"] .m-head {
+  animation: none;
+  transform: rotate(-7deg);
+}
+.momo[data-mood="resting"] .m-eye {
+  animation: none;
+  transform: scaleY(0.12);
+}
+@keyframes m-wave {
+  0% {
+    transform: rotate(-79deg);
+  }
+  100% {
+    transform: rotate(-120deg);
+  }
+}
+@keyframes m-hop {
+  to {
+    transform: translateY(-6%) rotate(-3deg);
+  }
+}
+@keyframes m-step {
+  from {
+    transform: rotate(-18deg);
+  }
+  to {
+    transform: rotate(18deg);
+  }
+}
+@keyframes m-talk-body {
+  0%,
+  100% {
+    transform: translate(-0.8%, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate(1%, -2.8%) rotate(2deg);
+  }
+}
+@keyframes m-talk-head {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(4deg) translateY(2.3%);
+  }
+}
+@keyframes m-talk-left {
+  0%,
+  100% {
+    transform: rotate(25deg);
+  }
+  48% {
+    transform: rotate(80deg);
+  }
+}
+@keyframes m-talk-right {
+  0%,
+  100% {
+    transform: rotate(-78deg);
+  }
+  54% {
+    transform: rotate(-28deg);
+  }
+}
+@keyframes m-hand {
+  to {
+    transform: rotate(15deg);
+  }
+}
+@keyframes m-foot {
+  to {
+    transform: translateY(-4%) rotate(-9deg);
+  }
+}
+@keyframes m-words {
+  0%,
+  100% {
+    transform: rotate(6deg) scale(0.9, 0.5);
+  }
+  38% {
+    transform: rotate(6deg) scale(0.95, 1.6);
+  }
+  70% {
+    transform: rotate(5deg) scale(1, 0.92);
+  }
+}
+@keyframes m-talk-trunk {
+  0%,
+  100% {
+    transform: rotate(-15deg);
+  }
+  47% {
+    transform: rotate(-33deg) translateY(-2%);
+  }
+}
+.momo[data-paused="true"] * {
+  animation-play-state: paused !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .momo * {
+    animation: none !important;
+  }
+}
+.reduce-motion .momo * {
+  animation: none !important;
+}

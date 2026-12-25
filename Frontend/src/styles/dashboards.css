@@ -1,0 +1,321 @@
+.shell.explorers .workspace-main {
+  max-width: 1500px;
+}
+/* Let the animated garden fill the whole workspace below the app bar. */
+.shell.explorers .workspace:has(.village) {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100dvh;
+}
+.shell.explorers .workspace-main:has(> .village) {
+  container: village / inline-size;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  max-width: none;
+  padding: 0 0 24px;
+}
+.shell.explorers .workspace-main:has(> .village) .page-guide {
+  width: min(100%, 1640px);
+  margin: 0 auto;
+  padding: 16px 4% 0;
+}
+.shell.explorers .garden-backdrop {
+  background: linear-gradient(
+    175deg,
+    #68ccff,
+    #a1e1ff 44%,
+    #caecce 79%,
+    #a0de70
+  );
+}
+.shell.explorers .garden-sun {
+  background: #ffdf5c;
+}
+.village .garden-sun {
+  top: max(142px, 17%);
+}
+.village .cloud-first {
+  top: 30%;
+}
+.village .flower-first {
+  left: 5%;
+}
+.shell.explorers .hill-back {
+  background: #61c085;
+}
+.shell.explorers .hill-front {
+  background: #87ce60;
+}
+.shell.explorers .village-scene > .art {
+  filter: saturate(1.55) drop-shadow(0 12px 9px #1c707229);
+}
+.shell.explorers .village-head h1 {
+  color: #402584;
+  text-shadow: 0 3px 0 #ffffff85;
+}
+.shell.explorers .village-head .kicker {
+  color: #35226a;
+}
+.shell.explorers .village-head .chip {
+  background: #ffdb54;
+  color: #6c3300;
+  border: 2px solid white;
+  box-shadow: 0 3px 0 #f09839;
+}
+.shell.explorers .destination {
+  color: white;
+  border: 3px solid white;
+  border-radius: 18px;
+  box-shadow:
+    0 5px 0 #3d27624a,
+    0 8px 16px #0b353e24;
+  padding: 9px 17px 9px 10px;
+  transition: translate 0.2s;
+  line-height: 1.06;
+}
+.shell.explorers .destination:hover {
+  translate: 0 -4px;
+}
+.shell.explorers .destination small {
+  color: white;
+  font-size: 12px;
+  margin-top: 3px;
+}
+.shell.explorers .destination i {
+  color: white;
+  background: #ffffff26;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+}
+.shell.explorers .dest-0 {
+  background: #6844dd;
+}
+.shell.explorers .dest-1 {
+  background: #c63772;
+}
+.shell.explorers .dest-2 {
+  background: #007966;
+}
+.shell.explorers .momo-welcome .bubble {
+  background: white;
+  box-shadow: 0 5px 0 #5736bd30;
+  border: 0;
+}
+.shell.explorers .bubble strong {
+  font-family: Fredoka;
+  font-weight: 500;
+  color: var(--green);
+  font-size: 21px;
+}
+.shell.explorers .bubble :is(button, a) {
+  color: var(--green);
+}
+.shell.explorers .momo-welcome .bubble a {
+  display: flex;
+  background: #ffce43;
+  border-radius: 15px;
+  color: #432464;
+  margin: 0;
+  padding: 7px 10px;
+  justify-content: center;
+}
+.shell.explorers .lesson-guide {
+  background: var(--tint);
+  border-color: var(--line);
+}
+.shell.explorers .kid-shortcuts .btn {
+  padding: 9px 10px;
+  border: 2px solid #ffffffa6;
+  border-radius: 24px;
+  font:
+    500 17px/1.2 Fredoka,
+    system-ui;
+  gap: 8px;
+}
+.shell.explorers .kid-shortcuts .btn.secondary {
+  color: #462480;
+  box-shadow: 0 4px 0 #3b509b35;
+}
+.shell.explorers .kid-shortcuts .btn i {
+  font-size: 18px;
+}
+.shell.explorers .kid-shortcuts .btn:nth-child(2) {
+  background: #ffdb54;
+}
+.shell.explorers .kid-shortcuts .btn:nth-child(3) {
+  background: #a9ffdb;
+}
+.shell.explorers .kid-shortcuts .btn:hover {
+  transform: translateY(-2px);
+}
+.shell.explorers .btn:not(.secondary) {
+  border-radius: 20px;
+  box-shadow: 0 4px 0 #3e2284;
+}
+.shell.explorers .journey-map {
+  background: linear-gradient(145deg, #99dffd, #92e6be);
+}
+.shell.explorers .journey-map > .art {
+  filter: saturate(1.4);
+}
+.shell.explorers .map-node span {
+  background: #ffdf59;
+  border-color: white;
+  box-shadow: 0 3px 0 #cd813f;
+}
+.shell.explorers .map-node.active span {
+  background: var(--hue);
+  color: white;
+  box-shadow: 0 3px 0 #4b239b;
+}
+.shell.explorers .reader-frame {
+  border-color: white;
+  box-shadow: 0 6px 0 #49247721;
+}
+.shell.explorers .reader-text {
+  background: #fffdf7;
+}
+@media (min-width: 761px) {
+  .shell.explorers .village-scene {
+    max-width: clamp(1020px, 78vw, 1320px);
+  }
+  .shell.explorers .village-scene > .art {
+    max-height: clamp(420px, 100svh - 260px, 820px);
+  }
+  .shell.explorers .momo-welcome {
+    left: -5%;
+    bottom: 1%;
+  }
+  .shell.explorers .dest-0 {
+    top: 58%;
+    left: 39%;
+  }
+  .shell.explorers .dest-1 {
+    top: 35%;
+    left: 10%;
+  }
+  .shell.explorers .dest-2 {
+    top: 41%;
+    right: 9%;
+  }
+  @container village (max-width: 1140px) {
+    .shell.explorers .momo-welcome {
+      left: 1%;
+    }
+    .shell.explorers .momo-welcome .bubble {
+      max-width: 200px;
+      padding: 8px 12px;
+    }
+    .shell.explorers .dest-0 {
+      left: 47%;
+      top: 61%;
+    }
+    .shell.explorers .destination {
+      font-size: 16px;
+    }
+  }
+  /* Give Momo a separate row on narrow tablets. */
+  @container village (max-width: 840px) {
+    .shell.explorers .village-scene {
+      display: grid;
+    }
+    .village-scene > .art,
+    .village-scene .destinations {
+      grid-area: 1 / 1;
+    }
+    .village-scene .destinations {
+      position: relative;
+    }
+    .shell.explorers .momo-welcome {
+      position: static;
+      justify-content: center;
+      gap: 12px;
+    }
+    .shell.explorers .momo-welcome .bubble {
+      max-width: 320px;
+    }
+    .shell.explorers .dest-0 {
+      top: 68%;
+      left: 34%;
+    }
+  }
+}
+@media (max-width: 760px) {
+  .shell.explorers .workspace-main:has(> .village) {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+  .village .garden-sun {
+    width: 36px;
+    top: 49%;
+    right: 5%;
+  }
+  .starlight {
+    mask-image: linear-gradient(transparent 40%, black 60%);
+  }
+  .shell.explorers .destination {
+    margin: 0;
+    min-height: 54px;
+    padding: 6px 12px;
+  }
+  .shell.explorers .destination:after {
+    content: "›";
+    margin-left: auto;
+    font-size: 26px;
+  }
+  .shell.explorers .destinations {
+    gap: 12px;
+  }
+  .shell.explorers .village-head .kicker {
+    display: none;
+  }
+  .shell.explorers .village-head h1 {
+    font-size: clamp(22px, 6vw, 34px);
+  }
+  .shell.explorers .village-head .row {
+    gap: 5px;
+  }
+  .shell.explorers .village-head .chip {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .shell.explorers .momo-welcome {
+    padding: 0 12px;
+  }
+  .shell.explorers .momo-welcome .bubble p {
+    line-height: 1.32;
+  }
+  .shell.explorers .kid-shortcuts {
+    gap: 10px;
+    margin: 12px 0 4px;
+  }
+  .shell.explorers .kid-shortcuts .btn {
+    font-size: 15px;
+    gap: 6px;
+    padding: 7px 4px;
+    min-height: 44px;
+  }
+}
+@media (min-width: 521px) and (max-width: 600px) {
+  .shell.explorers .kid-shortcuts .btn {
+    font-size: 14px;
+    gap: 4px;
+  }
+}
+@media (max-width: 520px) {
+  .kid-shortcuts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .shell.explorers .village-scene > .art {
+    max-height: clamp(155px, 100svh - 680px, 320px);
+  }
+}
+
+.construction button[aria-pressed="true"].chip:hover {
+  color: var(--ink);
+}
