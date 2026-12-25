@@ -187,6 +187,18 @@ export function restoreSession() {
   }
 }
 
+export function removeStudentProfile(id: string): void {
+  const accounts = directory();
+  accounts.students = accounts.students.filter((s) => s.id !== id);
+  for (const [key, value] of Object.entries(accounts.google)) {
+    if (value === id) {
+      delete accounts.google[key];
+    }
+  }
+  localStorage.setItem(directoryKey, JSON.stringify(accounts));
+  sessionStorage.removeItem(sessionKey);
+}
+
 export function signOut() {
   sessionStorage.removeItem(sessionKey);
   void firebaseSignOut().catch(() => {});

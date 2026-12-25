@@ -2,9 +2,13 @@ import { getApp, getApps, initializeApp, type FirebaseApp } from "firebase/app";
 import { getAnalytics, isSupported } from "firebase/analytics";
 import {
   createUserWithEmailAndPassword,
+  deleteUser,
+  EmailAuthProvider,
   getAuth,
   GoogleAuthProvider,
   onAuthStateChanged,
+  reauthenticateWithCredential,
+  reauthenticateWithPopup,
   sendEmailVerification,
   sendPasswordResetEmail,
   signInWithEmailAndPassword,
@@ -100,6 +104,31 @@ export async function reloadCurrentUser(): Promise<User | null> {
   if (!user) return null;
   await user.reload();
   return getFirebaseAuth().currentUser;
+}
+
+export function isGoogleAuthUser(user?: User | null): boolean {
+  const target = user ?? (firebaseConfigured ? getFirebaseAuth().currentUser : null);
+  if (!target) return false;
+  return target.providerData.some((p) => p.providerId === "google.com");
+}
+
+export async function reauthenticateAndDeleteUser(password?: string): Promise<void> {
+  const user = getFirebaseAuth().currentUser;
+  if (!user) {
+    throw new Error("No signed-in user found.");
+  }
+  if (isGoogleAuthUser(user)) {
+    const provider = new GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: "select_account" });
+    await reauthenticateWithPopup(user, provider);
+  } else {
+    if (!user.email || !password) {
+      throw new Error("Enter your password to verify before deleting.");
+    }
+    const credential = EmailAuthProvider.credential(user.email, password);
+    await reauthenticateWithCredential(user, credential);
+  }
+  await deleteUser(user);
 }
 
 export async function firebaseSignOut(): Promise<void> {

@@ -137,18 +137,41 @@ export function Shell({
             <button
               className="profile-button"
               style={{
-                border: "1px solid rgba(15, 23, 42, 0.16)",
-                borderRadius: "12px",
-                padding: "0.4rem 0.75rem",
+                background:
+                  "linear-gradient(135deg, #fff7ed 0%, #fef3c7 50%, #e0f2fe 100%)",
+                border: "1.5px solid rgba(245, 158, 11, 0.35)",
+                borderRadius: "14px",
+                padding: "0.45rem 0.85rem",
                 display: "inline-flex",
                 alignItems: "center",
-                gap: "0.6rem",
+                gap: "0.65rem",
+                boxShadow: "0 2px 8px rgba(245, 158, 11, 0.12)",
               }}
               onClick={() => D(true)}
             >
-              <span>
-                {profile.name}
-                <small>{gradeName(profile.grade) || worlds[w]}</small>
+              <span
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  width: "28px",
+                  height: "28px",
+                  borderRadius: "9px",
+                  background: "linear-gradient(135deg, #f59e0b, #ec4899)",
+                  color: "#fff",
+                  fontSize: "0.9rem",
+                  flexShrink: 0,
+                }}
+              >
+                <I n="stars" />
+              </span>
+              <span style={{ textAlign: "left" }}>
+                <strong style={{ display: "block", lineHeight: 1.15 }}>
+                  {profile.name}
+                </strong>
+                <small style={{ color: "#92400e", fontWeight: 600 }}>
+                  {gradeName(profile.grade) || worlds[w]}
+                </small>
               </span>
               <I n="gear" />
             </button>
