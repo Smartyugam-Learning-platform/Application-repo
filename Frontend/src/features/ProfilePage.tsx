@@ -65,18 +65,17 @@ export function ProfilePage({ setup = false }: { setup?: boolean }) {
   const initialPref =
     profile && typeof values[profile.id + ".preference"] === "string"
       ? (values[profile.id + ".preference"] as string)
-      : preferences[0];
+      : setup
+        ? ""
+        : preferences[0];
 
-  const [name, setName] = useState(
-    profile?.name ||
-      firebaseUser?.displayName ||
-      firebaseUser?.email?.split("@")[0] ||
-      "",
+  const [name, setName] = useState(profile?.name || "");
+  const [grade, setGrade] = useState<Grade | "">(
+    profile?.grade ?? requestedClass?.grade ?? (setup ? "" : "3"),
   );
-  const [grade, setGrade] = useState<Grade>(
-    profile?.grade ?? requestedClass?.grade ?? "3",
+  const [board, setBoard] = useState(
+    profile?.board || (setup ? "" : boardNames[0]),
   );
-  const [board, setBoard] = useState(profile?.board || boardNames[0]);
   const [preference, setPreference] = useState(initialPref);
   const [school, setSchool] = useState(profile?.school || "");
   const [saving, setSaving] = useState(false);
@@ -93,8 +92,20 @@ export function ProfilePage({ setup = false }: { setup?: boolean }) {
   async function handleSubmit(event: FormEvent) {
     event.preventDefault();
     setError("");
+    if (!grade) {
+      setError("Please select your standard / class.");
+      return;
+    }
+    if (!board) {
+      setError("Please select your syllabus / board.");
+      return;
+    }
     if (name.trim().length < 2) {
       setError("Enter a nickname with at least two characters.");
+      return;
+    }
+    if (!preference) {
+      setError("Please select your learning preference.");
       return;
     }
 
@@ -219,8 +230,8 @@ export function ProfilePage({ setup = false }: { setup?: boolean }) {
                 </strong>
               </div>
               <div style={{ display: "flex", gap: "0.45rem", flexWrap: "wrap" }}>
-                <span className="chip">{gradeName(grade)}</span>
-                <span className="chip">{board}</span>
+                {grade && <span className="chip">{gradeName(grade)}</span>}
+                {board && <span className="chip">{board}</span>}
               </div>
             </div>
 
@@ -278,26 +289,36 @@ export function ProfilePage({ setup = false }: { setup?: boolean }) {
               </div>
             ) : (
               <>
-                <DictSelect
-                  label="Standard / Class"
-                  value={gradeName(grade)}
-                  items={classes.map((c) => c.displayName)}
-                  change={(label) => {
-                    const choice = classes.find((c) => c.displayName === label);
-                    if (choice) setGrade(choice.grade);
-                  }}
-                />
-                <DictSelect
-                  label="Syllabus / Board"
-                  value={boardLabel(board)}
-                  items={boardNames.map(boardLabel)}
-                  change={(label) => {
-                    const match = boardNames.find(
-                      (b) => boardLabel(b) === label,
-                    );
-                    if (match) setBoard(match);
-                  }}
-                />
+                <label>
+                  Standard / Class
+                  <select
+                    required
+                    value={grade}
+                    onChange={(e) => setGrade(e.target.value as Grade | "")}
+                  >
+                    <option value="">Select your standard / class</option>
+                    {classes.map((c) => (
+                      <option key={c.grade} value={c.grade}>
+                        {c.displayName}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label>
+                  Syllabus / Board
+                  <select
+                    required
+                    value={board}
+                    onChange={(e) => setBoard(e.target.value)}
+                  >
+                    <option value="">Select your syllabus / board</option>
+                    {boardNames.map((b) => (
+                      <option key={b} value={b}>
+                        {boardLabel(b)}
+                      </option>
+                    ))}
+                  </select>
+                </label>
               </>
             )}
 
@@ -313,12 +334,30 @@ export function ProfilePage({ setup = false }: { setup?: boolean }) {
               />
             </label>
 
-            <DictSelect
-              label="Learning preference"
-              value={preference}
-              items={preferences}
-              change={setPreference}
-            />
+            {setup ? (
+              <label>
+                Learning preference
+                <select
+                  required
+                  value={preference}
+                  onChange={(e) => setPreference(e.target.value)}
+                >
+                  <option value="">Select your learning preference</option>
+                  {preferences.map((option) => (
+                    <option key={option} value={option}>
+                      {option}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            ) : (
+              <DictSelect
+                label="Learning preference"
+                value={preference}
+                items={preferences}
+                change={setPreference}
+              />
+            )}
 
             <label>
               School name (optional)
