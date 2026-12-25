@@ -41,14 +41,12 @@ export function Shell({
   features?: string[];
   children: ReactNode;
 }) {
-  const { profile, values, set, notice, reset, logout } = useStore(),
+  const { profile, values, set, logout } = useStore(),
     { isAdmin, clearAuth } = useAuth(),
     [news, N] = useState(false),
     [read, Read] = useLocal<string[]>("notificationsRead." + profile.id, []),
     [menu, M] = useState(false),
     [demo, D] = useState(false),
-    [prefs, P] = useState(false),
-    [confirm, C] = useState(false),
     [search, Q] = useState(""),
     go = useNavigate(),
     loc = useLocation(),
@@ -57,7 +55,6 @@ export function Shell({
   useEffect(() => {
     M(false);
     Q("");
-    P(false);
   }, [loc.pathname]);
   function openTools() {
     M(true);
@@ -129,10 +126,6 @@ export function Shell({
             <Brand />
           </div>
           <div className="row">
-            <button className="guide-trigger" onClick={openTools}>
-              <I n="compass" />{" "}
-              {p === "home" || p === "subjects" ? "Help" : "All tools"}
-            </button>
             <button
               className="icon notice-control"
               aria-label="Notifications"
@@ -142,18 +135,22 @@ export function Shell({
               {updates.some((x) => !read.includes(x.id)) && <b />}
             </button>
             <button
-              className="icon"
-              aria-label="Workspace preferences"
-              onClick={() => P(true)}
+              className="profile-button"
+              style={{
+                border: "1px solid rgba(15, 23, 42, 0.16)",
+                borderRadius: "12px",
+                padding: "0.4rem 0.75rem",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.6rem",
+              }}
+              onClick={() => D(true)}
             >
-              <I n="gear" />
-            </button>
-            <button className="profile-button" onClick={() => D(true)}>
-              <span className={"avatar " + w}>{profile.name[0]}</span>
               <span>
                 {profile.name}
                 <small>{gradeName(profile.grade) || worlds[w]}</small>
               </span>
+              <I n="gear" />
             </button>
           </div>
         </header>
@@ -290,15 +287,6 @@ export function Shell({
               </p>
             )}
           </div>
-          <button
-            className="btn secondary"
-            onClick={() => {
-              M(false);
-              D(true);
-            }}
-          >
-            Switch demo profile
-          </button>
         </Modal>
       )}
 
@@ -307,6 +295,11 @@ export function Shell({
           <p>
             {profile.name} · {gradeName(profile.grade)} · {profile.board}
           </p>
+          <Toggle
+            label="Reduced motion"
+            checked={!!values.reducedMotion}
+            change={(v) => set("reducedMotion", v)}
+          />
           <div className="actions">
             <Link
               className="btn secondary"
@@ -317,56 +310,6 @@ export function Shell({
             </Link>
             <button className="btn" onClick={() => leaveWorkspace("/")}>
               Sign out
-            </button>
-            <button
-              className="btn secondary"
-              onClick={() => leaveWorkspace("/signin")}
-            >
-              Switch profile
-            </button>
-          </div>
-        </Modal>
-      )}
-      {prefs && (
-        <Modal close={() => P(false)} title="Workspace preferences">
-          <Toggle
-            label="Reduced motion"
-            checked={!!values.reducedMotion}
-            change={(v) => set("reducedMotion", v)}
-          />
-
-          <button
-            className="text-button"
-            onClick={() => {
-              P(false);
-              C(true);
-            }}
-          >
-            Reset demonstration data
-          </button>
-        </Modal>
-      )}
-      {confirm && (
-        <Modal close={() => C(false)} title="Reset demonstration data?">
-          <p>
-            This clears all local profiles, notes, attempts and reviews in this
-            browser.
-          </p>
-          <div className="actions">
-            <button className="btn secondary" onClick={() => C(false)}>
-              Cancel
-            </button>
-            <button
-              className="btn"
-              onClick={() => {
-                startTransition(() => {
-                  reset();
-                  notice("Demo reset.");
-                  go("/", { replace: true });
-                });
-              }}
-            >
-              Reset demo
             </button>
           </div>
         </Modal>

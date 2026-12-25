@@ -98,16 +98,12 @@ export function ProfilePage({ setup = false }: { setup?: boolean }) {
         return;
       }
 
-      if (isApiConfigured()) {
-        try {
-          await learningApi.updateProfile({
-            class_code: classCodeForGrade(saved.grade),
-            grade: saved.grade,
-            board: saved.board,
-          });
-        } catch {
-          // Keep local profile state if backend profile endpoint is unavailable.
-        }
+      if (isApiConfigured() && (backendUser || firebaseUser)) {
+        await learningApi.updateProfile({
+          class_code: classCodeForGrade(saved.grade),
+          grade: saved.grade,
+          board: saved.board,
+        });
       }
 
       set(saved.id + ".preference", preference);
@@ -164,15 +160,22 @@ export function ProfilePage({ setup = false }: { setup?: boolean }) {
             />
           </label>
 
-          <DictSelect
-            label="Standard / Class"
-            value={gradeName(grade)}
-            items={classes.map((c) => c.displayName)}
-            change={(label) => {
-              const choice = classes.find((c) => c.displayName === label);
-              if (choice) setGrade(choice.grade);
-            }}
-          />
+          {setup ? (
+            <DictSelect
+              label="Standard / Class"
+              value={gradeName(grade)}
+              items={classes.map((c) => c.displayName)}
+              change={(label) => {
+                const choice = classes.find((c) => c.displayName === label);
+                if (choice) setGrade(choice.grade);
+              }}
+            />
+          ) : (
+            <label>
+              Standard / Class (one class per email)
+              <input value={gradeName(grade)} disabled readOnly />
+            </label>
+          )}
 
           <DictSelect
             label="Syllabus / Board"

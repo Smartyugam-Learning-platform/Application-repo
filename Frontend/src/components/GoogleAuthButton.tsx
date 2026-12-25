@@ -23,6 +23,7 @@ export function GoogleAuthButton({
   const success = useRef(onSuccess);
   const firebaseSuccess = useRef(onFirebaseSuccess);
   const [retry, setRetry] = useState(0);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
   const [status, setStatus] = useState<
     "loading" | "ready" | "checking" | "error"
   >(firebaseConfigured ? "ready" : "loading");
@@ -64,10 +65,30 @@ export function GoogleAuthButton({
 
   async function handleFirebaseGoogle() {
     try {
+      setErrorMessage(null);
       setStatus("checking");
       const user = await signInWithGooglePopup();
       firebaseSuccess.current?.(user);
-    } catch {
+    } catch (err) {
+      const code =
+        typeof err === "object" && err && "code" in err
+          ? String((err as { code?: unknown }).code)
+          : "";
+      if (code === "auth/unauthorized-domain") {
+        setErrorMessage(
+          `Domain "${window.location.hostname}" is not authorized in Firebase Auth. Open http://localhost:5173 or add it in Firebase Console.`,
+        );
+      } else if (code === "auth/popup-blocked") {
+        setErrorMessage("Popup was blocked by your browser. Allow popups and try again.");
+      } else if (code === "auth/operation-not-allowed") {
+        setErrorMessage("Google sign-in is not enabled in Firebase Authentication.");
+      } else if (code === "auth/popup-closed-by-user") {
+        setErrorMessage("Google sign-in popup was closed. Try again.");
+      } else {
+        setErrorMessage(
+          code ? `Google sign-in failed (${code}).` : "Google sign-in failed. Try again.",
+        );
+      }
       setStatus("error");
     }
   }
@@ -115,7 +136,7 @@ export function GoogleAuthButton({
       <small role="status">
         {firebaseConfigured
           ? status === "error"
-            ? "Google sign-in failed or was cancelled. Try again."
+            ? errorMessage || "Google sign-in failed or was cancelled. Try again."
             : status === "checking"
               ? "Checking your Google account…"
               : "Secured by Firebase Authentication."
