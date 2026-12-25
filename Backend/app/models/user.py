@@ -14,6 +14,7 @@ if TYPE_CHECKING:
 	from app.models.conversation import Conversation
 	from app.models.document import Document
 	from app.models.syllabus import Syllabus
+	from app.models.student_profile import StudentProfile
 
 
 class User(TimestampMixin, Base):
@@ -33,3 +34,6 @@ class User(TimestampMixin, Base):
 	uploaded_documents: Mapped[list["Document"]] = relationship(back_populates="uploader")
 	conversations: Mapped[list["Conversation"]] = relationship(back_populates="user")
 	feedback: Mapped[list["AIFeedback"]] = relationship(back_populates="user")
+	student_profile: Mapped["StudentProfile | None"] = relationship(
+		back_populates="user", cascade="all, delete-orphan", uselist=False
+	)

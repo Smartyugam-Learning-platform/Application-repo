@@ -4,29 +4,73 @@ import { Momo } from "../art/Momo";
 import { Letters, MatchShapes } from "./Activities";
 import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
+import { isApiConfigured } from "../api/client";
+import { learningApi } from "../api/learning";
+import { useAuth } from "../contexts/AuthContext";
 import { labs, labSummary } from "../curriculum/visuals";
 import { story, type StudentWorld, type World } from "../data/catalog";
 import { useLesson, useMine, useStore } from "../store/local";
 import { Art } from "../art/Art";
 import { Btn, I, Panel, DictSelect } from "../components/ui";
 import { useSpeech } from "../hooks/speech";
+import type { ChapterPageContent } from "../types/learning";
 export const practicePath = (w: World) => "/" + w + "/quiz";
 export function Lesson({ w }: { w: StudentWorld }) {
-  const { id, chapter, setChapter, topics } = useLesson(w),
+  const { id, chapter, setChapter, topics, subjectId, chapterId } =
+      useLesson(w),
     { earned } = useParts(),
+    { backendUser } = useAuth(),
     topic = topics[id],
     key = id + "-" + chapter,
-    [done, save] = useMine<string[]>("completed", []),
+    [done] = useMine<string[]>("completed", []),
     [notes, N] = useMine("note." + key, ""),
     [book, B] = useMine<string[]>("bookmarks", []),
-    { notice, profile } = useStore(),
+    [chapterPages, setChapterPages] = useState<ChapterPageContent[]>([]),
+    [chapterSummary, setChapterSummary] = useState<string | null>(null),
+    [contentLoading, setContentLoading] = useState(false),
+    { notice, profile, completeChapter } = useStore(),
     voice = useSpeech(true),
     kid = w === "explorers",
     easy = kid && (!Number(profile.grade) || Number(profile.grade) < 3),
     go = useNavigate();
+
+  useEffect(() => {
+    if (!chapterId || !backendUser || !isApiConfigured()) {
+      setChapterPages([]);
+      setChapterSummary(null);
+      return;
+    }
+    let active = true;
+    setContentLoading(true);
+    learningApi
+      .getChapterContent(chapterId)
+      .then((res) => {
+        if (!active) return;
+        setChapterPages(res.pages || []);
+        setChapterSummary(res.summary || null);
+      })
+      .catch(() => {
+        if (!active) return;
+        setChapterPages([]);
+        setChapterSummary(null);
+      })
+      .finally(() => {
+        if (active) setContentLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [backendUser, chapterId]);
+
+  const extractedText =
+    chapterPages.length > 0
+      ? chapterPages.map((p) => p.content).filter(Boolean).join("\n\n")
+      : chapterSummary;
+  const fallbackText = topic.text[chapter] || "";
+  const rawText = extractedText || fallbackText;
   const text = easy
-    ? topic.text[chapter].split(". ")[0].replace(/\.$/, "") + "."
-    : topic.text[chapter];
+    ? rawText.split(". ")[0].replace(/\.$/, "") + "."
+    : rawText;
   return (
     <div className="stack">
       <div className="kicker">
@@ -72,7 +116,26 @@ export function Lesson({ w }: { w: StudentWorld }) {
             )}
             <div>
               <strong>{kid ? "Momo explains" : "Key concept"}</strong>
-              <p className="reading">{text}</p>
+              {contentLoading ? (
+                <p role="status">Loading lesson content…</p>
+              ) : (
+                <p className="reading">{text}</p>
+              )}
+              {chapterPages.length > 0 && (
+                <details style={{ marginTop: "0.75rem" }}>
+                  <summary>
+                    Extracted PDF pages ({chapterPages.length})
+                  </summary>
+                  <div style={{ display: "grid", gap: "0.5rem", marginTop: "0.5rem" }}>
+                    {chapterPages.map((p) => (
+                      <div key={p.page_number}>
+                        <small>Page {p.page_number}</small>
+                        <p className="reading">{p.content}</p>
+                      </div>
+                    ))}
+                  </div>
+                </details>
+              )}
             </div>
           </div>
           <div className="actions">
@@ -85,8 +148,8 @@ export function Lesson({ w }: { w: StudentWorld }) {
             </button>
             <button
               className="btn"
-              onClick={() => {
-                save(done.includes(key) ? done : [...done, key]);
+              onClick={async () => {
+                await completeChapter(key, chapterId, subjectId);
                 notice(
                   kid && !done.includes(key) && earned < 8
                     ? "New castle part unlocked! Open Castle builder to place it."

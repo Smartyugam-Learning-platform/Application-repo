@@ -2,8 +2,8 @@
 
 from fastapi import APIRouter
 
-from app.api.v1 import auth, documents, health, jobs, syllabi
+from app.api.v1 import auth, documents, health, jobs, learning, syllabi
 
 api_router = APIRouter()
-for route_module in (health, auth, syllabi, documents, jobs):
+for route_module in (health, auth, syllabi, documents, jobs, learning):
 	api_router.include_router(route_module.router)

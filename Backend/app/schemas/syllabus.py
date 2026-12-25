@@ -59,6 +59,7 @@ class SubjectOut(SubjectCreate):
 class SyllabusCreate(BaseModel):
 	title: str = Field(min_length=1, max_length=255)
 	course_code: str | None = Field(default=None, max_length=100)
+	class_code: str | None = Field(default=None, max_length=20)
 	published: bool = False
 	subjects: list[SubjectCreate] = Field(default_factory=list)
 
@@ -66,6 +67,7 @@ class SyllabusCreate(BaseModel):
 class SyllabusUpdate(BaseModel):
 	title: str | None = Field(default=None, min_length=1, max_length=255)
 	course_code: str | None = Field(default=None, max_length=100)
+	class_code: str | None = Field(default=None, max_length=20)
 	published: bool | None = None
 	subjects: list[SubjectCreate] | None = None
 

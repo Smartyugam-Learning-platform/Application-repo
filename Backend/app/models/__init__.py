@@ -9,8 +9,12 @@ from app.models.document import Document
 from app.models.document_chunk import DocumentChunk
 from app.models.document_page import DocumentPage
 from app.models.ingestion_job import IngestionJob
+from app.models.lesson_completion import LessonCompletion
 from app.models.outbox_event import OutboxEvent
 from app.models.syllabus import Syllabus
+from app.models.student_profile import StudentProfile
+from app.models.student_reward import StudentReward
+from app.models.quiz_attempt import QuizAttempt
 from app.models.subject import Subject
 from app.models.topic import Topic
 from app.models.user import User
@@ -25,8 +29,12 @@ __all__ = [
 	"DocumentChunk",
 	"DocumentPage",
 	"IngestionJob",
+	"LessonCompletion",
 	"OutboxEvent",
 	"Syllabus",
+	"StudentProfile",
+	"StudentReward",
+	"QuizAttempt",
 	"Subject",
 	"Topic",
 	"User",

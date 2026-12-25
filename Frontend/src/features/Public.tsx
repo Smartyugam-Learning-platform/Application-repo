@@ -14,6 +14,8 @@ import { classes } from "../curriculum/classes";
 import { boardNames, gradeName } from "../data/catalog";
 import { useSession } from "../store/local";
 import { useAuth } from "../contexts/AuthContext";
+import { isApiConfigured } from "../api/client";
+import { classCodeForGrade, learningApi } from "../api/learning";
 import {
   firebaseConfigured,
   sendPasswordReset,
@@ -96,6 +98,18 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
     enter(student);
     navigate(homeFor(student), { replace: true });
   }
+  async function syncLearningProfile(student: Profile) {
+    if (!isApiConfigured()) return;
+    try {
+      await learningApi.updateProfile({
+        class_code: classCodeForGrade(student.grade),
+        grade: student.grade,
+        board: student.board,
+      });
+    } catch {
+      // Fall back to local profile state if backend profile endpoint is unavailable.
+    }
+  }
   function google(key: string) {
     try {
       const existing = signInWithGoogle(key);
@@ -115,9 +129,9 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       const synced = await syncWithBackend();
       const existing = signInWithFirebaseUser(user.uid);
       if (existing) {
-        return openStudent(
-          synced ? { ...existing, role: synced.role } : existing,
-        );
+        const nextStudent = synced ? { ...existing, role: synced.role } : existing;
+        await syncLearningProfile(nextStudent);
+        return openStudent(nextStudent);
       }
       setFirebaseUser(user);
       setEmail(user.email || "");
@@ -168,9 +182,11 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
             user.uid,
             user.email,
           );
-        openStudent(
-          synced ? { ...baseStudent, role: synced.role } : baseStudent,
-        );
+        const nextStudent = synced
+          ? { ...baseStudent, role: synced.role }
+          : baseStudent;
+        await syncLearningProfile(nextStudent);
+        openStudent(nextStudent);
       } catch (err) {
         showError(firebaseErrorMessage(err));
       } finally {
@@ -203,6 +219,7 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
           const student = synced
             ? { ...baseStudent, role: synced.role }
             : baseStudent;
+          await syncLearningProfile(student);
           set(student.id + ".preference", draft.preference);
           notice("Your learning space is ready.");
           openStudent(student);

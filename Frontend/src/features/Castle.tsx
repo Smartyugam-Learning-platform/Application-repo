@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Btn, I, Panel } from "../components/ui";
-import { useMine } from "../store/local";
+import { useMine, useStore } from "../store/local";
 import { subjectIds, topics, type World } from "../data/catalog";
 import type { Attempt } from "./Assessment";
 import "../styles/castle.css";
@@ -28,7 +28,8 @@ const symbols = [
 ];
 const colours = ["#7146c5", "#057a83", "#c03c51"];
 export function useParts() {
-  const [done] = useMine<string[]>("completed", []),
+  const { rewards } = useStore(),
+    [done] = useMine<string[]>("completed", []),
     [attempts] = useMine<Attempt[]>("attempts", []),
     [seen] = useMine<string[]>("experiments", []),
     [story] = useMine("storyRead", false),
@@ -38,11 +39,15 @@ export function useParts() {
       .filter((a) => a.answers.some((v) => v != null))
       .map((a) => a.topic),
   );
-  const count =
+  const localCount =
     new Set(done).size + subjects.size + new Set(seen).size + Number(story);
+  const count =
+    rewards && typeof rewards.earned_parts === "number"
+      ? rewards.earned_parts
+      : localCount;
   return {
     earned: Math.min(pieces.length, count),
-    placed,
+    placed: rewards?.placed_parts?.length ? rewards.placed_parts : placed,
     place,
     done,
     subjects,

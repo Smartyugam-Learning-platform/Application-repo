@@ -83,7 +83,9 @@ export function Village({ subjects = false }: { subjects?: boolean }) {
           label="A learning village with forest trails, gardens and an observatory"
         />
         <div className="destinations">
-          {[1, 2, 0].map((id, i) => (
+          {[1, 2, 0]
+            .filter((id) => topics[id])
+            .map((id, i) => (
             <button
               className={"destination dest-" + i}
               disabled={chosen !== null}
@@ -195,7 +197,7 @@ export function MapView() {
         label="Chapter milestones"
         value={
           (topic.chapters.filter((_, i) => done.includes(id + "-" + i)).length /
-            6) *
+            Math.max(1, topic.chapters.length)) *
           100
         }
       />

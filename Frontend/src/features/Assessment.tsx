@@ -1,6 +1,13 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { useMine, useLesson } from "../store/local";
+import { isApiConfigured } from "../api/client";
+import {
+  classCodeForGrade,
+  isMvpClassGrade,
+  learningApi,
+} from "../api/learning";
+import { useAuth } from "../contexts/AuthContext";
+import { useMine, useLesson, useStore } from "../store/local";
 import type { Question, StudentWorld } from "../data/catalog";
 import { GardenBackdrop } from "../art/GardenBackdrop";
 import { Momo } from "../art/Momo";
@@ -14,11 +21,17 @@ export type Attempt = {
   items: Question[];
   date: number;
   seconds: number;
+  backendScore?: number;
+  backendTotal?: number;
 };
 export const score = (a: Attempt) =>
-  a.items.filter((q, i) => a.answers[i] === q.answer).length;
+  typeof a.backendScore === "number"
+    ? a.backendScore
+    : a.items.filter((q, i) => a.answers[i] === q.answer).length;
 export function Assessment({ w }: { w: StudentWorld }) {
-  const { id, topics } = useLesson(w);
+  const { id, topics, subjectId } = useLesson(w);
+  const { profile, refreshRewards } = useStore();
+  const { backendUser } = useAuth();
   const topic = topics[id],
     items = topic.questions;
   const [start] = useState(Date.now);
@@ -27,6 +40,7 @@ export function Assessment({ w }: { w: StudentWorld }) {
   const [first, F] = useState<number[]>([]);
   const [hint, H] = useState(false);
   const [checked, C] = useState(false);
+  const [saving, setSaving] = useState(false);
   const [attempts, save] = useMine<Attempt[]>("attempts", []);
   const go = useNavigate();
   const q = items[index];
@@ -40,15 +54,46 @@ export function Assessment({ w }: { w: StudentWorld }) {
     C(false);
     H(false);
   }
-  function finish() {
+  async function finish() {
+    const seconds = Math.round((Date.now() - start) / 1000);
+    let backendScore: number | undefined;
+    let backendTotal: number | undefined;
+    let responseItems = items;
+    let responseAnswers = first;
+
+    if (backendUser && isApiConfigured() && isMvpClassGrade(profile.grade)) {
+      setSaving(true);
+      try {
+        const res = await learningApi.submitQuizAttempt({
+          class_code: classCodeForGrade(profile.grade),
+          topic_index: id,
+          subject_id: subjectId,
+          answers: first,
+          items,
+          seconds,
+        });
+        backendScore = res.score;
+        backendTotal = res.total;
+        if (res.items?.length) responseItems = res.items;
+        if (res.answers?.length) responseAnswers = res.answers;
+        await refreshRewards();
+      } catch {
+        // Keep local attempt fallback if backend quiz endpoint is unavailable.
+      } finally {
+        setSaving(false);
+      }
+    }
+
     save([
       ...attempts,
       {
         topic: id,
-        answers: first,
-        items,
+        answers: responseAnswers,
+        items: responseItems,
         date: Date.now(),
-        seconds: Math.round((Date.now() - start) / 1000),
+        seconds,
+        backendScore,
+        backendTotal,
       },
     ]);
     go("/explorers/results", { replace: true });
@@ -136,11 +181,16 @@ export function Assessment({ w }: { w: StudentWorld }) {
             ) : (
               <button
                 className="btn"
+                disabled={saving}
                 onClick={() =>
-                  index < items.length - 1 ? shift(index + 1) : finish()
+                  index < items.length - 1 ? shift(index + 1) : void finish()
                 }
               >
-                {index === items.length - 1 ? "See results" : "Next question"}{" "}
+                {saving
+                  ? "Saving…"
+                  : index === items.length - 1
+                    ? "See results"
+                    : "Next question"}{" "}
                 <I n="arrow-right" />
               </button>
             )}
@@ -200,10 +250,11 @@ export function Results({ w }: { w: StudentWorld }) {
       </Panel>
     );
   const correct = score(a),
+    total = a.backendTotal ?? a.items.length,
     blank = a.answers.filter((v) => v == null).length;
   return (
     <div className="stack">
-      <div className="kicker">{topics[a.topic].name} · QUIZ</div>
+      <div className="kicker">{topics[a.topic]?.name || "QUIZ"} · QUIZ</div>
       <h1>Your learning results</h1>
       <div className="result-banner">
         {w === "explorers" && (
@@ -211,14 +262,14 @@ export function Results({ w }: { w: StudentWorld }) {
         )}
         <div>
           <h2>
-            {correct} / {a.items.length}
+            {correct} / {total}
           </h2>
           <p>
-            {Math.round((correct / a.items.length) * 100)}% accuracy ·{" "}
+            {Math.round((correct / Math.max(1, total)) * 100)}% accuracy ·{" "}
             {a.seconds}s spent
           </p>
           <small>
-            {correct} correct · {a.items.length - correct - blank} incorrect ·{" "}
+            {correct} correct · {total - correct - blank} incorrect ·{" "}
             {blank} unanswered
           </small>
         </div>
