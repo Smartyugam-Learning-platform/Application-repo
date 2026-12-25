@@ -1,9 +1,11 @@
 import type { Grade } from "../curriculum/config";
 import type {
+  BackendCatalogResponse,
   ChapterContentResponse,
   LearningCatalogResponse,
   LearningProfile,
   LearningProfileUpdate,
+  LearningProgressRecord,
   LearningProgressResponse,
   LearningRewardsResponse,
   LessonProgressCompleteRequest,
@@ -36,6 +38,58 @@ export function isMvpClassGrade(grade: Grade | string): boolean {
   return classCodeForGrade(grade) === DEFAULT_MVP_CLASS_CODE;
 }
 
+export function mapCatalogResponse(
+  response: BackendCatalogResponse,
+): LearningCatalogResponse {
+  return {
+    class_code: response.class_code,
+    subjects: response.syllabi
+      .filter(
+        (syllabus) =>
+          syllabus.published && syllabus.class_code === response.class_code,
+      )
+      .flatMap((syllabus) =>
+        syllabus.subjects.map((subject) => ({
+          id: subject.id,
+          name: subject.name,
+          chapters: subject.chapters.map((chapter) => ({
+            id: chapter.id,
+            title: chapter.title,
+            order_index: chapter.position,
+            summary: null,
+            topics: chapter.topics.map((topic) => ({
+              id: topic.id,
+              title: topic.title,
+              position: topic.position,
+            })),
+          })),
+        })),
+      ),
+  };
+}
+
+export function mapProgressRecords(
+  records: LearningProgressRecord[],
+  catalog: LearningCatalogResponse,
+): LearningProgressResponse {
+  const chapterKeys = new Map<string, string>();
+  catalog.subjects.forEach((subject, subjectIndex) => {
+    subject.chapters.forEach((chapter, chapterIndex) => {
+      chapterKeys.set(chapter.id, `${subjectIndex}-${chapterIndex}`);
+    });
+  });
+  const completedKeys = new Set<string>();
+  for (const record of records) {
+    const key = chapterKeys.get(record.chapter_id);
+    if (key && record.completed) completedKeys.add(key);
+  }
+  return {
+    records,
+    completed_keys: [...completedKeys],
+    completed_count: completedKeys.size,
+  };
+}
+
 export const learningApi = {
   updateProfile: (payload: LearningProfileUpdate) =>
     apiRequest<LearningProfile>("/learning/profile", {
@@ -43,11 +97,15 @@ export const learningApi = {
       body: JSON.stringify(payload),
     }),
 
-  getCatalog: (classCode: string = DEFAULT_MVP_CLASS_CODE) =>
-    apiRequest<LearningCatalogResponse>(
+  getCatalog: async (
+    classCode: string = DEFAULT_MVP_CLASS_CODE,
+  ): Promise<LearningCatalogResponse> => {
+    const response = await apiRequest<BackendCatalogResponse>(
       `/learning/catalog/${encodeURIComponent(classCode)}`,
       { method: "GET" },
-    ),
+    );
+    return mapCatalogResponse(response);
+  },
 
   getChapterContent: (chapterId: string) =>
     apiRequest<ChapterContentResponse>(
@@ -55,13 +113,18 @@ export const learningApi = {
       { method: "GET" },
     ),
 
-  getProgress: () =>
-    apiRequest<LearningProgressResponse>("/learning/progress", {
-      method: "GET",
-    }),
+  getProgress: async (
+    catalog: LearningCatalogResponse,
+  ): Promise<LearningProgressResponse> => {
+    const records = await apiRequest<LearningProgressRecord[]>(
+      "/learning/progress",
+      { method: "GET" },
+    );
+    return mapProgressRecords(records, catalog);
+  },
 
   completeLesson: (payload: LessonProgressCompleteRequest) =>
-    apiRequest<LearningProgressResponse>("/learning/progress/complete", {
+    apiRequest<LearningProgressRecord>("/learning/progress/complete", {
       method: "POST",
       body: JSON.stringify(payload),
     }),

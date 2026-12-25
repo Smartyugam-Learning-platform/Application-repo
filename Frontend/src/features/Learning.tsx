@@ -47,7 +47,7 @@ export function Lesson({ w }: { w: StudentWorld }) {
       .then((res) => {
         if (!active) return;
         setChapterPages(res.pages || []);
-        setChapterSummary(res.summary || null);
+        setChapterSummary(null);
       })
       .catch(() => {
         if (!active) return;
@@ -64,7 +64,7 @@ export function Lesson({ w }: { w: StudentWorld }) {
 
   const extractedText =
     chapterPages.length > 0
-      ? chapterPages.map((p) => p.content).filter(Boolean).join("\n\n")
+      ? chapterPages.map((p) => p.text).filter(Boolean).join("\n\n")
       : chapterSummary;
   const fallbackText = topic.text[chapter] || "";
   const rawText = extractedText || fallbackText;
@@ -129,8 +129,11 @@ export function Lesson({ w }: { w: StudentWorld }) {
                   <div style={{ display: "grid", gap: "0.5rem", marginTop: "0.5rem" }}>
                     {chapterPages.map((p) => (
                       <div key={p.page_number}>
-                        <small>Page {p.page_number}</small>
-                        <p className="reading">{p.content}</p>
+                        <small>
+                          {p.section_title ? `${p.section_title} · ` : ""}
+                          Page {p.page_number}
+                        </small>
+                        <p className="reading">{p.text}</p>
                       </div>
                     ))}
                   </div>

@@ -103,14 +103,11 @@ export function Provider({ children }: { children: ReactNode }) {
 
       if (backendUser && isApiConfigured() && isMvpClassGrade(profile.grade)) {
         try {
-          const progress = await learningApi.completeLesson({
-            class_code: classCodeForGrade(profile.grade),
-            chapter_key: key,
-            chapter_id: chapterId,
-            subject_id: subjectId,
-          });
-          if (Array.isArray(progress.completed_keys)) {
-            set(completedKey, progress.completed_keys);
+          if (chapterId) {
+            await learningApi.completeLesson({
+              chapter_id: chapterId,
+              completed: true,
+            });
           }
           await refreshRewards();
         } catch {
@@ -134,17 +131,20 @@ export function Provider({ children }: { children: ReactNode }) {
     }
     let active = true;
     const classCode = classCodeForGrade(profile.grade);
-    Promise.all([
-      learningApi.getCatalog(classCode).catch(() => null),
-      learningApi.getProgress().catch(() => null),
-      learningApi.getRewards().catch(() => null),
-      learningApi.getQuizAttempts().catch(() => null),
-    ]).then(([nextCatalog, nextProgress, nextRewards, nextAttempts]) => {
+    void (async () => {
+      const nextCatalog = await learningApi.getCatalog(classCode).catch(() => null);
+      const [nextProgress, nextRewards, nextAttempts] = await Promise.all([
+        nextCatalog
+          ? learningApi.getProgress(nextCatalog).catch(() => null)
+          : Promise.resolve(null),
+        learningApi.getRewards().catch(() => null),
+        learningApi.getQuizAttempts().catch(() => null),
+      ]);
       if (!active) return;
-      if (nextCatalog && nextCatalog.subjects?.length) {
+      if (nextCatalog?.subjects.length) {
         setCatalog(nextCatalog);
       }
-      if (nextProgress && Array.isArray(nextProgress.completed_keys)) {
+      if (nextProgress) {
         set(profile.id + ".completed", nextProgress.completed_keys);
       }
       if (nextRewards) {
@@ -164,7 +164,7 @@ export function Provider({ children }: { children: ReactNode }) {
           })),
         );
       }
-    });
+    })();
     return () => {
       active = false;
     };

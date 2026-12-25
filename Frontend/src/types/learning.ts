@@ -30,6 +30,13 @@ export interface LearningChapter {
   summary?: string | null;
   order_index?: number;
   document_id?: string | null;
+  topics?: LearningTopic[];
+}
+
+export interface LearningTopic {
+  id: string;
+  title: string;
+  position?: number;
 }
 
 export interface LearningSubject {
@@ -43,36 +50,83 @@ export interface LearningSubject {
 
 export interface LearningCatalogResponse {
   class_code: string;
-  syllabus_id?: string;
-  title?: string;
-  board?: string | null;
-  grade?: string | null;
   subjects: LearningSubject[];
+}
+
+export interface BackendCatalogTopic {
+  id: string;
+  title: string;
+  position: number;
+}
+
+export interface BackendCatalogChapter {
+  id: string;
+  title: string;
+  position: number;
+  topics: BackendCatalogTopic[];
+}
+
+export interface BackendCatalogSubject {
+  id: string;
+  name: string;
+  position: number;
+  chapters: BackendCatalogChapter[];
+}
+
+export interface BackendCatalogSyllabus {
+  id: string;
+  title: string;
+  class_code: string | null;
+  published: boolean;
+  subjects: BackendCatalogSubject[];
+}
+
+export interface BackendCatalogPage {
+  syllabus_id: string;
+  document_id: string;
+  document_title: string;
+  page_number: number;
+  text: string;
+  section_title: string | null;
+}
+
+export interface BackendCatalogResponse {
+  class_code: string;
+  syllabi: BackendCatalogSyllabus[];
+  document_pages: BackendCatalogPage[];
 }
 
 export interface ChapterPageContent {
   page_number: number;
-  content: string;
+  text: string;
+  section_title: string | null;
 }
 
 export interface ChapterContentResponse {
   chapter_id: string;
   title?: string;
-  summary?: string | null;
+  syllabus_id: string;
   pages: ChapterPageContent[];
 }
 
 export interface LessonProgressCompleteRequest {
-  class_code: string;
-  chapter_key: string;
-  subject_id?: string;
-  chapter_id?: string;
+  chapter_id: string;
+  topic_id?: string | null;
+  completed?: boolean;
+}
+
+export interface LearningProgressRecord {
+  id: string;
+  chapter_id: string;
+  topic_id: string | null;
+  completed_at: string | null;
+  completed: boolean;
 }
 
 export interface LearningProgressResponse {
-  class_code?: string;
+  records: LearningProgressRecord[];
   completed_keys: string[];
-  completed_count?: number;
+  completed_count: number;
 }
 
 export interface QuizAttemptRequest {
