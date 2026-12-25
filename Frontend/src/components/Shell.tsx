@@ -149,22 +149,6 @@ export function Shell({
               }}
               onClick={() => D(true)}
             >
-              <span
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  width: "28px",
-                  height: "28px",
-                  borderRadius: "9px",
-                  background: "linear-gradient(135deg, #f59e0b, #ec4899)",
-                  color: "#fff",
-                  fontSize: "0.9rem",
-                  flexShrink: 0,
-                }}
-              >
-                <I n="stars" />
-              </span>
               <span style={{ textAlign: "left" }}>
                 <strong style={{ display: "block", lineHeight: 1.15 }}>
                   {profile.name}
