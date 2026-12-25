@@ -85,10 +85,8 @@ export function GoogleAuthButton({
           {status === "checking"
             ? "Connecting Google…"
             : status === "error"
-              ? "Retry Google sign-in"
-              : signIn
-                ? "Sign in with Google"
-                : "Sign up with Google"}
+              ? "Retry Continue with Google"
+              : "Continue with Google"}
         </button>
       ) : !googleConfigured || status === "error" ? (
         <button

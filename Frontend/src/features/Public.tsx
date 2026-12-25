@@ -18,7 +18,9 @@ import { isApiConfigured } from "../api/client";
 import { classCodeForGrade, learningApi } from "../api/learning";
 import {
   firebaseConfigured,
+  reloadCurrentUser,
   sendPasswordReset,
+  sendVerificationEmail,
   signInWithEmail,
   signUpWithEmail,
 } from "../services/firebase";
@@ -87,6 +89,10 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
   const [password, setPassword] = useState("");
   const [useDemo, setUseDemo] = useState(!firebaseConfigured);
   const [submitting, setSubmitting] = useState(false);
+  const [pendingVerifyEmail, setPendingVerifyEmail] = useState<string | null>(
+    null,
+  );
+  const [pendingDraft, setPendingDraft] = useState<Registration | null>(null);
   const [firebaseUser, setFirebaseUser] = useState<User | null>(null);
   const [googleKey, linkGoogle] = useState("");
   const [error, showError] = useState("");
@@ -124,24 +130,75 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       );
     }
   }
+  async function completeFirebaseLogin(
+    user: User,
+    registration?: Registration,
+  ) {
+    const synced = await syncWithBackend();
+    const existing = signInWithFirebaseUser(user.uid);
+    const fallbackDraft: Registration = registration ?? {
+      name: user.displayName || user.email?.split("@")[0] || "Student",
+      grade: requestedClass?.grade ?? "3",
+      board: boardNames[0],
+      preference: preferences[0],
+    };
+    const baseStudent =
+      existing ??
+      signUpWithFirebaseUser(fallbackDraft, user.uid, user.email);
+    const student = synced
+      ? { ...baseStudent, role: synced.role }
+      : baseStudent;
+    await syncLearningProfile(student);
+    if (!existing) {
+      set(student.id + ".preference", fallbackDraft.preference);
+      notice("Your learning space is ready.");
+    }
+    openStudent(student);
+  }
   async function handleFirebaseGoogle(user: User) {
+    showError("");
+    setSubmitting(true);
     try {
-      const synced = await syncWithBackend();
-      const existing = signInWithFirebaseUser(user.uid);
-      if (existing) {
-        const nextStudent = synced ? { ...existing, role: synced.role } : existing;
-        await syncLearningProfile(nextStudent);
-        return openStudent(nextStudent);
-      }
-      setFirebaseUser(user);
-      setEmail(user.email || "");
-      showError("");
-      save({ ...draft, name: user.displayName || "" });
-      if (sign) navigate("/register", { replace: true });
+      await completeFirebaseLogin(user);
     } catch {
       showError(
         "We couldn’t open this profile. Check browser storage and try again.",
       );
+    } finally {
+      setSubmitting(false);
+    }
+  }
+  async function handleCheckVerification() {
+    showError("");
+    setSubmitting(true);
+    try {
+      const refreshed = await reloadCurrentUser();
+      if (!refreshed) {
+        showError("Session expired. Please sign in with your email and password.");
+        setPendingVerifyEmail(null);
+        return;
+      }
+      if (!refreshed.emailVerified) {
+        showError(
+          "Your email is not verified yet. Open the link in your inbox, then try again.",
+        );
+        return;
+      }
+      setPendingVerifyEmail(null);
+      await completeFirebaseLogin(refreshed, pendingDraft ?? undefined);
+    } catch (err) {
+      showError(firebaseErrorMessage(err));
+    } finally {
+      setSubmitting(false);
+    }
+  }
+  async function handleResendVerification() {
+    showError("");
+    try {
+      await sendVerificationEmail();
+      notice("Verification email sent. Check your inbox.");
+    } catch (err) {
+      showError(firebaseErrorMessage(err));
     }
   }
   async function handlePasswordReset() {
@@ -168,25 +225,15 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       setSubmitting(true);
       try {
         const user = await signInWithEmail(email, password);
-        const synced = await syncWithBackend();
-        const existing = signInWithFirebaseUser(user.uid);
-        const baseStudent =
-          existing ??
-          signUpWithFirebaseUser(
-            {
-              name: user.displayName || email.split("@")[0] || "Student",
-              grade: "LKG",
-              board: boardNames[0],
-              preference: preferences[0],
-            },
-            user.uid,
-            user.email,
+        if (!user.emailVerified) {
+          setPendingDraft(null);
+          setPendingVerifyEmail(user.email || email.trim());
+          showError(
+            "Please verify your email address before signing in. Check your inbox for the verification link.",
           );
-        const nextStudent = synced
-          ? { ...baseStudent, role: synced.role }
-          : baseStudent;
-        await syncLearningProfile(nextStudent);
-        openStudent(nextStudent);
+          return;
+        }
+        await completeFirebaseLogin(user);
       } catch (err) {
         showError(firebaseErrorMessage(err));
       } finally {
@@ -211,18 +258,15 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       if (firebaseConfigured) {
         setSubmitting(true);
         try {
-          const user =
-            firebaseUser ??
-            (await signUpWithEmail(email, password, draft.name));
-          const synced = await syncWithBackend();
-          const baseStudent = signUpWithFirebaseUser(draft, user.uid, user.email);
-          const student = synced
-            ? { ...baseStudent, role: synced.role }
-            : baseStudent;
-          await syncLearningProfile(student);
-          set(student.id + ".preference", draft.preference);
-          notice("Your learning space is ready.");
-          openStudent(student);
+          if (firebaseUser) {
+            await completeFirebaseLogin(firebaseUser, draft);
+            return;
+          }
+          const user = await signUpWithEmail(email, password, draft.name);
+          await sendVerificationEmail(user);
+          setPendingDraft(draft);
+          setPendingVerifyEmail(user.email || email.trim());
+          notice("Verification email sent. Check your inbox.");
         } catch (err) {
           showError(firebaseErrorMessage(err));
         } finally {
@@ -277,7 +321,53 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
               aria-label="Signup progress"
             />
           )}
-          <h1 aria-live="polite">{sign ? "Welcome back." : headings[index]}</h1>
+          <h1 aria-live="polite">
+            {pendingVerifyEmail
+              ? "Verify your email."
+              : sign
+                ? "Welcome back."
+                : headings[index]}
+          </h1>
+          {pendingVerifyEmail ? (
+            <div className="stack">
+              <p>
+                We sent a verification link to <strong>{pendingVerifyEmail}</strong>.
+                Click the link in your inbox, then press{" "}
+                <strong>I&apos;ve verified my email</strong> to enter.
+              </p>
+              {error && <p role="alert">{error}</p>}
+              <div className="actions">
+                <button
+                  type="button"
+                  className="btn"
+                  disabled={submitting}
+                  onClick={() => void handleCheckVerification()}
+                >
+                  {submitting ? "Checking…" : "I've verified my email"}{" "}
+                  <I n="arrow-right" />
+                </button>
+                <button
+                  type="button"
+                  className="btn secondary"
+                  disabled={submitting}
+                  onClick={() => void handleResendVerification()}
+                >
+                  Resend verification email
+                </button>
+              </div>
+              <button
+                type="button"
+                className="text-button"
+                onClick={() => {
+                  setPendingVerifyEmail(null);
+                  showError("");
+                }}
+              >
+                Use a different email
+              </button>
+            </div>
+          ) : (
+            <>
           {(sign || index === 0) &&
             ((googleKey || firebaseUser) && !sign ? (
               <div className="google-connected">
@@ -493,6 +583,8 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
                 Sign in
               </Link>
             </p>
+          )}
+            </>
           )}
         </form>
       </main>

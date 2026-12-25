@@ -5,6 +5,7 @@ import {
   getAuth,
   GoogleAuthProvider,
   onAuthStateChanged,
+  sendEmailVerification,
   sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signInWithPopup,
@@ -84,6 +85,21 @@ export async function signInWithGooglePopup(): Promise<User> {
 
 export async function sendPasswordReset(email: string): Promise<void> {
   await sendPasswordResetEmail(getFirebaseAuth(), email.trim());
+}
+
+export async function sendVerificationEmail(user?: User): Promise<void> {
+  const target = user ?? getFirebaseAuth().currentUser;
+  if (!target) {
+    throw new Error("No signed-in user available for verification.");
+  }
+  await sendEmailVerification(target);
+}
+
+export async function reloadCurrentUser(): Promise<User | null> {
+  const user = getFirebaseAuth().currentUser;
+  if (!user) return null;
+  await user.reload();
+  return getFirebaseAuth().currentUser;
 }
 
 export async function firebaseSignOut(): Promise<void> {
