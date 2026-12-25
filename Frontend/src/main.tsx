@@ -15,6 +15,7 @@ import { pages } from "./data/catalog";
 import { homeFor } from "./services/auth";
 import { Landing } from "./features/Landing";
 import { Onboarding } from "./features/Public";
+import { ProfilePage } from "./features/ProfilePage";
 import { SyllabiBrowser } from "./features/SyllabiBrowser";
 import { AdminSyllabi } from "./features/AdminSyllabi";
 import { AdminDocuments } from "./features/AdminDocuments";
@@ -87,6 +88,15 @@ function App() {
         <Route path="/onboarding/:step" element={<Onboarding />} />
         <Route path="/login" element={<Navigate to="/signin" replace />} />
         <Route path="/signup" element={<Navigate to="/register" replace />} />
+        <Route path="/profile-setup" element={<ProfilePage setup />} />
+        <Route
+          path="/profile"
+          element={
+            <RequireAuth>
+              <ProfilePage />
+            </RequireAuth>
+          }
+        />
         <Route
           path="/syllabi"
           element={

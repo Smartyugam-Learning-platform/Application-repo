@@ -31,7 +31,6 @@ import {
   signInWithFirebaseUser,
   signInWithGoogle,
   signUp,
-  signUpWithFirebaseUser,
   type Profile,
   type Registration,
 } from "../services/auth";
@@ -58,8 +57,12 @@ function firebaseErrorMessage(err: unknown): string {
     typeof err === "object" && err && "code" in err
       ? String((err as { code?: unknown }).code)
       : "";
-  if (code === "auth/invalid-credential" || code === "auth/wrong-password" || code === "auth/user-not-found")
-    return "Invalid email or password.";
+  if (
+    code === "auth/invalid-credential" ||
+    code === "auth/wrong-password" ||
+    code === "auth/user-not-found"
+  )
+    return "No account found or invalid email/password. Please sign up first.";
   if (code === "auth/email-already-in-use")
     return "An account with this email already exists. Try signing in.";
   if (code === "auth/weak-password")
@@ -87,23 +90,24 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
   });
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [confirmPassword, setConfirmPassword] = useState("");
   const [useDemo, setUseDemo] = useState(!firebaseConfigured);
   const [submitting, setSubmitting] = useState(false);
   const [pendingVerifyEmail, setPendingVerifyEmail] = useState<string | null>(
     null,
   );
-  const [pendingDraft, setPendingDraft] = useState<Registration | null>(null);
-  const [firebaseUser, setFirebaseUser] = useState<User | null>(null);
   const [googleKey, linkGoogle] = useState("");
   const [error, showError] = useState("");
+
   if (profile) return <Navigate replace to={homeFor(profile)} />;
-  if (!sign && (index < 0 || (index > 0 && draft.name.trim().length < 2)))
+  if (!sign && !firebaseConfigured && (index < 0 || (index > 0 && draft.name.trim().length < 2)))
     return <Navigate replace to="/register" />;
 
   function openStudent(student: Profile) {
     enter(student);
     navigate(homeFor(student), { replace: true });
   }
+
   async function syncLearningProfile(student: Profile) {
     if (!isApiConfigured()) return;
     try {
@@ -116,6 +120,22 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       // Fall back to local profile state if backend profile endpoint is unavailable.
     }
   }
+
+  async function proceedAfterFirebaseAuth(user: User) {
+    const synced = await syncWithBackend();
+    const existing = signInWithFirebaseUser(user.uid);
+    if (existing) {
+      const nextStudent = synced ? { ...existing, role: synced.role } : existing;
+      await syncLearningProfile(nextStudent);
+      openStudent(nextStudent);
+      return;
+    }
+    const setupPath = requestedClass
+      ? `/profile-setup?class=${encodeURIComponent(requestedClass.id)}`
+      : "/profile-setup";
+    navigate(setupPath, { replace: true });
+  }
+
   function google(key: string) {
     try {
       const existing = signInWithGoogle(key);
@@ -130,36 +150,12 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       );
     }
   }
-  async function completeFirebaseLogin(
-    user: User,
-    registration?: Registration,
-  ) {
-    const synced = await syncWithBackend();
-    const existing = signInWithFirebaseUser(user.uid);
-    const fallbackDraft: Registration = registration ?? {
-      name: user.displayName || user.email?.split("@")[0] || "Student",
-      grade: requestedClass?.grade ?? "3",
-      board: boardNames[0],
-      preference: preferences[0],
-    };
-    const baseStudent =
-      existing ??
-      signUpWithFirebaseUser(fallbackDraft, user.uid, user.email);
-    const student = synced
-      ? { ...baseStudent, role: synced.role }
-      : baseStudent;
-    await syncLearningProfile(student);
-    if (!existing) {
-      set(student.id + ".preference", fallbackDraft.preference);
-      notice("Your learning space is ready.");
-    }
-    openStudent(student);
-  }
+
   async function handleFirebaseGoogle(user: User) {
     showError("");
     setSubmitting(true);
     try {
-      await completeFirebaseLogin(user);
+      await proceedAfterFirebaseAuth(user);
     } catch {
       showError(
         "We couldn’t open this profile. Check browser storage and try again.",
@@ -168,6 +164,7 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       setSubmitting(false);
     }
   }
+
   async function handleCheckVerification() {
     showError("");
     setSubmitting(true);
@@ -185,13 +182,14 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
         return;
       }
       setPendingVerifyEmail(null);
-      await completeFirebaseLogin(refreshed, pendingDraft ?? undefined);
+      await proceedAfterFirebaseAuth(refreshed);
     } catch (err) {
       showError(firebaseErrorMessage(err));
     } finally {
       setSubmitting(false);
     }
   }
+
   async function handleResendVerification() {
     showError("");
     try {
@@ -201,6 +199,7 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       showError(firebaseErrorMessage(err));
     }
   }
+
   async function handlePasswordReset() {
     showError("");
     if (!email.trim()) {
@@ -214,9 +213,11 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       showError(firebaseErrorMessage(err));
     }
   }
+
   async function submit(event: FormEvent) {
     event.preventDefault();
     showError("");
+
     if (sign && firebaseConfigured && !useDemo) {
       if (!email.trim() || !password) {
         showError("Enter your email and password.");
@@ -226,14 +227,13 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       try {
         const user = await signInWithEmail(email, password);
         if (!user.emailVerified) {
-          setPendingDraft(null);
           setPendingVerifyEmail(user.email || email.trim());
           showError(
             "Please verify your email address before signing in. Check your inbox for the verification link.",
           );
           return;
         }
-        await completeFirebaseLogin(user);
+        await proceedAfterFirebaseAuth(user);
       } catch (err) {
         showError(firebaseErrorMessage(err));
       } finally {
@@ -241,39 +241,42 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
       }
       return;
     }
+
+    if (!sign && firebaseConfigured) {
+      if (!email.trim()) {
+        showError("Enter a valid email address.");
+        return;
+      }
+      if (password.length < 6) {
+        showError("Password must be at least 6 characters.");
+        return;
+      }
+      if (password !== confirmPassword) {
+        showError("Passwords do not match.");
+        return;
+      }
+      setSubmitting(true);
+      try {
+        const user = await signUpWithEmail(email, password);
+        await sendVerificationEmail(user);
+        setPendingVerifyEmail(user.email || email.trim());
+        notice("Verification email sent. Check your inbox.");
+      } catch (err) {
+        showError(firebaseErrorMessage(err));
+      } finally {
+        setSubmitting(false);
+      }
+      return;
+    }
+
     try {
       if (sign) return openStudent(signIn(selected));
       if (draft.name.trim().length < 2) {
         showError("Enter a nickname with at least two characters.");
         return;
       }
-      if (firebaseConfigured && !firebaseUser && index === 0) {
-        if (!email.trim() || password.length < 6) {
-          showError("Enter a valid email and a password of at least 6 characters.");
-          return;
-        }
-      }
       if (index < steps.length - 1)
         return navigate(pathFor(index + 1), { replace: true });
-      if (firebaseConfigured) {
-        setSubmitting(true);
-        try {
-          if (firebaseUser) {
-            await completeFirebaseLogin(firebaseUser, draft);
-            return;
-          }
-          const user = await signUpWithEmail(email, password, draft.name);
-          await sendVerificationEmail(user);
-          setPendingDraft(draft);
-          setPendingVerifyEmail(user.email || email.trim());
-          notice("Verification email sent. Check your inbox.");
-        } catch (err) {
-          showError(firebaseErrorMessage(err));
-        } finally {
-          setSubmitting(false);
-        }
-        return;
-      }
       const student = signUp(draft, googleKey);
       set(student.id + ".preference", draft.preference);
       notice("Your learning space is ready.");
@@ -294,6 +297,7 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
           to={sign ? "/register" : "/signin"}
           onClick={() => {
             linkGoogle("");
+            setPendingVerifyEmail(null);
             showError("");
           }}
         >
@@ -310,11 +314,11 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
             <I n="arrow-left" /> Back to home
           </Link>
           <div className="kicker">
-            {sign
+            {sign || firebaseConfigured
               ? "LITTLE EXPLORERS · LKG TO CLASS 5"
               : "GETTING STARTED · STEP " + (index + 1) + " OF " + steps.length}
           </div>
-          {!sign && (
+          {!sign && !firebaseConfigured && (
             <progress
               value={index + 1}
               max={steps.length}
@@ -326,14 +330,17 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
               ? "Verify your email."
               : sign
                 ? "Welcome back."
-                : headings[index]}
+                : firebaseConfigured
+                  ? "Create your account."
+                  : headings[index]}
           </h1>
           {pendingVerifyEmail ? (
             <div className="stack">
               <p>
                 We sent a verification link to <strong>{pendingVerifyEmail}</strong>.
                 Click the link in your inbox, then press{" "}
-                <strong>I&apos;ve verified my email</strong> to enter.
+                <strong>I&apos;ve verified my email</strong> to complete your
+                profile.
               </p>
               {error && <p role="alert">{error}</p>}
               <div className="actions">
@@ -368,125 +375,119 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
             </div>
           ) : (
             <>
-          {(sign || index === 0) &&
-            ((googleKey || firebaseUser) && !sign ? (
-              <div className="google-connected">
-                <img src="/art/google-g.png" alt="" width={20} height={20} />
-                Google account selected
-                <button
-                  type="button"
-                  className="text-button"
-                  onClick={() => {
-                    linkGoogle("");
-                    setFirebaseUser(null);
-                  }}
-                >
-                  Disconnect
-                </button>
-              </div>
-            ) : (
-              <GoogleAuthButton
-                key={sign ? "signin" : "register"}
-                signIn={sign}
-                onSuccess={google}
-                onFirebaseSuccess={handleFirebaseGoogle}
-              />
-            ))}
-          {sign ? (
-            firebaseConfigured && !useDemo ? (
-              <>
-                <p>Sign in with your SMARTYUGAM email and password.</p>
-                <label>
-                  Email
-                  <input
-                    type="email"
-                    required
-                    autoComplete="email"
-                    placeholder="student@example.com"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
+              {(sign || index === 0 || firebaseConfigured) &&
+                (googleKey && !sign ? (
+                  <div className="google-connected">
+                    <img src="/art/google-g.png" alt="" width={20} height={20} />
+                    Google account selected
+                    <button
+                      type="button"
+                      className="text-button"
+                      onClick={() => linkGoogle("")}
+                    >
+                      Disconnect
+                    </button>
+                  </div>
+                ) : (
+                  <GoogleAuthButton
+                    key={sign ? "signin" : "register"}
+                    signIn={sign}
+                    onSuccess={google}
+                    onFirebaseSuccess={handleFirebaseGoogle}
                   />
-                </label>
-                <label>
-                  Password
-                  <input
-                    type="password"
-                    required
-                    autoComplete="current-password"
-                    placeholder="Enter your password"
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
-                  />
-                </label>
-                <div style={{ display: "flex", justifyContent: "space-between", gap: "1rem", flexWrap: "wrap" }}>
-                  <button
-                    type="button"
-                    className="text-button"
-                    onClick={handlePasswordReset}
-                  >
-                    Forgot password?
-                  </button>
-                  <button
-                    type="button"
-                    className="text-button"
-                    onClick={() => {
-                      showError("");
-                      setUseDemo(true);
-                    }}
-                  >
-                    Use a demo profile instead
-                  </button>
-                </div>
-              </>
-            ) : (
-              <>
-                <p>Choose a local demo profile to enter your learning village.</p>
-                <label>
-                  Student profile
-                  <select value={selected} onChange={(e) => pick(e.target.value)}>
-                    {students.map((s) => (
-                      <option key={s.id} value={s.id}>
-                        {s.name} · {gradeName(s.grade)} · {s.board}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                {firebaseConfigured && (
-                  <button
-                    type="button"
-                    className="text-button"
-                    onClick={() => {
-                      showError("");
-                      setUseDemo(false);
-                    }}
-                  >
-                    Sign in with email instead
-                  </button>
-                )}
-              </>
-            )
-          ) : index === 0 ? (
-            <>
-              <p>
-                {requestedClass &&
-                  "Signing up for " + requestedClass.displayName + ". "}
-                {firebaseConfigured
-                  ? "Create your student account to start learning."
-                  : "Use a nickname for this demo. Progress stays in this browser."}
-              </p>
-              <label>
-                Student nickname
-                <input
-                  required
-                  autoComplete="off"
-                  maxLength={40}
-                  placeholder="e.g. Alex"
-                  value={draft.name}
-                  onChange={(e) => save({ ...draft, name: e.target.value })}
-                />
-              </label>
-              {firebaseConfigured && !firebaseUser && (
+                ))}
+              {sign ? (
+                firebaseConfigured && !useDemo ? (
+                  <>
+                    <p>Sign in with your email and password.</p>
+                    <label>
+                      Email
+                      <input
+                        type="email"
+                        required
+                        autoComplete="email"
+                        placeholder="student@example.com"
+                        value={email}
+                        onChange={(e) => setEmail(e.target.value)}
+                      />
+                    </label>
+                    <label>
+                      Password
+                      <input
+                        type="password"
+                        required
+                        autoComplete="current-password"
+                        placeholder="Enter your password"
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                      />
+                    </label>
+                    <div
+                      style={{
+                        display: "flex",
+                        justifyContent: "space-between",
+                        gap: "1rem",
+                        flexWrap: "wrap",
+                      }}
+                    >
+                      <button
+                        type="button"
+                        className="text-button"
+                        onClick={handlePasswordReset}
+                      >
+                        Forgot password?
+                      </button>
+                      <button
+                        type="button"
+                        className="text-button"
+                        onClick={() => {
+                          showError("");
+                          setUseDemo(true);
+                        }}
+                      >
+                        Use a demo profile instead
+                      </button>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <p>
+                      Choose a local demo profile to enter your learning village.
+                    </p>
+                    <label>
+                      Student profile
+                      <select
+                        value={selected}
+                        onChange={(e) => pick(e.target.value)}
+                      >
+                        {students.map((s) => (
+                          <option key={s.id} value={s.id}>
+                            {s.name} · {gradeName(s.grade)} · {s.board}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    {firebaseConfigured && (
+                      <button
+                        type="button"
+                        className="text-button"
+                        onClick={() => {
+                          showError("");
+                          setUseDemo(false);
+                        }}
+                      >
+                        Sign in with email instead
+                      </button>
+                    )}
+                  </>
+                )
+              ) : firebaseConfigured ? (
                 <>
+                  <p>
+                    {requestedClass &&
+                      "Signing up for " + requestedClass.displayName + ". "}
+                    Enter your email and password to create your account.
+                  </p>
                   <label>
                     Email
                     <input
@@ -510,80 +511,113 @@ export function Onboarding({ sign = false }: { sign?: boolean }) {
                       onChange={(e) => setPassword(e.target.value)}
                     />
                   </label>
+                  <label>
+                    Confirm password
+                    <input
+                      type="password"
+                      required
+                      minLength={6}
+                      autoComplete="new-password"
+                      placeholder="Re-enter your password"
+                      value={confirmPassword}
+                      onChange={(e) => setConfirmPassword(e.target.value)}
+                    />
+                  </label>
                 </>
+              ) : index === 0 ? (
+                <>
+                  <p>
+                    {requestedClass &&
+                      "Signing up for " + requestedClass.displayName + ". "}
+                    Use a nickname for this demo. Progress stays in this browser.
+                  </p>
+                  <label>
+                    Student nickname
+                    <input
+                      required
+                      autoComplete="off"
+                      maxLength={40}
+                      placeholder="e.g. Alex"
+                      value={draft.name}
+                      onChange={(e) => save({ ...draft, name: e.target.value })}
+                    />
+                  </label>
+                </>
+              ) : index === 2 ? (
+                <DictSelect
+                  label="Class level"
+                  value={gradeName(draft.grade)}
+                  items={classes.map((c) => c.displayName)}
+                  change={(label) => {
+                    const choice = classes.find((c) => c.displayName === label);
+                    if (choice) save({ ...draft, grade: choice.grade });
+                  }}
+                />
+              ) : (
+                (index === 1 ? boardNames : preferences).map((option, i) => {
+                  const field = index === 1 ? "board" : "preference";
+                  const chosen = option === draft[field];
+                  return (
+                    <button
+                      type="button"
+                      key={option}
+                      aria-pressed={chosen}
+                      className={"choice " + (chosen ? "selected" : "")}
+                      onClick={() => save({ ...draft, [field]: option })}
+                    >
+                      <I n={["book", "lightbulb", "mic", "pencil"][i]} />
+                      <span>{option}</span>
+                      <I n={chosen ? "check-circle-fill" : "circle"} />
+                    </button>
+                  );
+                })
               )}
-            </>
-          ) : index === 2 ? (
-            <DictSelect
-              label="Class level"
-              value={gradeName(draft.grade)}
-              items={classes.map((c) => c.displayName)}
-              change={(label) => {
-                const choice = classes.find((c) => c.displayName === label);
-                if (choice) save({ ...draft, grade: choice.grade });
-              }}
-            />
-          ) : (
-            (index === 1 ? boardNames : preferences).map((option, i) => {
-              const field = index === 1 ? "board" : "preference";
-              const chosen = option === draft[field];
-              return (
-                <button
-                  type="button"
-                  key={option}
-                  aria-pressed={chosen}
-                  className={"choice " + (chosen ? "selected" : "")}
-                  onClick={() => save({ ...draft, [field]: option })}
-                >
-                  <I n={["book", "lightbulb", "mic", "pencil"][i]} />
-                  <span>{option}</span>
-                  <I n={chosen ? "check-circle-fill" : "circle"} />
+              {error && <p role="alert">{error}</p>}
+              <div className="actions">
+                {!sign && !firebaseConfigured && index > 0 && (
+                  <button
+                    type="button"
+                    className="btn secondary"
+                    onClick={() =>
+                      navigate(pathFor(index - 1), { replace: true })
+                    }
+                  >
+                    Back
+                  </button>
+                )}
+                <button type="submit" className="btn" disabled={submitting}>
+                  {submitting
+                    ? "Please wait…"
+                    : sign
+                      ? "Sign in"
+                      : firebaseConfigured
+                        ? "Create account"
+                        : index === steps.length - 1
+                          ? "Enter my village"
+                          : "Continue"}{" "}
+                  <I n="arrow-right" />
                 </button>
-              );
-            })
-          )}
-          {error && <p role="alert">{error}</p>}
-          <div className="actions">
-            {!sign && index > 0 && (
-              <button
-                type="button"
-                className="btn secondary"
-                onClick={() => navigate(pathFor(index - 1), { replace: true })}
-              >
-                Back
-              </button>
-            )}
-            <button type="submit" className="btn" disabled={submitting}>
-              {submitting
-                ? "Please wait…"
-                : sign
-                  ? "Sign in"
-                  : index === steps.length - 1
-                    ? "Enter my village"
-                    : "Continue"}{" "}
-              <I n="arrow-right" />
-            </button>
-          </div>
-          {sign ? (
-            <p>
-              New here?{" "}
-              <Link replace className="text-button" to="/register">
-                Create a student profile
-              </Link>
-            </p>
-          ) : (
-            <p>
-              Already have a profile?{" "}
-              <Link
-                replace
-                className="text-button"
-                to="/signin"
-                onClick={() => linkGoogle("")}
-              >
-                Sign in
-              </Link>
-            </p>
-          )}
+              </div>
+              {sign ? (
+                <p>
+                  New here?{" "}
+                  <Link replace className="text-button" to="/register">
+                    Create a student account
+                  </Link>
+                </p>
+              ) : (
+                <p>
+                  Already have an account?{" "}
+                  <Link
+                    replace
+                    className="text-button"
+                    to="/signin"
+                    onClick={() => linkGoogle("")}
+                  >
+                    Sign in
+                  </Link>
+                </p>
+              )}
             </>
           )}
         </form>

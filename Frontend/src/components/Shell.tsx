@@ -235,6 +235,13 @@ export function Shell({
               <section>
                 <h3>Curriculum & Library</h3>
                 <div className="drawer-links">
+                  <Link className="drawer-link" to="/profile" onClick={closeMenu}>
+                    <I n="person" />
+                    <span>
+                      <strong>Student Profile</strong>
+                      <small>Edit nickname, standard, and syllabus</small>
+                    </span>
+                  </Link>
                   <Link className="drawer-link" to="/syllabi" onClick={closeMenu}>
                     <I n="book" />
                     <span>
@@ -301,6 +308,13 @@ export function Shell({
             {profile.name} · {gradeName(profile.grade)} · {profile.board}
           </p>
           <div className="actions">
+            <Link
+              className="btn secondary"
+              to="/profile"
+              onClick={() => D(false)}
+            >
+              Edit profile
+            </Link>
             <button className="btn" onClick={() => leaveWorkspace("/")}>
               Sign out
             </button>

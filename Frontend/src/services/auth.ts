@@ -13,6 +13,7 @@ export type Profile = {
   firebaseUid?: string;
   email?: string;
   role?: UserRole;
+  school?: string;
 };
 export type Registration = Pick<Profile, "name" | "grade" | "board"> & {
   preference: string;
@@ -97,6 +98,8 @@ export function signUpWithFirebaseUser(
   { name, grade, board }: Registration,
   uid: string,
   email?: string | null,
+  role: UserRole = "student",
+  school?: string,
 ) {
   const existing = signInWithFirebaseUser(uid);
   if (existing) return existing;
@@ -109,7 +112,8 @@ export function signUpWithFirebaseUser(
     world: "explorers",
     firebaseUid: uid,
     email: email || undefined,
-    role: "student",
+    role,
+    school: school?.trim() || undefined,
   };
   if (
     !classFor(profile) ||
@@ -121,6 +125,31 @@ export function signUpWithFirebaseUser(
   accounts.google["firebase:" + uid] = profile.id;
   localStorage.setItem(directoryKey, JSON.stringify(accounts));
   return startSession(profile);
+}
+
+export function updateStudentProfile(
+  id: string,
+  updates: Partial<Pick<Profile, "name" | "grade" | "board" | "school" | "role">>,
+): Profile {
+  const accounts = directory();
+  const index = accounts.students.findIndex((s) => s.id === id);
+  if (index < 0) throw new Error("Student profile not found.");
+  const current = accounts.students[index];
+  const next: Profile = {
+    ...current,
+    ...updates,
+    name: (updates.name ?? current.name).trim(),
+    school:
+      updates.school !== undefined
+        ? updates.school.trim() || undefined
+        : current.school,
+  };
+  if (!classFor(next) || !boardNames.includes(next.board) || next.name.length < 2) {
+    throw new Error("Invalid student profile.");
+  }
+  accounts.students[index] = next;
+  localStorage.setItem(directoryKey, JSON.stringify(accounts));
+  return startSession(next);
 }
 
 export function signUp(
