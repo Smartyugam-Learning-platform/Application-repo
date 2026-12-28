@@ -25,15 +25,43 @@ from app.schemas.learning import (
 )
 
 
+async def get_profile(db: AsyncSession, user_id: UUID) -> StudentProfileOut | None:
+    """Return the authenticated user's student profile if it exists."""
+    profile = await learning_repository.get_student_profile(db, user_id)
+    if profile is None:
+        return None
+    return StudentProfileOut.model_validate(profile)
+
+
 async def update_profile(
     db: AsyncSession, user_id: UUID, payload: StudentProfileUpdate
 ) -> StudentProfileOut:
     """Update or create the authenticated user's student profile."""
     profile = await learning_repository.get_student_profile(db, user_id)
+    updates = payload.model_dump(exclude_unset=True)
     if profile is None:
         profile = StudentProfile(user_id=user_id)
         db.add(profile)
-    for field, value in payload.model_dump(exclude_unset=True).items():
+    else:
+        locked_grade = profile.grade_code
+        locked_board = profile.board
+        if (
+            locked_grade
+            and "grade_code" in updates
+            and updates["grade_code"] is not None
+            and updates["grade_code"] != locked_grade
+        ) or (
+            locked_board
+            and "board" in updates
+            and updates["board"] is not None
+            and updates["board"] != locked_board
+        ):
+            raise DomainError(
+                "Standard and syllabus are locked once set.",
+                code="profile_track_locked",
+                status_code=409,
+            )
+    for field, value in updates.items():
         setattr(profile, field, value)
     profile.updated_at = datetime.now(timezone.utc)
     await db.commit()

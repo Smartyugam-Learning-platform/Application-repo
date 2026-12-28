@@ -23,6 +23,14 @@ from app.services import learning_service
 router = APIRouter(prefix="/learning", tags=["learning"])
 
 
+@router.get("/profile", response_model=StudentProfileOut | None)
+async def get_profile(
+	user: User = Depends(get_current_user),
+	db: AsyncSession = Depends(get_db),
+) -> StudentProfileOut | None:
+	return await learning_service.get_profile(db, user.id)
+
+
 @router.patch("/profile", response_model=StudentProfileOut)
 async def update_profile(
 	payload: StudentProfileUpdate,
