@@ -67,6 +67,7 @@ class QuizAttemptCreate(BaseModel):
     score: int = Field(ge=0)
     total: int = Field(ge=0)
     answers: dict[str, object] = Field(default_factory=dict)
+    idempotency_key: str | None = Field(default=None, min_length=1, max_length=128)
 
 
 class QuizAttemptOut(BaseModel):

@@ -18,7 +18,10 @@ class Syllabus(TimestampMixin, Base):
 	"""Course syllabus metadata and its associated documents."""
 
 	__tablename__ = "syllabi"
-	__table_args__ = (Index("ix_syllabi_class_code", "class_code"),)
+	__table_args__ = (
+		Index("ix_syllabi_class_code", "class_code"),
+		Index("ix_syllabi_board", "board"),
+	)
 
 	id: Mapped[UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid4)
 	owner_id: Mapped[UUID] = mapped_column(
@@ -27,6 +30,7 @@ class Syllabus(TimestampMixin, Base):
 	title: Mapped[str] = mapped_column(String(255), nullable=False)
 	course_code: Mapped[str | None] = mapped_column(String(100), nullable=True)
 	class_code: Mapped[str | None] = mapped_column(String(20), nullable=True)
+	board: Mapped[str | None] = mapped_column(String(100), nullable=True)
 	published: Mapped[bool] = mapped_column(
 		Boolean, nullable=False, default=False, server_default=text("false")
 	)

@@ -25,15 +25,43 @@ from app.schemas.learning import (
 )
 
 
+async def get_profile(db: AsyncSession, user_id: UUID) -> StudentProfileOut | None:
+    """Return the authenticated user's student profile if it exists."""
+    profile = await learning_repository.get_student_profile(db, user_id)
+    if profile is None:
+        return None
+    return StudentProfileOut.model_validate(profile)
+
+
 async def update_profile(
     db: AsyncSession, user_id: UUID, payload: StudentProfileUpdate
 ) -> StudentProfileOut:
     """Update or create the authenticated user's student profile."""
     profile = await learning_repository.get_student_profile(db, user_id)
+    updates = payload.model_dump(exclude_unset=True)
     if profile is None:
         profile = StudentProfile(user_id=user_id)
         db.add(profile)
-    for field, value in payload.model_dump(exclude_unset=True).items():
+    else:
+        locked_grade = profile.grade_code
+        locked_board = profile.board
+        if (
+            locked_grade
+            and "grade_code" in updates
+            and updates["grade_code"] is not None
+            and updates["grade_code"] != locked_grade
+        ) or (
+            locked_board
+            and "board" in updates
+            and updates["board"] is not None
+            and updates["board"] != locked_board
+        ):
+            raise DomainError(
+                "Standard and syllabus are locked once set.",
+                code="profile_track_locked",
+                status_code=409,
+            )
+    for field, value in updates.items():
         setattr(profile, field, value)
     profile.updated_at = datetime.now(timezone.utc)
     await db.commit()
@@ -41,9 +69,13 @@ async def update_profile(
     return StudentProfileOut.model_validate(profile)
 
 
-async def get_class_catalog(db: AsyncSession, class_code: str) -> ClassCatalogOut:
+async def get_class_catalog(
+    db: AsyncSession, class_code: str, board: str | None = None
+) -> ClassCatalogOut:
     """Assemble a class catalog from published syllabi and completed document pages."""
-    syllabi = await learning_repository.get_published_catalog(db, class_code)
+    syllabi = await learning_repository.get_published_catalog(
+        db, class_code, board=board
+    ) if board else await learning_repository.get_published_catalog(db, class_code)
     pages = await learning_repository.get_completed_document_pages(
         db, [syllabus.id for syllabus in syllabi]
     )
@@ -131,9 +163,13 @@ async def update_progress(
 
 
 async def save_quiz_attempt(
-    db: AsyncSession, user_id: UUID, payload: QuizAttemptCreate
+    db: AsyncSession,
+    user_id: UUID,
+    payload: QuizAttemptCreate,
+    *,
+    idempotency_key: str | None = None,
 ) -> QuizAttemptOut:
-    """Persist a quiz attempt owned by the authenticated user."""
+    """Persist a quiz attempt owned by the authenticated user idempotently."""
     if payload.total == 0 or payload.score > payload.total:
         raise DomainError(
             "Quiz score must be between zero and the total number of questions.",
@@ -145,6 +181,13 @@ async def save_quiz_attempt(
     )
     if chapter_row is None:
         raise NotFoundError("Published lesson not found.")
+    effective_key = idempotency_key or payload.idempotency_key
+    if effective_key:
+        existing = await learning_repository.find_quiz_attempt_by_idempotency(
+            db, user_id, effective_key
+        )
+        if existing is not None:
+            return QuizAttemptOut.model_validate(existing)
     attempt = QuizAttempt(
         user_id=user_id,
         chapter_id=payload.chapter_id,
@@ -152,6 +195,7 @@ async def save_quiz_attempt(
         score=payload.score,
         total=payload.total,
         answers=payload.answers,
+        idempotency_key=effective_key,
     )
     db.add(attempt)
     await db.commit()

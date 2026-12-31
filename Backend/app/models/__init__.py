@@ -8,6 +8,7 @@ from app.models.conversation import Conversation
 from app.models.document import Document
 from app.models.document_chunk import DocumentChunk
 from app.models.document_page import DocumentPage
+from app.models.explorers_state import ExplorersState
 from app.models.ingestion_job import IngestionJob
 from app.models.lesson_completion import LessonCompletion
 from app.models.outbox_event import OutboxEvent
@@ -28,6 +29,7 @@ __all__ = [
 	"Document",
 	"DocumentChunk",
 	"DocumentPage",
+	"ExplorersState",
 	"IngestionJob",
 	"LessonCompletion",
 	"OutboxEvent",

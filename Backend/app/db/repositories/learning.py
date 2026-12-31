@@ -2,7 +2,7 @@
 
 from uuid import UUID
 
-from sqlalchemy import select
+from sqlalchemy import or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
@@ -30,15 +30,31 @@ async def get_student_profile(db: AsyncSession, user_id: UUID) -> StudentProfile
     return await db.get(StudentProfile, user_id)
 
 
-async def get_published_catalog(db: AsyncSession, class_code: str) -> list[Syllabus]:
+async def get_published_catalog(
+    db: AsyncSession, class_code: str, board: str | None = None
+) -> list[Syllabus]:
+    statement = select(Syllabus).where(
+        Syllabus.class_code == class_code,
+        Syllabus.published.is_(True),
+    )
+    if board:
+        statement = statement.where(
+            or_(Syllabus.board == board, Syllabus.board.is_(None))
+        )
+    result = await db.execute(_catalog_options(statement.order_by(Syllabus.title)))
+    return list(result.scalars().unique().all())
+
+
+async def find_quiz_attempt_by_idempotency(
+    db: AsyncSession, user_id: UUID, idempotency_key: str
+) -> QuizAttempt | None:
     result = await db.execute(
-        _catalog_options(
-            select(Syllabus)
-            .where(Syllabus.class_code == class_code, Syllabus.published.is_(True))
-            .order_by(Syllabus.title)
+        select(QuizAttempt).where(
+            QuizAttempt.user_id == user_id,
+            QuizAttempt.idempotency_key == idempotency_key,
         )
     )
-    return list(result.scalars().unique().all())
+    return result.scalar_one_or_none()
 
 
 async def get_published_chapter(

@@ -2,7 +2,7 @@
 
 from uuid import UUID
 
-from fastapi import APIRouter, Depends, status
+from fastapi import APIRouter, Depends, Header, Query, status
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.dependencies import get_current_user, get_db
@@ -23,6 +23,14 @@ from app.services import learning_service
 router = APIRouter(prefix="/learning", tags=["learning"])
 
 
+@router.get("/profile", response_model=StudentProfileOut | None)
+async def get_profile(
+	user: User = Depends(get_current_user),
+	db: AsyncSession = Depends(get_db),
+) -> StudentProfileOut | None:
+	return await learning_service.get_profile(db, user.id)
+
+
 @router.patch("/profile", response_model=StudentProfileOut)
 async def update_profile(
 	payload: StudentProfileUpdate,
@@ -35,9 +43,12 @@ async def update_profile(
 @router.get("/catalog/{class_code}", response_model=ClassCatalogOut)
 async def get_class_catalog(
 	class_code: str,
+	board: str | None = Query(default=None, max_length=100),
 	user: User = Depends(get_current_user),
 	db: AsyncSession = Depends(get_db),
 ) -> ClassCatalogOut:
+	if board:
+		return await learning_service.get_class_catalog(db, class_code, board=board)
 	return await learning_service.get_class_catalog(db, class_code)
 
 
@@ -75,10 +86,13 @@ async def update_progress(
 )
 async def create_quiz_attempt(
 	payload: QuizAttemptCreate,
+	idempotency_key: str | None = Header(default=None, alias="Idempotency-Key"),
 	user: User = Depends(get_current_user),
 	db: AsyncSession = Depends(get_db),
 ) -> QuizAttemptOut:
-	return await learning_service.save_quiz_attempt(db, user.id, payload)
+	return await learning_service.save_quiz_attempt(
+		db, user.id, payload, idempotency_key=idempotency_key
+	)
 
 
 @router.get("/quiz-attempts", response_model=list[QuizAttemptOut])
