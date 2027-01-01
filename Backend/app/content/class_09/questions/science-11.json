@@ -1,0 +1,36 @@
+[
+ {
+  "id": "science-11-q02",
+  "kind": "mcq",
+  "prompt": "Change in the number of neutrons in an atom changes it to",
+  "options": [
+   "an ion.",
+   "an isotope.",
+   "an isobar.",
+   "another element."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-11-q03",
+  "kind": "mcq",
+  "prompt": "The term nucleons refer to",
+  "options": [
+   "protons and electrons",
+   "only neutrons",
+   "electrons and neutrons",
+   "protons and neutrons"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

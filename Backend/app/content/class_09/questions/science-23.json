@@ -1,0 +1,172 @@
+[
+ {
+  "id": "science-23-q01",
+  "kind": "mcq",
+  "prompt": "The production and management of fish is called",
+  "options": [
+   "Pisciculture",
+   "Sericulture",
+   "Aquaculture",
+   "Monoculture"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q02",
+  "kind": "mcq",
+  "prompt": "Which one of the following is not an exotic breed of cow?",
+  "options": [
+   "Jersey",
+   "Holstein-Friesan",
+   "Sahiwal",
+   "Brown Swiss"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q03",
+  "kind": "mcq",
+  "prompt": "Which one of the following is an Italian species of honey bee?",
+  "options": [
+   "Apis mellifera",
+   "Apis dorsata",
+   "Apis florae",
+   "Apis cerana"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q04",
+  "kind": "mcq",
+  "prompt": "Which one of the following is not an Indian major carp?",
+  "options": [
+   "Rohu",
+   "Catla",
+   "Mrigal",
+   "Singhara"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q05",
+  "kind": "mcq",
+  "prompt": "Drones in the honey bee colony are formed from",
+  "options": [
+   "unfertilized egg",
+   "fertilized egg",
+   "parthenogenesis",
+   "both b and c"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q06",
+  "kind": "mcq",
+  "prompt": "Which of the following is an high milk yielding variety of cow?",
+  "options": [
+   "Holstein- Friesan",
+   "Dorset",
+   "Sahiwal",
+   "Red Sindhi"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q07",
+  "kind": "mcq",
+  "prompt": "Which Indian variety of honey bee is commonly used for apiculture?",
+  "options": [
+   "Apis dorsata",
+   "Apis florea",
+   "Apis mellifera",
+   "Apis indica"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q08",
+  "kind": "mcq",
+  "prompt": "_____ is the method of growing plants without soil.",
+  "options": [
+   "Horticulture",
+   "Hydroponics",
+   "Pomology",
+   "None of these."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q09",
+  "kind": "mcq",
+  "prompt": "The symbiotic association of fungi and vascular plants is",
+  "options": [
+   "Lichen",
+   "Rhizobium",
+   "Mycorrhizae",
+   "Azotobacter"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-23-q10",
+  "kind": "mcq",
+  "prompt": "The plant body of mushroom is",
+  "options": [
+   "Spawn",
+   "Mycelium",
+   "Leaf",
+   "All of these"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

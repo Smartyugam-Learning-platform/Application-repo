@@ -1,0 +1,87 @@
+[
+ {
+  "id": "science-07-q01",
+  "kind": "mcq",
+  "prompt": "Calorie is the unit of",
+  "options": [
+   "heat",
+   "work",
+   "temperature",
+   "food"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-07-q02",
+  "kind": "mcq",
+  "prompt": "SI unit of temperature is",
+  "options": [
+   "fahrenheit",
+   "joule",
+   "celsius",
+   "kelvin"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-07-q03",
+  "kind": "mcq",
+  "prompt": "Two cylindrical rods of same length have the area of cross section in the ratio 2:1. If both the rods are made up of same material, which of them conduct heat faster?",
+  "options": [
+   "Both rods",
+   "Rod-2",
+   "Rod-1",
+   "None of them"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-07-q04",
+  "kind": "mcq",
+  "prompt": "In which mode of transfer of heat, molecules pass on heat energy to neighbouring molecules without actually moving from their positions?",
+  "options": [
+   "Radiation",
+   "Conduction",
+   "Convection",
+   "Both B and C"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-07-q05",
+  "kind": "mcq",
+  "prompt": "A device in which the loss of heat due to conduction, convection and radiation is minimized is",
+  "options": [
+   "solar cell",
+   "solar cooker",
+   "thermometer",
+   "thermos flask"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

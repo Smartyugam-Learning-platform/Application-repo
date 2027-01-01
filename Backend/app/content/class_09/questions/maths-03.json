@@ -1,0 +1,274 @@
+[
+ {
+  "id": "maths-03-q01",
+  "kind": "mcq",
+  "prompt": "If x³ + 6x² + kx + 6 is exactly divisible by (x + 2), then k = ?",
+  "options": [
+   "–6",
+   "–7",
+   "–8",
+   "11"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "Put x = –2: –8 + 24 – 2k + 6 = 0, so k = 11.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q02",
+  "kind": "mcq",
+  "prompt": "The root of the polynomial equation 2x + 3 = 0 is",
+  "options": [
+   "1/3",
+   "–1/3",
+   "–3/2",
+   "–2/3"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "2x = –3, so x = –3/2.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q03",
+  "kind": "mcq",
+  "prompt": "The type of the polynomial 4 – 3x³ is",
+  "options": [
+   "constant polynomial",
+   "linear polynomial",
+   "quadratic polynomial",
+   "cubic polynomial."
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "The highest power of x is 3.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q04",
+  "kind": "mcq",
+  "prompt": "If x⁵¹ + 51 is divided by x + 1, then the remainder is",
+  "options": [
+   "0",
+   "1",
+   "49",
+   "50"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "Put x = –1: –1 + 51 = 50.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q05",
+  "kind": "mcq",
+  "prompt": "The zero of the polynomial 2x + 5 is",
+  "options": [
+   "5/2",
+   "–5/2",
+   "2/5",
+   "–2/5"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "2x + 5 = 0 gives x = –5/2.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q06",
+  "kind": "mcq",
+  "prompt": "The sum of the polynomials p(x) = x³ – x² – 2, q(x) = x² – 3x + 1",
+  "options": [
+   "x³ – 3x – 1",
+   "x³ + 2x² – 1",
+   "x³ – 2x² – 3x",
+   "x³ – 2x² + 3x – 1"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "The x² terms cancel.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q07",
+  "kind": "mcq",
+  "prompt": "Degree of the polynomial (y³ – 2)(y³ + 1) is",
+  "options": [
+   "9",
+   "2",
+   "3",
+   "6"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "y³ × y³ = y⁶.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q09",
+  "kind": "mcq",
+  "prompt": "If p(a) = 0 then (x – a) is a ___________ of p(x)",
+  "options": [
+   "divisor",
+   "quotient",
+   "remainder",
+   "factor"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "This is the factor theorem.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q12",
+  "kind": "mcq",
+  "prompt": "If x – 3 is a factor of p(x), then the remainder is",
+  "options": [
+   "3",
+   "–3",
+   "p(3)",
+   "p(–3)"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "The remainder theorem gives p(3).",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q15",
+  "kind": "mcq",
+  "prompt": "If (x + 5) and (x – 3) are the factors of ax² + bx + c, then values of a, b and c are",
+  "options": [
+   "1, 2, 3",
+   "1, 2, 15",
+   "1, 2, –15",
+   "1, –2, 15"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "(x + 5)(x – 3) = x² + 2x – 15.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q16",
+  "kind": "mcq",
+  "prompt": "Cubic polynomial may have maximum of ___________ linear factors",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "The degree is 3.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q17",
+  "kind": "mcq",
+  "prompt": "Degree of the constant polynomial is __________",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "A constant c is c·x⁰.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q18",
+  "kind": "mcq",
+  "prompt": "Find the value of m from the equation 2x + 3y = m. If its one solution is x = 2 and y = –2.",
+  "options": [
+   "2",
+   "–2",
+   "10",
+   "0"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "2(2) + 3(–2) = –2.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q20",
+  "kind": "mcq",
+  "prompt": "Which of the following is a solution of the equation 2x – y = 6",
+  "options": [
+   "(2, 4)",
+   "(4, 2)",
+   "(3, –1)",
+   "(0, 6)"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "2(4) – 2 = 6.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q21",
+  "kind": "mcq",
+  "prompt": "If (2, 3) is a solution of linear equation 2x + 3y = k then, the value of k is",
+  "options": [
+   "12",
+   "6",
+   "0",
+   "13"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "2(2) + 3(3) = 13.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-03-q28",
+  "kind": "mcq",
+  "prompt": "GCD of any two prime numbers is __________",
+  "options": [
+   "–1",
+   "0",
+   "1",
+   "2"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "Two different primes share no factor other than 1.",
+  "marks": 1,
+  "page": null
+ }
+]

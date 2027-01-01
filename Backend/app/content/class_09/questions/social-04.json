@@ -1,0 +1,36 @@
+[
+ {
+  "id": "social-04-q01",
+  "kind": "mcq",
+  "prompt": "Identify the founder of a new sect who exemplified simplicity and self-denial.",
+  "options": [
+   "Buddha",
+   "Lao-tze",
+   "Confucius",
+   "Zoroaster"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-04-q02",
+  "kind": "mcq",
+  "prompt": "The Magadha king influenced by the teachings of Mahavira",
+  "options": [
+   "Dhananandha",
+   "Chandragupta",
+   "Bimbisara",
+   "Shishunaga"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -4,7 +4,7 @@ import asyncio
 import json
 from urllib.request import Request, urlopen
 
-from app.ai.llm.base import TutorGenerationRequest
+from app.ai.llm.base import ACADEMIC_PROMPT, TutorGenerationRequest
 from app.ai.llm.providers.mock import MockLLMProvider
 
 
@@ -26,7 +26,9 @@ class OllamaLLMProvider:
                     {
                         "role": "system",
                         "content": (
-                            "You are Momo, a gentle primary-school tutor "
+                            ACADEMIC_PROMPT.format(req=req)
+                            if req.persona == "academic"
+                            else "You are Momo, a gentle primary-school tutor "
                             f"({req.grade_code}, {req.board}). Answer in 2-4 simple sentences."
                         ),
                     },

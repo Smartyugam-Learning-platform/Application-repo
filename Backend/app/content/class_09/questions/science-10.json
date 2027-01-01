@@ -1,0 +1,70 @@
+[
+ {
+  "id": "science-10-q01",
+  "kind": "mcq",
+  "prompt": "The separation of denser particles from lighter particles done by rotation at high speed is called _____",
+  "options": [
+   "Filtration",
+   "sedimentation",
+   "decantation",
+   "centrifugation"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-10-q02",
+  "kind": "mcq",
+  "prompt": "Among the following _____ is a mixture",
+  "options": [
+   "Common Salt",
+   "Juice",
+   "Carbon dioxide",
+   "Pure Silver"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-10-q03",
+  "kind": "mcq",
+  "prompt": "When we mix a drop of ink in water we get a _____",
+  "options": [
+   "Heterogeneous Mixture",
+   "Compound",
+   "Homogeneous Mixture",
+   "Suspension"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-10-q05",
+  "kind": "mcq",
+  "prompt": "_____ has the same properties throughout the sample",
+  "options": [
+   "Pure substance",
+   "Mixture",
+   "Colloid",
+   "Suspension"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

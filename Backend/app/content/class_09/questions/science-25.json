@@ -1,0 +1,87 @@
+[
+ {
+  "id": "science-25-q01",
+  "kind": "mcq",
+  "prompt": "_____ is a structured delivery of information.",
+  "options": [
+   "Slide Show",
+   "Page",
+   "WordArt",
+   "Presentation"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-25-q02",
+  "kind": "mcq",
+  "prompt": "The slides are grouped together in a sequence to form _____",
+  "options": [
+   "slide show",
+   "charts",
+   "page",
+   "messages"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-25-q03",
+  "kind": "mcq",
+  "prompt": "A presentation consists of many _____",
+  "options": [
+   "pages",
+   "slides",
+   "placeholders",
+   "messages"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-25-q04",
+  "kind": "mcq",
+  "prompt": "which key should be pressed to run a slide show ?",
+  "options": [
+   "F1",
+   "Tab",
+   "F5",
+   "F2"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-25-q05",
+  "kind": "mcq",
+  "prompt": "_____ is used to insert attractive text in the slide.",
+  "options": [
+   "Slide Show",
+   "Word Art",
+   "Text",
+   "Header and Footer"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

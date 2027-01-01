@@ -1,0 +1,36 @@
+[
+ {
+  "id": "social-17-q01",
+  "kind": "mcq",
+  "prompt": "Assertion(A): Ozone layer in the stratosphere is considered as a protective shield. Reason(R): It prevents the UV radiation from reaching the earth’s surface.",
+  "options": [
+   "A and R are correct and A explains R",
+   "A and R are correct, but A does not explain R",
+   "A is incorrect but R is correct",
+   "Both A and R are incorrect"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-17-q02",
+  "kind": "mcq",
+  "prompt": "Assertion(A): In tertiary activities, instead of producing goods by themselves, they are in the process of production. Reason(R): People in Tertiary activities are purely eco friendly.",
+  "options": [
+   "Both A and R are incorrect",
+   "A and R are correct but A does not explain R",
+   "A is correct and R is incorrect",
+   "A and R are correct and A explains R"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "science-21-q01",
+  "kind": "mcq",
+  "prompt": "The nutrient required in trace amounts to accomplish various body functions is _____",
+  "options": [
+   "carbohydrate",
+   "protein",
+   "vitamin",
+   "fat"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-21-q02",
+  "kind": "mcq",
+  "prompt": "The physician who discovered that scurvy can be cured by ingestion of citrus fruits is _____",
+  "options": [
+   "James Lind",
+   "Louis Pasteur",
+   "Charles Darwin",
+   "Isaac Newton"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-21-q03",
+  "kind": "mcq",
+  "prompt": "The sprouting of onion and potatoes can be delayed by the process of _____",
+  "options": [
+   "freezing",
+   "irradiation",
+   "salting",
+   "canning"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-21-q04",
+  "kind": "mcq",
+  "prompt": "Food and Adulteration Act was enforced by Government of India in the year _____",
+  "options": [
+   "1964",
+   "1954",
+   "1950",
+   "1963"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-21-q05",
+  "kind": "mcq",
+  "prompt": "An internal factor responsible for spoilage of food is _____",
+  "options": [
+   "wax coating",
+   "contaminated utensils",
+   "moisture content in food",
+   "synthetic preservatives"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "science-13-q01",
+  "kind": "mcq",
+  "prompt": "Number of valence electrons in carbon is",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-13-q02",
+  "kind": "mcq",
+  "prompt": "Sodium having atomic number 11, is ready to _____ electron/ electrons to attain the nearest noble gas electronic configuration.",
+  "options": [
+   "gain one",
+   "gain two",
+   "lose one",
+   "lose two"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-13-q03",
+  "kind": "mcq",
+  "prompt": "The element that would form anion by gaining electrons in a chemical reaction is _____",
+  "options": [
+   "potassium",
+   "calcium",
+   "fluorine",
+   "iron"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-13-q04",
+  "kind": "mcq",
+  "prompt": "Bond formed between a metal and non metal atom is usually _____",
+  "options": [
+   "ionic bond",
+   "covalent bond",
+   "coordinate bond"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-13-q05",
+  "kind": "mcq",
+  "prompt": "_____ compounds have high melting and boiling points.",
+  "options": [
+   "Covalent",
+   "Coordinate",
+   "Ionic"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-13-q08",
+  "kind": "mcq",
+  "prompt": "Elements with stable electronic configurations have eight electrons in their valence shell. They are _____",
+  "options": [
+   "halogens",
+   "metals",
+   "noble gases",
+   "non metals"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

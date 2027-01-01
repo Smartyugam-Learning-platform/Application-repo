@@ -1,0 +1,87 @@
+[
+ {
+  "id": "social-19-q01",
+  "kind": "mcq",
+  "prompt": "One among the following is not the first responder in case of a disaster.",
+  "options": [
+   "police officers",
+   "firefighters",
+   "insurance agents",
+   "emergency medical technicians"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-19-q02",
+  "kind": "mcq",
+  "prompt": "‘Drop, Cover, Hold’ is a mock drill avowal for",
+  "options": [
+   "Fire",
+   "Earthquake",
+   "Tsunami",
+   "Riot"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-19-q03",
+  "kind": "mcq",
+  "prompt": "When you happen to see a fire break out, you will make a call to",
+  "options": [
+   "114",
+   "112",
+   "115",
+   "118"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-19-q04",
+  "kind": "mcq",
+  "prompt": "Which of the following statements is untrue?",
+  "options": [
+   "‘Stop, Drop, Roll’ is for fire.",
+   "‘Drop, Cover, Hold’ is for an earthquake.",
+   "‘If sea water recedes back, run to higher places’ is for flood.",
+   "‘If gunshots are heard, drop to the ground and cover the head with hand’ is for riot."
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-19-q05",
+  "kind": "mcq",
+  "prompt": "Which of the following statements belongs to responding to earthquake?",
+  "options": [
+   "Avoid, any place where police or security forces action is in progress.",
+   "Know the height of your street above sea level and the distance of your street from the coast.",
+   "Stay away from glass, windows, outside doors and walls and anything that could fall.",
+   "Before opening a door, feel it with the back of your hand."
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "id": "science-17-q01",
+  "kind": "mcq",
+  "prompt": "Find the group having only marine members.",
+  "options": [
+   "Mollusca",
+   "Coelenterata",
+   "Echinodermata",
+   "Porifera"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-17-q02",
+  "kind": "mcq",
+  "prompt": "Mesoglea is present in",
+  "options": [
+   "Porifera",
+   "Coelenterata",
+   "Annelida",
+   "Arthropoda"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-17-q03",
+  "kind": "mcq",
+  "prompt": "Which one of the following pairs is not a poikilothermic animal?",
+  "options": [
+   "Fishes and Amphibians",
+   "Amphibians and Aves",
+   "Aves and Mammals",
+   "Reptiles and Mammals"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-17-q04",
+  "kind": "mcq",
+  "prompt": "Identify the animal having four chambered heart.",
+  "options": [
+   "Lizard",
+   "Snake",
+   "Crocodile",
+   "Calotes"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-17-q05",
+  "kind": "mcq",
+  "prompt": "The animal without skull is",
+  "options": [
+   "Acrania",
+   "Acephalia",
+   "Apteria",
+   "Acoelomate"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-17-q06",
+  "kind": "mcq",
+  "prompt": "Hermaphrodite organisms are",
+  "options": [
+   "Hydra, Tape worm, Earthworm, Amphioxus",
+   "Hydra, Tape worm, Earthworm, Ascidian",
+   "Hydra, Tape worm, Earthworm, Balanoglossus",
+   "Hydra, Tape worm, Ascaris, Earthworm"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-17-q07",
+  "kind": "mcq",
+  "prompt": "Poikilothermic organisms are",
+  "options": [
+   "Fish, Frog, Lizard, Man",
+   "Fish, Frog, Lizard, Cow",
+   "Fish, Frog, Lizard, Snake",
+   "Fish, Frog, Lizard, Crow"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

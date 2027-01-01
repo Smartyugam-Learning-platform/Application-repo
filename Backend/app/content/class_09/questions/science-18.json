@@ -1,0 +1,104 @@
+[
+ {
+  "id": "science-18-q01",
+  "kind": "mcq",
+  "prompt": "The tissue composed of living thin walled polyhedral cell is",
+  "options": [
+   "parenchyma",
+   "collenchyma",
+   "sclerenchyma",
+   "None of above"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-18-q02",
+  "kind": "mcq",
+  "prompt": "The fibres consists of",
+  "options": [
+   "parenchyma",
+   "sclerenchyma",
+   "collenchyma",
+   "None of above"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-18-q03",
+  "kind": "mcq",
+  "prompt": "Companion cells are closely associated with",
+  "options": [
+   "sieve elements",
+   "vessel elements",
+   "trichomes",
+   "guard cells."
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-18-q04",
+  "kind": "mcq",
+  "prompt": "Which of the following is a complex tissue?",
+  "options": [
+   "Parenchyma",
+   "Collenchyma",
+   "Xylem",
+   "Sclerenchyma"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-18-q05",
+  "kind": "mcq",
+  "prompt": "Aerenchyma is found in",
+  "options": [
+   "epiphytes",
+   "hydrophytes",
+   "halophytes",
+   "xerophytes"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-18-q07",
+  "kind": "mcq",
+  "prompt": "Nerve cell does not contains",
+  "options": [
+   "axon",
+   "nerve endings",
+   "tendons",
+   "dendrites"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

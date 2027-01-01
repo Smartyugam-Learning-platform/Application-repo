@@ -1,0 +1,70 @@
+[
+ {
+  "id": "social-07-q01",
+  "kind": "mcq",
+  "prompt": "_____ was the second stronghold of Ala-ud-din Khalji’s expanding Kingdom.",
+  "options": [
+   "Daulatabad",
+   "Delhi",
+   "Madurai",
+   "Bidar"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-07-q02",
+  "kind": "mcq",
+  "prompt": "The Deccan Sultanates were conquered by _____",
+  "options": [
+   "Ala-ud-din Khilji",
+   "Ala-ud-din Bahman- shah",
+   "Aurangzeb",
+   "Malik Kafur"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-07-q03",
+  "kind": "mcq",
+  "prompt": "The establishment of _____ empire changed the administrative and institutional structures of South India.",
+  "options": [
+   "Bahmani",
+   "Vijayanagar",
+   "Mughal",
+   "Nayak"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-07-q04",
+  "kind": "mcq",
+  "prompt": "Krishnadeva Raya was a contemporary of _____",
+  "options": [
+   "Babur",
+   "Humayun",
+   "Akbar",
+   "Shershah"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "english-06-q01",
+  "kind": "mcq",
+  "prompt": "Mother was excited because _____",
+  "options": [
+   "her son would be home in the spring",
+   "her son was coming back to earth",
+   "it was her first visit to the moon",
+   "her son was going to another galaxy"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "english-06-q02",
+  "kind": "mcq",
+  "prompt": "On weekdays, as Mother went about the chores_____",
+  "options": [
+   "she constantly thought of her son",
+   "she was always tired",
+   "her singing would be soft and almost inaudible",
+   "her singing was muted and a little sad"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "english-06-q03",
+  "kind": "mcq",
+  "prompt": "_____ occupies more than a hundred square kilometres on the moon.",
+  "options": [
+   "Selenopolis",
+   "Metropolis",
+   "Astrodrome",
+   "Orchards"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "english-06-q04",
+  "kind": "mcq",
+  "prompt": "The Community of Nations Square is where people_____",
+  "options": [
+   "live on the moon",
+   "work on the moon",
+   "walk on the moon",
+   "of different nationalities come after work"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "english-06-q05",
+  "kind": "mcq",
+  "prompt": "They are planning an expedition to a neighbouring _____",
+  "options": [
+   "galaxy",
+   "country",
+   "planet",
+   "star"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

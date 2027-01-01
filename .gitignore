@@ -33,3 +33,7 @@ pnpm-debug.log*
 .idea/
 .DS_Store
 Thumbs.db
+
+# The textbook source files are their own repository. The website uses Backend/app/content.
+/Dataset/
+*.tsbuildinfo

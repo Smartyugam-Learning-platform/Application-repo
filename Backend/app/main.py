@@ -2,6 +2,7 @@
 
 from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
+from threading import Thread
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -12,11 +13,13 @@ from app.core.exceptions import register_exception_handlers
 from app.core.logging import configure_logging
 from app.core.middleware import CorrelationIdMiddleware
 from app.db.session import dispose_engine
+from app.services import textbook_search
 
 
 @asynccontextmanager
 async def lifespan(application: FastAPI) -> AsyncIterator[None]:
-	"""Dispose database resources cleanly when the application shuts down."""
+	"""Prepare the textbook search, and dispose database resources on shutdown."""
+	Thread(target=textbook_search.index, name="textbook-search", daemon=True).start()
 	yield
 	await dispose_engine()
 

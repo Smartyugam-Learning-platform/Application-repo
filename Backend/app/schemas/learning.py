@@ -12,6 +12,8 @@ class StudentProfileUpdate(BaseModel):
     grade_code: str | None = Field(default=None, min_length=1, max_length=20)
     board: str | None = Field(default=None, max_length=100)
     language: str | None = Field(default=None, max_length=32)
+    nickname: str | None = Field(default=None, max_length=80)
+    school: str | None = Field(default=None, max_length=120)
 
 
 class StudentProfileOut(BaseModel):
@@ -20,6 +22,8 @@ class StudentProfileOut(BaseModel):
     grade_code: str | None
     board: str | None
     language: str | None
+    nickname: str | None = None
+    school: str | None = None
     updated_at: datetime
 
 

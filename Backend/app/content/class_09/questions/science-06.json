@@ -1,0 +1,98 @@
+[
+ {
+  "id": "science-06-q01",
+  "kind": "mcq",
+  "prompt": "A ray of light passes from one medium to another medium. Refraction takes place when angle of incidence is",
+  "options": [
+   "0°",
+   "45°",
+   "90°"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-06-q02",
+  "kind": "mcq",
+  "prompt": "_____ is used as reflectors in torchlight.",
+  "options": [
+   "Concave mirror",
+   "Plane mirror",
+   "Convex mirror"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-06-q03",
+  "kind": "mcq",
+  "prompt": "We can create enlarged, virtual images with",
+  "options": [
+   "concave mirror",
+   "plane mirror",
+   "convex mirror"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-06-q04",
+  "kind": "mcq",
+  "prompt": "When the reflecting surface is curved outwards the mirror formed will be",
+  "options": [
+   "concave mirror",
+   "convex mirror",
+   "plane mirror"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-06-q05",
+  "kind": "mcq",
+  "prompt": "When a beam of white light passes through a prism it gets",
+  "options": [
+   "reflected",
+   "only deviated",
+   "deviated and dispersed"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-06-q06",
+  "kind": "mcq",
+  "prompt": "The speed of light is maximum in",
+  "options": [
+   "vacuum",
+   "glass",
+   "diamond"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

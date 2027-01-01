@@ -1,0 +1,53 @@
+[
+ {
+  "id": "science-05-q01",
+  "kind": "mcq",
+  "prompt": "Which of the following converts electrical energy into mechanical energy?",
+  "options": [
+   "Motor",
+   "Battery",
+   "Generator",
+   "Switch"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-05-q03",
+  "kind": "mcq",
+  "prompt": "The part of the AC generator that passes the current from the armature coil to the external circuit is",
+  "options": [
+   "field magnet",
+   "split rings",
+   "slip rings",
+   "brushes"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-05-q04",
+  "kind": "mcq",
+  "prompt": "The unit of magnetic flux density is",
+  "options": [
+   "Weber",
+   "weber/metre",
+   "weber/meter²",
+   "weber . meter²"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

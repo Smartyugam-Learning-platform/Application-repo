@@ -1,0 +1,42 @@
+/* Smartyugam.Ai colours. Wine and amber are sampled from the logo; the rest is mixed from them. */
+:root {
+  --wine: #8b0e3a;
+  --wine-deep: #5c0826;
+  --amber: #eea92a;
+  --amber-soft: #fdf0d3;
+  --plum: #56285f;
+  --coral: #c2452d;
+  --umber: #6d4520;
+
+  --bg: #f8f5f6;
+  --surface: #ffffff;
+  --sunken: #f6f1f3;
+  --ink: #260a15;
+  --text: #3a2029;
+  --muted: #6c565e;
+  --line: #eadfe3;
+  --line-strong: #9b838c;
+  --primary: var(--wine);
+  --primary-hover: #6f0a2e;
+  --on-primary: #ffffff;
+  --link: var(--wine);
+  --tint: #fbeaf0;
+  --track: #eedfe5;
+  --focus: #b8124d;
+
+  /* Status colours carry meaning and always come with an icon or a word. */
+  --good: #1a6334;
+  --good-bg: #e3f3e7;
+  --warn: #7a4700;
+  --warn-bg: #fdefd0;
+  --bad: #b3261e;
+  --bad-bg: #fdeae7;
+
+  --radius: 18px;
+  --shadow: 0 1px 2px rgb(92 8 38 / 0.04), 0 8px 24px -12px rgb(92 8 38 / 0.12);
+  --lift: 0 2px 4px rgb(92 8 38 / 0.05), 0 22px 44px -20px rgb(92 8 38 / 0.28);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --font: "DM Sans", "Noto Sans Tamil", "Nirmala UI", "Segoe UI", system-ui, sans-serif;
+  --display: "Lexend", "Noto Sans Tamil", "Nirmala UI", "Segoe UI", system-ui, sans-serif;
+}

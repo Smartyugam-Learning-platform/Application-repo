@@ -1,0 +1,155 @@
+[
+ {
+  "id": "maths-02-q01",
+  "kind": "mcq",
+  "prompt": "If n is a natural number then √n is",
+  "options": [
+   "always a natural number.",
+   "always an irrational number.",
+   "always a rational number",
+   "may be rational or irrational"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "√4 = 2 is rational and √2 is irrational.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-02-q02",
+  "kind": "mcq",
+  "prompt": "Which of the following is not true?",
+  "options": [
+   "Every rational number is a real number.",
+   "Every integer is a rational number.",
+   "Every real number is an irrational number.",
+   "Every natural number is a whole number."
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "Real numbers include the rational numbers as well.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-02-q03",
+  "kind": "mcq",
+  "prompt": "Which one of the following, regarding sum of two irrational numbers, is true?",
+  "options": [
+   "always an irrational number.",
+   "may be a rational or an irrational number.",
+   "always a rational number.",
+   "always an integer."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "√2 + (–√2) = 0 is rational, and √2 + √3 is irrational.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-02-q04",
+  "kind": "mcq",
+  "prompt": "Which one of the following has a terminating decimal expansion?",
+  "options": [
+   "5/64",
+   "8/9",
+   "14/15",
+   "1/12"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "64 = 2⁶. A fraction terminates when its denominator has only 2 and 5 as factors.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-02-q07",
+  "kind": "mcq",
+  "prompt": "The smallest rational number by which 1/3 should be multiplied so that its decimal expansion terminates with one place of decimal is",
+  "options": [
+   "1/10",
+   "3/10",
+   "3",
+   "30"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "1/3 × 3/10 = 1/10 = 0.1.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-02-q13",
+  "kind": "mcq",
+  "prompt": "√27 + √12 =",
+  "options": [
+   "√39",
+   "5√6",
+   "5√3",
+   "3√5"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "3√3 + 2√3 = 5√3.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-02-q14",
+  "kind": "mcq",
+  "prompt": "If √80 = k√5, then k =",
+  "options": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "√80 = √(16 × 5) = 4√5.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-02-q15",
+  "kind": "mcq",
+  "prompt": "4√7 × 2√3 =",
+  "options": [
+   "6√10",
+   "8√21",
+   "8√10",
+   "6√21"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "4 × 2 = 8 and √7 × √3 = √21.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-02-q20",
+  "kind": "mcq",
+  "prompt": "The length and breadth of a rectangular plot are 5×10⁵ and 4×10⁴ metres respectively. Its area is ______.",
+  "options": [
+   "9×10¹ m²",
+   "9×10⁹ m²",
+   "2×10¹⁰ m²",
+   "20×10²⁰ m²"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "5 × 4 × 10⁹ = 20 × 10⁹ = 2 × 10¹⁰.",
+  "marks": 1,
+  "page": null
+ }
+]

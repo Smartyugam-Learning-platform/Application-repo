@@ -1,0 +1,70 @@
+[
+ {
+  "id": "science-01-q01",
+  "kind": "mcq",
+  "prompt": "Choose the correct one.",
+  "options": [
+   "mm< cm < m < km",
+   "mm > cm > m > km",
+   "km < m < cm < mm",
+   "mm > m> cm> km"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-01-q02",
+  "kind": "mcq",
+  "prompt": "Rulers, measuring tapes and metre scales are used to measure",
+  "options": [
+   "mass",
+   "weight",
+   "time",
+   "length"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-01-q03",
+  "kind": "mcq",
+  "prompt": "1 metric ton is equal to",
+  "options": [
+   "100 quintals",
+   "10 quintals",
+   "1/10 quintals",
+   "1/100 quintals"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-01-q04",
+  "kind": "mcq",
+  "prompt": "Which among the following is not a device to measure mass?",
+  "options": [
+   "Spring balance",
+   "Beam balance",
+   "Physical balance",
+   "Digital balance"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "social-29-q01",
+  "kind": "mcq",
+  "prompt": "Irrigated land surface out of cultivable land is.",
+  "options": [
+   "27%",
+   "57%",
+   "28%",
+   "49%"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-29-q03",
+  "kind": "mcq",
+  "prompt": "The productivity of paddy during the year 2014-2015",
+  "options": [
+   "3,039 kg",
+   "4,429 kg",
+   "2,775 kg",
+   "3,519 kg"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-29-q04",
+  "kind": "mcq",
+  "prompt": "Both agricultural productivity and food productivity has",
+  "options": [
+   "decreased",
+   "not stable",
+   "remained stable",
+   "increased"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-29-q05",
+  "kind": "mcq",
+  "prompt": "The North-East monsoon period in Tamil Nadu",
+  "options": [
+   "August – October",
+   "September – November",
+   "October – December",
+   "November – January"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

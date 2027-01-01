@@ -1,0 +1,172 @@
+[
+ {
+  "id": "maths-07-q01",
+  "kind": "mcq",
+  "prompt": "The semi-perimeter of a triangle having sides 15 cm, 20 cm and 25 cm is",
+  "options": [
+   "60 cm",
+   "45 cm",
+   "30 cm",
+   "15 cm"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "(15 + 20 + 25) ÷ 2 = 30.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q02",
+  "kind": "mcq",
+  "prompt": "If the sides of a triangle are 3 cm, 4 cm and 5 cm, then the area is",
+  "options": [
+   "3 cm²",
+   "6 cm²",
+   "9 cm²",
+   "12 cm²"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "It is a right triangle: ½ × 3 × 4 = 6.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q03",
+  "kind": "mcq",
+  "prompt": "The perimeter of an equilateral triangle is 30 cm. The area is",
+  "options": [
+   "10√3 cm²",
+   "12√3 cm²",
+   "15√3 cm²",
+   "25√3 cm²"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "Each side is 10 cm: (√3 ÷ 4) × 10² = 25√3.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q04",
+  "kind": "mcq",
+  "prompt": "The lateral surface area of a cube of side 12 cm is",
+  "options": [
+   "144 cm²",
+   "196 cm²",
+   "576 cm²",
+   "664 cm²"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "4 × 12² = 576.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q05",
+  "kind": "mcq",
+  "prompt": "If the lateral surface area of a cube is 600 cm², then the total surface area is",
+  "options": [
+   "150 cm²",
+   "400 cm²",
+   "900 cm²",
+   "1350 cm²"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "One face is 600 ÷ 4 = 150, and 6 × 150 = 900.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q06",
+  "kind": "mcq",
+  "prompt": "The total surface area of a cuboid with dimension 10 cm × 6 cm × 5 cm is",
+  "options": [
+   "280 cm²",
+   "300 cm²",
+   "360 cm²",
+   "600 cm²"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "2(60 + 30 + 50) = 280.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q07",
+  "kind": "mcq",
+  "prompt": "If the ratio of the sides of two cubes are 2:3, then ratio of their surface areas will be",
+  "options": [
+   "4:6",
+   "4:9",
+   "6:9",
+   "16:36"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "2² : 3² = 4 : 9.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q08",
+  "kind": "mcq",
+  "prompt": "The volume of a cuboid is 660 cm³ and the area of the base is 33 cm². Its height is",
+  "options": [
+   "10 cm",
+   "12 cm",
+   "20 cm",
+   "22 cm"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "660 ÷ 33 = 20.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q09",
+  "kind": "mcq",
+  "prompt": "The capacity of a water tank of dimensions 10 m × 5 m × 1.5 m is",
+  "options": [
+   "75 litres",
+   "750 litres",
+   "7500 litres",
+   "75000 litres"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "75 m³ × 1000 = 75000 litres.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-07-q10",
+  "kind": "mcq",
+  "prompt": "The number of bricks each measuring 50 cm × 30 cm × 20 cm that will be required to build a wall whose dimensions are 5 m × 3 m × 2 m is",
+  "options": [
+   "1000",
+   "2000",
+   "3000",
+   "5000"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "(500 × 300 × 200) ÷ (50 × 30 × 20) = 1000.",
+  "marks": 1,
+  "page": null
+ }
+]

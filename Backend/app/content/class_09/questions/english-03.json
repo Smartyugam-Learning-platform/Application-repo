@@ -1,0 +1,53 @@
+[
+ {
+  "id": "english-03-q01",
+  "kind": "mcq",
+  "prompt": "The radio announced that_____",
+  "options": [
+   "the river was above the flood stage.",
+   "the Burnet Dam had given way.",
+   "there will be a cloud burst.",
+   "there will be a cyclone."
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "english-03-q02",
+  "kind": "mcq",
+  "prompt": "Mother couldn’t get home from Mrs. Brant’s because_____",
+  "options": [
+   "it was raining heavily.",
+   "the bridges between home and the town were under water.",
+   "there was an emergency at Mrs. Brant’s house.",
+   "she had broken her leg."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "english-03-q04",
+  "kind": "mcq",
+  "prompt": "There was no power because_____",
+  "options": [
+   "the power house was out of commission.",
+   "the power house was flooded.",
+   "the dam gave away.",
+   "there was fire."
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

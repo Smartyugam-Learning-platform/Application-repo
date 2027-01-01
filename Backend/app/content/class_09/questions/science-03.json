@@ -1,0 +1,53 @@
+[
+ {
+  "id": "science-03-q01",
+  "kind": "mcq",
+  "prompt": "The size of an air bubble rising up in water",
+  "options": [
+   "decreases",
+   "increases",
+   "remains same",
+   "may increase or decrease"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-03-q02",
+  "kind": "mcq",
+  "prompt": "Clouds float in atmosphere because of their low",
+  "options": [
+   "density",
+   "pressure",
+   "velocity",
+   "mass"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-03-q03",
+  "kind": "mcq",
+  "prompt": "In a pressure cooker, the food is cooked faster because",
+  "options": [
+   "increased pressure lowers the boiling point.",
+   "increased pressure raises the boiling point.",
+   "decreased pressure raises the boiling point.",
+   "increased pressure lowers the melting point."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

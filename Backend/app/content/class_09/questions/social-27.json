@@ -1,0 +1,87 @@
+[
+ {
+  "id": "social-27-q01",
+  "kind": "mcq",
+  "prompt": "We take age group _____ years for computation of the workforce.",
+  "options": [
+   "12–60",
+   "15–60",
+   "21–65",
+   "5–14"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-27-q02",
+  "kind": "mcq",
+  "prompt": "Which is the correct sequence of various sectors in GDP of India in the descending order?",
+  "options": [
+   "Primary sector, Secondary sector, Tertiary sector",
+   "Primary sector, Tertiary sector, Secondary sector",
+   "Tertiary sector, Secondary sector, Primary sector",
+   "Secondary sector, Tertiary sector, Primary sector"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-27-q03",
+  "kind": "mcq",
+  "prompt": "Which one of the following sectors is the largest employer in India.",
+  "options": [
+   "Primary Sector",
+   "Secondary Sector",
+   "Tertiary Sector",
+   "Public sector"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-27-q04",
+  "kind": "mcq",
+  "prompt": "Which one of the following is not in Primary Sector",
+  "options": [
+   "Agriculture",
+   "Manufacturing",
+   "Mining",
+   "Fishery"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-27-q06",
+  "kind": "mcq",
+  "prompt": "Tertiary Sector include/s",
+  "options": [
+   "Transport",
+   "Insurance",
+   "Banking",
+   "All of these"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

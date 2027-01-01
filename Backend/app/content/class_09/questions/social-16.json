@@ -1,0 +1,70 @@
+[
+ {
+  "id": "social-16-q01",
+  "kind": "mcq",
+  "prompt": "The coldest biome on Earth is",
+  "options": [
+   "Tundra",
+   "Taiga",
+   "Desert",
+   "Oceans"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-16-q02",
+  "kind": "mcq",
+  "prompt": "This is the smallest unit of biosphere.",
+  "options": [
+   "Ecosystems",
+   "Biome",
+   "Environment",
+   "None of the above"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-16-q03",
+  "kind": "mcq",
+  "prompt": "Nutrients are recycled in the atmosphere with the help of certain micro organisms, referred to as",
+  "options": [
+   "Producers",
+   "Decomposers",
+   "Consumers",
+   "None of the above"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-16-q04",
+  "kind": "mcq",
+  "prompt": "To which climatic conditions are Xerophytic plants specifically adapted to?",
+  "options": [
+   "Saline and sandy",
+   "Limited moisture availability",
+   "Cold temperature",
+   "Humid"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "social-30-q01",
+  "kind": "mcq",
+  "prompt": "According to the 2011 census, the total population of India was _____",
+  "options": [
+   "121 crore",
+   "221 crore",
+   "102 crore",
+   "100 crore"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-30-q02",
+  "kind": "mcq",
+  "prompt": "_____ has recorded the maximum number of emigrants.",
+  "options": [
+   "Ramanathapuram",
+   "Coimbatore",
+   "Chennai",
+   "Vellore"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-30-q03",
+  "kind": "mcq",
+  "prompt": "During 2015, _____ of illiterates were migrants from Tamil Nadu.",
+  "options": [
+   "7%",
+   "175%",
+   "23%",
+   "9%"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-30-q04",
+  "kind": "mcq",
+  "prompt": "The poorer sections of the population migrate _____",
+  "options": [
+   "as a survival strategy",
+   "to improve their living standards",
+   "as a service",
+   "to get experience"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

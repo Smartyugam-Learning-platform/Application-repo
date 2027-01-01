@@ -1,0 +1,274 @@
+[
+ {
+  "id": "social-20-q01",
+  "kind": "mcq",
+  "prompt": "A system of government in which one person reigns supreme, usually a king or queen, is called_____",
+  "options": [
+   "autocracy",
+   "monarchy",
+   "democracy",
+   "republic"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q02",
+  "kind": "mcq",
+  "prompt": "A system of government with absolute power.",
+  "options": [
+   "Aristocracy",
+   "Theocracy",
+   "Democracy",
+   "Autocracy"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q03",
+  "kind": "mcq",
+  "prompt": "Former Soviet Union is an example for _____",
+  "options": [
+   "aristocracy",
+   "theocracy",
+   "oligarchy",
+   "republic"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q04",
+  "kind": "mcq",
+  "prompt": "Select the odd one",
+  "options": [
+   "India",
+   "USA",
+   "France",
+   "Vatican"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q05",
+  "kind": "mcq",
+  "prompt": "Abraham Lincoln was the President of the _____",
+  "options": [
+   "USA",
+   "UK",
+   "USSR",
+   "India"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q06",
+  "kind": "mcq",
+  "prompt": "Kudavolai system was followed by",
+  "options": [
+   "Cheras",
+   "Pandyas",
+   "Cholas",
+   "Kalabhras"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q07",
+  "kind": "mcq",
+  "prompt": "Direct Democracy in olden times existed",
+  "options": [
+   "In the republics of ancient India",
+   "Among the USA",
+   "In the city-state of ancient Greece",
+   "Among the UK"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q08",
+  "kind": "mcq",
+  "prompt": "From which language was the term “Democracy” derived?",
+  "options": [
+   "Greek",
+   "Latin",
+   "Persian",
+   "Arabic"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q09",
+  "kind": "mcq",
+  "prompt": "In democracy the final authority rests with",
+  "options": [
+   "The Parliament",
+   "The People",
+   "The council of Ministers",
+   "The President"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q10",
+  "kind": "mcq",
+  "prompt": "Which one of the country has Presidential form of government",
+  "options": [
+   "India",
+   "Britain",
+   "Canada",
+   "USA"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q11",
+  "kind": "mcq",
+  "prompt": "The largest democratic country in the world is",
+  "options": [
+   "Canada",
+   "India",
+   "USA",
+   "China"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q14",
+  "kind": "mcq",
+  "prompt": "The meaning of Franchise is",
+  "options": [
+   "Right to elect",
+   "Right to vote for the poor",
+   "Right to vote",
+   "Right to vote for the rich"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q15",
+  "kind": "mcq",
+  "prompt": "The grant of universal franchise creates",
+  "options": [
+   "Social equality",
+   "Economic equality",
+   "Political equality",
+   "Legal equality"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q16",
+  "kind": "mcq",
+  "prompt": "Prime Minister of India is appointed by",
+  "options": [
+   "Lok Sabha",
+   "Rajya Sabha",
+   "Speaker",
+   "President"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q17",
+  "kind": "mcq",
+  "prompt": "The President of India can nominate",
+  "options": [
+   "12 members to Lok Sabha",
+   "2 members of Rajya Sabha",
+   "12 members to Rajya Sabha",
+   "14 members of Rajya Sabha"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-20-q18",
+  "kind": "mcq",
+  "prompt": "The First general elections after independence in India were held in",
+  "options": [
+   "1948-49",
+   "1951-52",
+   "1957-58",
+   "1947-48"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

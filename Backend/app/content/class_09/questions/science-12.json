@@ -1,0 +1,53 @@
+[
+ {
+  "id": "science-12-q01",
+  "kind": "mcq",
+  "prompt": "If Dobereiner is related with ‘law of triads’, then Newlands is related with",
+  "options": [
+   "Modern periodic law",
+   "Hund’s rule",
+   "Law of octaves",
+   "Pauli’s Exclusion principle"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-12-q02",
+  "kind": "mcq",
+  "prompt": "Modern periodic law states that the physical and chemical properties of elements are the periodic functions of their",
+  "options": [
+   "atomic numbers",
+   "atomic masses",
+   "similarities",
+   "anomalies"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-12-q03",
+  "kind": "mcq",
+  "prompt": "Elements in the modern periodic table are arranged in _____ groups and _____ periods.",
+  "options": [
+   "7, 18",
+   "18, 7",
+   "17, 8",
+   "8, 17"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,155 @@
+[
+ {
+  "id": "maths-09-q01",
+  "kind": "mcq",
+  "prompt": "A number between 0 and 1 that is used to measure uncertainty is called",
+  "options": [
+   "Random variable",
+   "Trial",
+   "Simple event",
+   "Probability"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-09-q02",
+  "kind": "mcq",
+  "prompt": "Probability lies between",
+  "options": [
+   "–1 and +1",
+   "0 and 1",
+   "0 and 2",
+   "0 and 0.5"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-09-q04",
+  "kind": "mcq",
+  "prompt": "The probability of an event cannot be",
+  "options": [
+   "Equal to zero",
+   "Greater than zero",
+   "Equal to one",
+   "Less than zero"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "Probability is never negative.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-09-q05",
+  "kind": "mcq",
+  "prompt": "The probability of all possible outcomes of a random experiment is always equal to",
+  "options": [
+   "One",
+   "Zero",
+   "Infinity",
+   "Less than one"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-09-q06",
+  "kind": "mcq",
+  "prompt": "If A is any event in S and its complement is A′ then, P(A′) is equal to",
+  "options": [
+   "1",
+   "0",
+   "1 – A",
+   "1 – P(A)"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "P(A) + P(A′) = 1.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-09-q07",
+  "kind": "mcq",
+  "prompt": "Which of the following cannot be taken as probability of an event?",
+  "options": [
+   "0",
+   "0.5",
+   "1",
+   "–1"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "Probability lies between 0 and 1.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-09-q08",
+  "kind": "mcq",
+  "prompt": "A particular result of an experiment is called",
+  "options": [
+   "Trial",
+   "Simple event",
+   "Compound event",
+   "Outcome"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-09-q09",
+  "kind": "mcq",
+  "prompt": "A collection of one or more outcomes of an experiment is called",
+  "options": [
+   "Event",
+   "Outcome",
+   "Sample point",
+   "None of the above"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-09-q10",
+  "kind": "mcq",
+  "prompt": "The six faces of the dice are called equally likely if the dice is",
+  "options": [
+   "Small",
+   "Fair",
+   "Six-faced",
+   "Round"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

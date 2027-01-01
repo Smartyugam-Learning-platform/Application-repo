@@ -1,0 +1,53 @@
+[
+ {
+  "id": "science-24-q02",
+  "kind": "mcq",
+  "prompt": "The ice sheets from the north and south poles and the icecaps on the mountains, get converted into water vapour through the process of_____",
+  "options": [
+   "evaporation",
+   "condensation",
+   "sublimation",
+   "infiltration"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-24-q03",
+  "kind": "mcq",
+  "prompt": "The atmospheric carbon dioxide enters into the plants through the process of _____",
+  "options": [
+   "photosynthesis",
+   "assimilation",
+   "respiration",
+   "decomposition"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-24-q04",
+  "kind": "mcq",
+  "prompt": "Increased amount of _____ in the atmosphere, results in greenhouse effect and global warming",
+  "options": [
+   "carbon monoxide",
+   "sulphur dioxide",
+   "nitrogen dioxide",
+   "carbon dioxide"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

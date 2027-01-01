@@ -1,0 +1,70 @@
+[
+ {
+  "id": "science-19-q01",
+  "kind": "mcq",
+  "prompt": "The tropic movement that helps the climbing vines to find a suitable support is _____",
+  "options": [
+   "Phototropism",
+   "Geotropism",
+   "Thigmotropism",
+   "Chemotropism"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-19-q02",
+  "kind": "mcq",
+  "prompt": "The chemical reaction occurs during photosynthesis is _____",
+  "options": [
+   "CO₂ is reduced and water is oxidized",
+   "water is reduced and CO₂ is oxidized",
+   "both CO₂ and water are oxidized",
+   "both CO₂ and water are produced"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-19-q03",
+  "kind": "mcq",
+  "prompt": "The bending of root of a plant in response to water is called _____",
+  "options": [
+   "Thigmonasty",
+   "Phototropism",
+   "Hydrotropism",
+   "Photonasty"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-19-q04",
+  "kind": "mcq",
+  "prompt": "A growing seedling is kept in the dark room. A burning candle is placed near it for a few days. The tip part of the seedling bends towards the burning candle. This is an example of _____",
+  "options": [
+   "Chemotropism",
+   "Geotropism",
+   "Phototropism",
+   "Thigmotropism"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

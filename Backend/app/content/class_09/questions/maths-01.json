@@ -1,0 +1,206 @@
+[
+ {
+  "id": "maths-01-q02",
+  "kind": "mcq",
+  "prompt": "The set P = {x | x ∈ Z, –1 < x < 1} is a",
+  "options": [
+   "Singleton set",
+   "Power set",
+   "Null set",
+   "Subset"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "The only integer between –1 and 1 is 0, so P = {0}.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q03",
+  "kind": "mcq",
+  "prompt": "If U = {x | x ∈ N, x < 10} and A = {x | x ∈ N, 2 ≤ x < 6} then (A′)′ is",
+  "options": [
+   "{1, 6, 7, 8, 9}",
+   "{1, 2, 3, 4}",
+   "{2, 3, 4, 5}",
+   "{ }"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "(A′)′ = A = {2, 3, 4, 5}.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q04",
+  "kind": "mcq",
+  "prompt": "If B ⊆ A then n(A∩B) is",
+  "options": [
+   "n(A–B)",
+   "n(B)",
+   "n(B – A)",
+   "n(A)"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "When B ⊆ A, A∩B = B.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q05",
+  "kind": "mcq",
+  "prompt": "If A = {x, y, z} then the number of non-empty subsets of A is",
+  "options": [
+   "8",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "2³ – 1 = 7.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q06",
+  "kind": "mcq",
+  "prompt": "Which of the following is correct?",
+  "options": [
+   "∅ ⊆ {a, b}",
+   "∅ ∈ {a, b}",
+   "{a} ∈ {a, b}",
+   "a ⊆ {a, b}"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "The empty set is a subset of every set.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q07",
+  "kind": "mcq",
+  "prompt": "If A∪B = A∩B, then",
+  "options": [
+   "A ≠ B",
+   "A = B",
+   "A ⊂ B",
+   "B ⊂ A"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "The union and the intersection are equal only when the sets are equal.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q08",
+  "kind": "mcq",
+  "prompt": "If B – A is B, then A∩B is",
+  "options": [
+   "A",
+   "B",
+   "U",
+   "∅"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "Nothing is removed from B, so A and B have no common element.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q10",
+  "kind": "mcq",
+  "prompt": "If n(A) = 10 and n(B) = 15, then the minimum and maximum number of elements in A ∩ B is",
+  "options": [
+   "10, 15",
+   "15, 10",
+   "10, 0",
+   "0, 10"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "The sets may have nothing in common, and at most all 10 elements of A are in B.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q11",
+  "kind": "mcq",
+  "prompt": "Let A = {∅} and B = P(A), then A∩B is",
+  "options": [
+   "{ ∅, {∅} }",
+   "{∅}",
+   "∅",
+   "{0}"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "P(A) = { ∅, {∅} }, so the common element is ∅.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q12",
+  "kind": "mcq",
+  "prompt": "In a class of 50 boys, 35 boys play Carrom and 20 boys play Chess then the number of boys play both games is",
+  "options": [
+   "5",
+   "30",
+   "15",
+   "10"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "35 + 20 – 50 = 5.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q18",
+  "kind": "mcq",
+  "prompt": "If J = Set of three sided shapes, K = Set of shapes with two equal sides and L = Set of shapes with right angle, then J ∩ K ∩ L is",
+  "options": [
+   "Set of isosceles triangles",
+   "Set of equilateral triangles",
+   "Set of isosceles right triangles",
+   "Set of right angled triangles"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "The shape must have three sides, two equal sides and a right angle.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-01-q20",
+  "kind": "mcq",
+  "prompt": "In a city, 40% people like only one fruit, 35% people like only two fruits, 20% people like all the three fruits. How many percentage of people do not like any one of the above three fruits?",
+  "options": [
+   "5",
+   "8",
+   "10",
+   "15"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "100 – (40 + 35 + 20) = 5.",
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "social-13-q01",
+  "kind": "mcq",
+  "prompt": "The disintegration or decomposition of rocks is generally called as",
+  "options": [
+   "weathering",
+   "erosion",
+   "transportation",
+   "deposition"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-13-q02",
+  "kind": "mcq",
+  "prompt": "The process of the levelling up of land by means of natural agents.",
+  "options": [
+   "aggradation",
+   "degradation",
+   "gradation",
+   "none"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-13-q07",
+  "kind": "mcq",
+  "prompt": "Stacks are formed by",
+  "options": [
+   "Wave erosion",
+   "River erosion",
+   "Glacial erosion",
+   "Wind deposition"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-13-q08",
+  "kind": "mcq",
+  "prompt": "_____ erosion is responsible for the formation of cirque",
+  "options": [
+   "wind",
+   "glacial",
+   "river",
+   "underground water."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "science-04-q01",
+  "kind": "mcq",
+  "prompt": "In current electricity, a positive charge refers to,",
+  "options": [
+   "presence of electron",
+   "presence of proton",
+   "absence of electron",
+   "absence of proton"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-04-q04",
+  "kind": "mcq",
+  "prompt": "Potential near a charge is the measure of its _____ to bring a positive charge at that point.",
+  "options": [
+   "force",
+   "ability",
+   "tendency",
+   "work"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-04-q05",
+  "kind": "mcq",
+  "prompt": "Heating effect of current is called,",
+  "options": [
+   "Joule heating",
+   "Coulomb heating",
+   "Voltage heating",
+   "Ampere heating"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-04-q07",
+  "kind": "mcq",
+  "prompt": "Electroplating is an example for",
+  "options": [
+   "heating effect",
+   "chemical effect",
+   "flowing effect",
+   "magnetic effect"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-04-q08",
+  "kind": "mcq",
+  "prompt": "Resistance of a wire depends on,",
+  "options": [
+   "temperature",
+   "geometry",
+   "nature of material",
+   "all the above"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

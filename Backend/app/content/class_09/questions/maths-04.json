@@ -1,0 +1,189 @@
+[
+ {
+  "id": "maths-04-q01",
+  "kind": "mcq",
+  "prompt": "The exterior angle of a triangle is equal to the sum of two",
+  "options": [
+   "Exterior angles",
+   "Interior opposite angles",
+   "Alternate angles",
+   "Interior angles"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q03",
+  "kind": "mcq",
+  "prompt": "ABCD is a square, diagonals AC and BD meet at O. The number of pairs of congruent triangles with vertex O are",
+  "options": [
+   "6",
+   "8",
+   "4",
+   "12"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "The four triangles at O are all congruent, and 4 triangles make 6 pairs.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q06",
+  "kind": "mcq",
+  "prompt": "If the diagonal of a rhombus are equal, then the rhombus is a",
+  "options": [
+   "Parallelogram but not a rectangle",
+   "Rectangle but not a square",
+   "Square",
+   "Parallelogram but not a square"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q08",
+  "kind": "mcq",
+  "prompt": "The interior angle made by the side in a parallelogram is 90° then the parallelogram is a",
+  "options": [
+   "rhombus",
+   "rectangle",
+   "trapezium",
+   "kite"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q09",
+  "kind": "mcq",
+  "prompt": "Which of the following statement is correct?",
+  "options": [
+   "Opposite angles of a parallelogram are not equal.",
+   "Adjacent angles of a parallelogram are complementary.",
+   "Diagonals of a parallelogram are always equal.",
+   "Both pairs of opposite sides of a parallelogram are always equal."
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q10",
+  "kind": "mcq",
+  "prompt": "The angles of the triangle are 3x – 40, x + 20 and 2x – 10 then the value of x is",
+  "options": [
+   "40°",
+   "35°",
+   "50°",
+   "45°"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "6x – 30 = 180, so x = 35.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q11",
+  "kind": "mcq",
+  "prompt": "PQ and RS are two equal chords of a circle with centre O such that ∠POQ = 70°, then ∠ORS =",
+  "options": [
+   "60°",
+   "70°",
+   "55°",
+   "80°"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "Equal chords make equal angles at the centre: (180° – 70°) ÷ 2 = 55°.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q12",
+  "kind": "mcq",
+  "prompt": "A chord is at a distance of 15cm from the centre of the circle of radius 25cm. The length of the chord is",
+  "options": [
+   "25cm",
+   "20cm",
+   "40cm",
+   "18cm"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "Half the chord = √(25² – 15²) = 20 cm.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q14",
+  "kind": "mcq",
+  "prompt": "In a cyclic quadrilaterals ABCD, ∠A = 4x, ∠C = 2x the value of x is",
+  "options": [
+   "30°",
+   "20°",
+   "15°",
+   "25°"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "Opposite angles add up to 180°: 6x = 180°.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q17",
+  "kind": "mcq",
+  "prompt": "If one angle of a cyclic quadrilateral is 75°, then the opposite angle is",
+  "options": [
+   "100°",
+   "105°",
+   "85°",
+   "90°"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "180° – 75° = 105°.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-04-q19",
+  "kind": "mcq",
+  "prompt": "AD is a diameter of a circle and AB is a chord If AD = 30 cm and AB = 24cm then the distance of AB from the centre of the circle is",
+  "options": [
+   "10cm",
+   "9cm",
+   "8cm",
+   "6cm."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "√(15² – 12²) = 9 cm.",
+  "marks": 1,
+  "page": null
+ }
+]

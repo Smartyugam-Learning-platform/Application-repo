@@ -1,0 +1,53 @@
+[
+ {
+  "id": "science-02-q01",
+  "kind": "mcq",
+  "prompt": "The area under velocity – time graph represents the",
+  "options": [
+   "velocity of the moving object.",
+   "displacement covered by the moving object.",
+   "speed of the moving object.",
+   "acceleration of the moving object."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-02-q02",
+  "kind": "mcq",
+  "prompt": "Which one of the following is most likely not a case of uniform circular motion?",
+  "options": [
+   "Motion of the Earth around the Sun.",
+   "Motion of a toy train on a circular track.",
+   "Motion of a racing car on a circular track.",
+   "Motion of hours’ hand on the dial of the clock."
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-02-q04",
+  "kind": "mcq",
+  "prompt": "The centrifugal force is",
+  "options": [
+   "a real force.",
+   "the force of reaction of centripetal force.",
+   "a virtual force.",
+   "directed towards the centre of the circular path."
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "science-22-q01",
+  "kind": "mcq",
+  "prompt": "Which of the following is transmitted through air?",
+  "options": [
+   "Tuberculosis",
+   "Meningitis",
+   "Typhoid",
+   "Cholera"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-22-q02",
+  "kind": "mcq",
+  "prompt": "One of the means of indirect transmission of a disease is",
+  "options": [
+   "sneezing",
+   "coughing",
+   "vectors",
+   "droplet infection"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-22-q03",
+  "kind": "mcq",
+  "prompt": "Diphtheria affects the",
+  "options": [
+   "lungs",
+   "throat",
+   "blood",
+   "liver"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-22-q04",
+  "kind": "mcq",
+  "prompt": "The primary organ infected during tuberculosis is",
+  "options": [
+   "bone marrow",
+   "intestine",
+   "spleen",
+   "lungs"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-22-q05",
+  "kind": "mcq",
+  "prompt": "Microbes that generally enter the body through nose are likely to affect",
+  "options": [
+   "gut",
+   "lungs",
+   "liver",
+   "lymph nodes"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-22-q06",
+  "kind": "mcq",
+  "prompt": "The organ affected by jaundice is",
+  "options": [
+   "liver",
+   "lungs",
+   "kidney",
+   "brain"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

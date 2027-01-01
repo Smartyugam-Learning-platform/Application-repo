@@ -1,0 +1,3070 @@
+{
+ "title": "Class 9 - Tamil Nadu State Board",
+ "class_code": "class-09",
+ "board": "Tamil Nadu State Board",
+ "subjects": [
+  {
+   "key": "tamil",
+   "name": "தமிழ்",
+   "chapters": [
+    {
+     "key": "tamil-01",
+     "number": 1,
+     "title": "அமுதென்று பேர்",
+     "theme": "மொழி",
+     "page_start": 1,
+     "page_end": 22,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Tamil/unit 1/Unit 1.json",
+     "topics": [
+      {
+       "type": "introduction",
+       "title": "அறிமுகம்",
+       "page": 1
+      },
+      {
+       "type": "poem",
+       "title": "தமிழ்விடு தூது",
+       "page": 2
+      },
+      {
+       "type": "prose",
+       "title": "திராவிட மொழிக்குடும்பம்",
+       "page": 4
+      },
+      {
+       "type": "poem",
+       "title": "தமிழோவியம்",
+       "page": 10
+      },
+      {
+       "type": "supplementary",
+       "title": "ஆறாம் திணை",
+       "page": 12
+      },
+      {
+       "type": "grammar",
+       "title": "எழுத்து - அளபெடை",
+       "page": 16
+      },
+      {
+       "type": "assessment_and_activities",
+       "title": "திறன் அறிவோம் மற்றும் பயிற்சிகள்",
+       "page": 17
+      }
+     ]
+    },
+    {
+     "key": "tamil-02",
+     "number": 2,
+     "title": "உயிருக்கு வேர்",
+     "theme": "இயற்கை, சுற்றுச்சூழல்",
+     "page_start": 23,
+     "page_end": 48,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Tamil/unit 2/Unit 2.json",
+     "topics": [
+      {
+       "type": "introduction",
+       "title": "அறிமுகம்",
+       "page": 23
+      },
+      {
+       "type": "prose",
+       "title": "நீரின்றி அமையாது உலகு",
+       "page": 24
+      },
+      {
+       "type": "poem",
+       "title": "பெரியபுராணம்",
+       "page": 29
+      },
+      {
+       "type": "poem",
+       "title": "புறநானூறு",
+       "page": 32
+      },
+      {
+       "type": "supplementary",
+       "title": "தண்ணீர்",
+       "page": 35
+      },
+      {
+       "type": "grammar",
+       "title": "பகுபத உறுப்பிலக்கணம்",
+       "page": 39
+      },
+      {
+       "type": "exercises",
+       "title": "திறன் அறிவோம் மற்றும் பிற பயிற்சிகள்",
+       "page": 43
+      }
+     ]
+    },
+    {
+     "key": "tamil-03",
+     "number": 3,
+     "title": "உள்ளத்தின் சீர்",
+     "theme": "பண்பாடு, மனிதம்",
+     "page_start": 49,
+     "page_end": 80,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Tamil/unit 3/Unit 3.json",
+     "topics": [
+      {
+       "type": "introduction",
+       "title": "அறிமுகம்",
+       "page": 49
+      },
+      {
+       "type": "prose",
+       "title": "ஏறு தழுவுதல்",
+       "page": 50
+      },
+      {
+       "type": "poem",
+       "title": "மணிமேகலை",
+       "page": 54
+      },
+      {
+       "type": "poem",
+       "title": "மார்கழிப் பெருவிழா",
+       "page": 57
+      },
+      {
+       "type": "supplementary",
+       "title": "தாய்மைக்கு வறட்சி இல்லை!",
+       "page": 59
+      },
+      {
+       "type": "grammar",
+       "title": "தொடர் இலக்கணம், ஆகுபெயர்",
+       "page": 64
+      },
+      {
+       "type": "exercises",
+       "title": "திறன் அறிவோம் மற்றும் பிற பயிற்சிகள்",
+       "page": 67
+      },
+      {
+       "type": "poem",
+       "title": "திருக்குறள்",
+       "page": 73
+      },
+      {
+       "type": "exercises",
+       "title": "திருக்குறள் பயிற்சிகள் மற்றும் படிவம்",
+       "page": 79
+      }
+     ]
+    },
+    {
+     "key": "tamil-04",
+     "number": 4,
+     "title": "கசடற மொழிதல்",
+     "theme": "கல்வி",
+     "page_start": 81,
+     "page_end": 104,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Tamil/unit 4/Unit 4.json",
+     "topics": [
+      {
+       "type": "introduction",
+       "title": "அறிமுகம்",
+       "page": 81
+      },
+      {
+       "type": "prose",
+       "title": "கல்வியில் சிறந்த பெண்கள்",
+       "page": 82
+      },
+      {
+       "type": "poem",
+       "title": "குடும்ப விளக்கு",
+       "page": 87
+      },
+      {
+       "type": "poem",
+       "title": "உயிர்வகை",
+       "page": 90
+      },
+      {
+       "type": "supplementary",
+       "title": "வீட்டிற்கோர் புத்தகசாலை",
+       "page": 92
+      },
+      {
+       "type": "grammar",
+       "title": "துணைவினைகள்",
+       "page": 96
+      },
+      {
+       "type": "exercises",
+       "title": "திறன் அறிவோம் மற்றும் பிற பயிற்சிகள்",
+       "page": 99
+      }
+     ]
+    },
+    {
+     "key": "tamil-05",
+     "number": 5,
+     "title": "கலை பல வளர்த்தல்",
+     "theme": "கலை, அழகியல், புதுமை",
+     "page_start": 105,
+     "page_end": 128,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Tamil/unit 5/Unit 5.json",
+     "topics": [
+      {
+       "type": "introduction",
+       "title": "அறிமுகம்",
+       "page": 105
+      },
+      {
+       "type": "prose",
+       "title": "சிற்பக்கலை",
+       "page": 106
+      },
+      {
+       "type": "poem",
+       "title": "இராவண காவியம்",
+       "page": 111
+      },
+      {
+       "type": "supplementary",
+       "title": "செய்தி",
+       "page": 114
+      },
+      {
+       "type": "grammar",
+       "title": "வல்லினம் மிகும் இடங்கள்",
+       "page": 118
+      },
+      {
+       "type": "exercises",
+       "title": "திறன் அறிவோம் மற்றும் பிற பயிற்சிகள்",
+       "page": 121
+      },
+      {
+       "type": "thirukkural",
+       "title": "திருக்குறள்",
+       "page": 125
+      }
+     ]
+    },
+    {
+     "key": "tamil-06",
+     "number": 6,
+     "title": "வாழிய நிலனே",
+     "theme": "நாடு, சமூகம், அரசு, நிருவாகம்",
+     "page_start": 129,
+     "page_end": 152,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Tamil/unit 6/Unit 6.json",
+     "topics": [
+      {
+       "type": "introduction",
+       "title": "அறிமுகம்",
+       "page": 129
+      },
+      {
+       "type": "prose",
+       "title": "இந்திய தேசிய இராணுவத்தில் தமிழர் பங்கு",
+       "page": 130
+      },
+      {
+       "type": "poem",
+       "title": "சீவக சிந்தாமணி",
+       "page": 134
+      },
+      {
+       "type": "supplementary",
+       "title": "விண்ணையும் சாடுவோம்",
+       "page": 137
+      },
+      {
+       "type": "grammar",
+       "title": "வல்லினம் மிகா இடங்கள்",
+       "page": 143
+      },
+      {
+       "type": "exercises",
+       "title": "திறன் அறிவோம் மற்றும் பிற பயிற்சிகள்",
+       "page": 146
+      }
+     ]
+    },
+    {
+     "key": "tamil-07",
+     "number": 7,
+     "title": "என்தலைக் கடனே",
+     "theme": "அறம், தத்துவம், சிந்தனை",
+     "page_start": 153,
+     "page_end": 181,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Tamil/unit 7/Unit 7.json",
+     "topics": [
+      {
+       "type": "introduction",
+       "title": "அறிமுகம்",
+       "page": 153
+      },
+      {
+       "type": "prose",
+       "title": "பெரியாரின் சிந்தனைகள்",
+       "page": 154
+      },
+      {
+       "type": "poem",
+       "title": "ஓ, என் சமகாலத் தோழர்களே!",
+       "page": 158
+      },
+      {
+       "type": "poem",
+       "title": "யசோதர காவியம்",
+       "page": 160
+      },
+      {
+       "type": "supplementary",
+       "title": "மகனுக்கு எழுதிய கடிதம்",
+       "page": 161
+      },
+      {
+       "type": "grammar",
+       "title": "யாப்பிலக்கணம்",
+       "page": 164
+      },
+      {
+       "type": "exercises",
+       "title": "திறன் அறிவோம் மற்றும் பிற பயிற்சிகள்",
+       "page": 167
+      },
+      {
+       "type": "thirukkural",
+       "title": "திருக்குறள்",
+       "page": 174
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "english",
+   "name": "English",
+   "chapters": [
+    {
+     "key": "english-01",
+     "number": 1,
+     "title": "Unit 1",
+     "page_start": 1,
+     "page_end": 27,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/English/unit 1/Unit 1.json",
+     "topics": [
+      {
+       "type": "Prose",
+       "title": "Learning the Game",
+       "page": 1
+      },
+      {
+       "type": "Poem",
+       "title": "Stopping by Woods on a Snowy Evening",
+       "page": 18
+      },
+      {
+       "type": "Supplementary",
+       "title": "The Envious Neighbour",
+       "page": 22
+      }
+     ]
+    },
+    {
+     "key": "english-02",
+     "number": 2,
+     "title": "Unit 2",
+     "page_start": 28,
+     "page_end": 49,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/English/unit 2/Unit 2.json",
+     "topics": [
+      {
+       "type": "Prose",
+       "title": "I Can’t Climb Trees Anymore",
+       "page": 28
+      },
+      {
+       "type": "Poem",
+       "title": "A Poison Tree",
+       "page": 38
+      },
+      {
+       "type": "Supplementary",
+       "title": "The Fun They Had",
+       "page": 43
+      }
+     ]
+    },
+    {
+     "key": "english-03",
+     "number": 3,
+     "title": "Unit 3",
+     "page_start": 50,
+     "page_end": 87,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/English/unit 3/Unit 3.json",
+     "topics": [
+      {
+       "type": "Drama",
+       "title": "Old Man River",
+       "page": 50
+      },
+      {
+       "type": "Poem",
+       "title": "On Killing a Tree",
+       "page": 74
+      },
+      {
+       "type": "Supplementary",
+       "title": "Earthquake",
+       "page": 82
+      }
+     ]
+    },
+    {
+     "key": "english-04",
+     "number": 4,
+     "title": "Unit 4",
+     "page_start": 88,
+     "page_end": 116,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/English/unit 4/Unit 4.json",
+     "topics": [
+      {
+       "type": "Prose",
+       "title": "Seventeen Oranges",
+       "page": 88
+      },
+      {
+       "type": "Poem",
+       "title": "The Spider and the Fly",
+       "page": 102
+      },
+      {
+       "type": "Supplementary",
+       "title": "The Cat and the Painkiller",
+       "page": 108
+      }
+     ]
+    },
+    {
+     "key": "english-05",
+     "number": 5,
+     "title": "Unit 5",
+     "page_start": 117,
+     "page_end": 151,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/English/unit 5/Unit 5.json",
+     "topics": [
+      {
+       "type": "Prose",
+       "title": "Water – The Elixir of Life",
+       "page": 117
+      },
+      {
+       "type": "Poem",
+       "title": "The River",
+       "page": 141
+      },
+      {
+       "type": "Supplementary",
+       "title": "Little Cyclone: The Story of a Grizzly Cub",
+       "page": 146
+      }
+     ]
+    },
+    {
+     "key": "english-06",
+     "number": 6,
+     "title": "Unit 6",
+     "page_start": 152,
+     "page_end": 176,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/English/unit 6/Unit 6.json",
+     "topics": [
+      {
+       "type": "Prose",
+       "title": "From Zero to Infinity",
+       "page": 152
+      },
+      {
+       "type": "Poem",
+       "title": "The Comet",
+       "page": 164
+      },
+      {
+       "type": "Supplementary",
+       "title": "Mother’s Voice",
+       "page": 170
+      }
+     ]
+    },
+    {
+     "key": "english-07",
+     "number": 7,
+     "title": "Unit 7",
+     "page_start": 177,
+     "page_end": 202,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/English/unit 7/Unit 7.json",
+     "topics": [
+      {
+       "type": "Prose",
+       "title": "A Birthday Letter",
+       "page": 177
+      },
+      {
+       "type": "Poem",
+       "title": "The Stick-together Families",
+       "page": 190
+      },
+      {
+       "type": "Supplementary",
+       "title": "The Christmas Truce",
+       "page": 196
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "maths",
+   "name": "Mathematics",
+   "chapters": [
+    {
+     "key": "maths-01",
+     "number": 1,
+     "title": "SET LANGUAGE",
+     "page_start": 1,
+     "page_end": 40,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 1/chapter_1_set_language.json",
+     "topics": [
+      {
+       "number": "1.1",
+       "title": "Introduction",
+       "page": 1
+      },
+      {
+       "number": "1.2",
+       "title": "Set",
+       "page": 2
+      },
+      {
+       "number": "1.3",
+       "title": "Representation of a Set",
+       "page": 3
+      },
+      {
+       "number": "1.4",
+       "title": "Types of Sets",
+       "page": 6
+      },
+      {
+       "number": "1.5",
+       "title": "Set Operations",
+       "page": 12
+      },
+      {
+       "number": "1.6",
+       "title": "Properties of Set Operations",
+       "page": 19
+      },
+      {
+       "number": "1.7",
+       "title": "De Morgan’s Laws",
+       "page": 24
+      },
+      {
+       "number": "1.8",
+       "title": "Application on Cardinality of Sets",
+       "page": 29
+      }
+     ]
+    },
+    {
+     "key": "maths-02",
+     "number": 2,
+     "title": "REAL NUMBERS",
+     "page_start": 41,
+     "page_end": 77,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 2/chapter_2_real_numbers.json",
+     "topics": [
+      {
+       "number": "2.1",
+       "title": "Introduction",
+       "page": 41
+      },
+      {
+       "number": "2.2",
+       "title": "Rational Numbers",
+       "page": 42
+      },
+      {
+       "number": "2.3",
+       "title": "Irrational Numbers",
+       "page": 45
+      },
+      {
+       "number": "2.4",
+       "title": "Real Numbers",
+       "page": 55
+      },
+      {
+       "number": "2.5",
+       "title": "Radical Notation",
+       "page": 57
+      },
+      {
+       "number": "2.6",
+       "title": "Surds",
+       "page": 60
+      },
+      {
+       "number": "2.7",
+       "title": "Rationalisation of Surds",
+       "page": 68
+      },
+      {
+       "number": "2.8",
+       "title": "Scientific Notation",
+       "page": 70
+      }
+     ]
+    },
+    {
+     "key": "maths-03",
+     "number": 3,
+     "title": "ALGEBRA",
+     "page_start": 78,
+     "page_end": 137,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 3/chapter_3_algebra.json",
+     "topics": [
+      {
+       "number": "3.1",
+       "title": "Introduction",
+       "page": 78
+      },
+      {
+       "number": "3.2",
+       "title": "Polynomials",
+       "page": 81
+      },
+      {
+       "number": "3.3",
+       "title": "Remainder Theorem",
+       "page": 92
+      },
+      {
+       "number": "3.4",
+       "title": "Algebraic Identities",
+       "page": 97
+      },
+      {
+       "number": "3.5",
+       "title": "Factorisation",
+       "page": 102
+      },
+      {
+       "number": "3.6",
+       "title": "Division of Polynomials",
+       "page": 108
+      },
+      {
+       "number": "3.7",
+       "title": "Greatest Common Divisor (GCD)",
+       "page": 114
+      },
+      {
+       "number": "3.8",
+       "title": "Linear Equation in Two Variables",
+       "page": 116
+      }
+     ]
+    },
+    {
+     "key": "maths-04",
+     "number": 4,
+     "title": "GEOMETRY",
+     "page_start": 138,
+     "page_end": 184,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 4/chapter_4_geometry.json",
+     "topics": [
+      {
+       "number": "4.1",
+       "title": "Introduction",
+       "page": 138
+      },
+      {
+       "number": "4.2",
+       "title": "Types of Angles-Recall",
+       "page": 139
+      },
+      {
+       "number": "4.3",
+       "title": "Quadrilaterals",
+       "page": 144
+      },
+      {
+       "number": "4.4",
+       "title": "Parts of a Circle",
+       "page": 159
+      },
+      {
+       "number": "4.5",
+       "title": "Properties of Chords of a Circle",
+       "page": 162
+      },
+      {
+       "number": "4.6",
+       "title": "Cyclic Quadrilaterals",
+       "page": 170
+      },
+      {
+       "number": "4.7",
+       "title": "Practical Geometry",
+       "page": 174
+      }
+     ]
+    },
+    {
+     "key": "maths-05",
+     "number": 5,
+     "title": "COORDINATE GEOMETRY",
+     "page_start": 185,
+     "page_end": 221,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 5/chapter_5_coordinate_geometry.json",
+     "topics": [
+      {
+       "number": "5.1",
+       "title": "Mapping the Plane",
+       "page": 185
+      },
+      {
+       "number": "5.2",
+       "title": "Devising a Coordinate System",
+       "page": 187
+      },
+      {
+       "number": "5.3",
+       "title": "Distance between any Two Points",
+       "page": 193
+      },
+      {
+       "number": "5.4",
+       "title": "The Mid-point of a Line Segment",
+       "page": 203
+      },
+      {
+       "number": "5.5",
+       "title": "Points of Trisection of a Line Segment",
+       "page": 208
+      },
+      {
+       "number": "5.6",
+       "title": "Section Formula",
+       "page": 210
+      },
+      {
+       "number": "5.7",
+       "title": "The Coordinates of the Centroid",
+       "page": 214
+      }
+     ]
+    },
+    {
+     "key": "maths-06",
+     "number": 6,
+     "title": "TRIGONOMETRY",
+     "page_start": 222,
+     "page_end": 247,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 6/chapter_6_trigonometry.json",
+     "topics": [
+      {
+       "number": "6.1",
+       "title": "Introduction",
+       "page": 222
+      },
+      {
+       "number": "6.2",
+       "title": "Trigonometric Ratios of Some Special Angles",
+       "page": 228
+      },
+      {
+       "number": "6.3",
+       "title": "Trigonometric Ratios for Complementary Angles",
+       "page": 233
+      },
+      {
+       "number": "6.4",
+       "title": "Method of using Trigonometric Table",
+       "page": 235
+      }
+     ]
+    },
+    {
+     "key": "maths-07",
+     "number": 7,
+     "title": "MENSURATION",
+     "page_start": 248,
+     "page_end": 265,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 7/chapter_7_mensuration.json",
+     "topics": [
+      {
+       "number": "7.1",
+       "title": "Introduction",
+       "page": 248
+      },
+      {
+       "number": "7.2",
+       "title": "Heron’s Formula",
+       "page": 249
+      },
+      {
+       "number": "7.3",
+       "title": "Application of Heron’s Formula in Finding Areas of Quadrilaterals",
+       "page": 251
+      },
+      {
+       "number": "7.4",
+       "title": "Surface Area of Cuboid and Cube",
+       "page": 253
+      },
+      {
+       "number": "7.5",
+       "title": "Volume of Cuboid and Cube",
+       "page": 258
+      }
+     ]
+    },
+    {
+     "key": "maths-08",
+     "number": 8,
+     "title": "STATISTICS",
+     "page_start": 266,
+     "page_end": 290,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 8/chapter_8_statistics.json",
+     "topics": [
+      {
+       "number": "8.1",
+       "title": "Introduction",
+       "page": 266
+      },
+      {
+       "number": "8.2",
+       "title": "Collection of Data",
+       "page": 267
+      },
+      {
+       "number": "8.3",
+       "title": "Measures of Central Tendency",
+       "page": 269
+      },
+      {
+       "number": "8.4",
+       "title": "Arithmetic Mean",
+       "page": 269
+      },
+      {
+       "number": "8.5",
+       "title": "Median",
+       "page": 278
+      },
+      {
+       "number": "8.6",
+       "title": "Mode",
+       "page": 284
+      }
+     ]
+    },
+    {
+     "key": "maths-09",
+     "number": 9,
+     "title": "PROBABILITY",
+     "page_start": 291,
+     "page_end": 304,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Maths/unit 9/chapter_9_probability.json",
+     "topics": [
+      {
+       "number": "9.1",
+       "title": "Introduction",
+       "page": 291
+      },
+      {
+       "number": "9.2",
+       "title": "Basic Ideas",
+       "page": 292
+      },
+      {
+       "number": "9.3",
+       "title": "Classical Approach",
+       "page": 295
+      },
+      {
+       "number": "9.4",
+       "title": "Empirical Approach",
+       "page": 296
+      },
+      {
+       "number": "9.5",
+       "title": "Types of Events",
+       "page": 299
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "science",
+   "name": "Science",
+   "chapters": [
+    {
+     "key": "science-01",
+     "number": 1,
+     "title": "Measurement",
+     "section": "Physics",
+     "page_start": 1,
+     "page_end": 13,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_01_measurement/chapter_01_measurement.json",
+     "topics": [
+      {
+       "number": "1.1",
+       "title": "Physical Quantities and Units",
+       "page": 1
+      },
+      {
+       "number": "1.2",
+       "title": "SI System of Units",
+       "page": 2
+      },
+      {
+       "number": "1.3",
+       "title": "Fundamental Units",
+       "page": 2
+      },
+      {
+       "number": "1.4",
+       "title": "Unit Prefixes",
+       "page": 4
+      },
+      {
+       "number": "1.5",
+       "title": "Rules and Conventions for writing SI Units and their Symbols",
+       "page": 4
+      },
+      {
+       "number": "1.6",
+       "title": "Vernier Caliper and Screw Gauge",
+       "page": 5
+      },
+      {
+       "number": "1.7",
+       "title": "Screw Gauge",
+       "page": 7
+      },
+      {
+       "number": "1.8",
+       "title": "Measuring Mass",
+       "page": 8
+      },
+      {
+       "number": "1.9",
+       "title": "Accuracy in Measurements",
+       "page": 10
+      }
+     ]
+    },
+    {
+     "key": "science-02",
+     "number": 2,
+     "title": "Motion",
+     "section": "Physics",
+     "page_start": 14,
+     "page_end": 25,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_02_motion/chapter_02_motion.json",
+     "topics": [
+      {
+       "number": "2.1",
+       "title": "Rest and Motion",
+       "page": 14
+      },
+      {
+       "number": "2.2",
+       "title": "Types of Motion",
+       "page": 15
+      },
+      {
+       "number": "2.3",
+       "title": "Distance and Displacement",
+       "page": 15
+      },
+      {
+       "number": "2.4",
+       "title": "Speed, Velocity and Acceleration",
+       "page": 16
+      },
+      {
+       "number": "2.5",
+       "title": "Graphical representation of motion along a straight line",
+       "page": 17
+      },
+      {
+       "number": "2.6",
+       "title": "Equations of Motion",
+       "page": 19
+      },
+      {
+       "number": "2.7",
+       "title": "Motion of freely falling body",
+       "page": 20
+      },
+      {
+       "number": "2.8",
+       "title": "Uniform circular motion",
+       "page": 21
+      },
+      {
+       "number": "2.9",
+       "title": "Centripetal Acceleration and Centripetal Force",
+       "page": 21
+      },
+      {
+       "number": "2.10",
+       "title": "Centrifugal Force",
+       "page": 22
+      }
+     ]
+    },
+    {
+     "key": "science-03",
+     "number": 3,
+     "title": "Fluids",
+     "section": "Physics",
+     "page_start": 26,
+     "page_end": 38,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_03_fluids/chapter_03_fluids.json",
+     "topics": [
+      {
+       "number": "3.1",
+       "title": "Thrust and Pressure",
+       "page": 26
+      },
+      {
+       "number": "3.2",
+       "title": "Pressure in Fluids",
+       "page": 27
+      },
+      {
+       "number": "3.3",
+       "title": "Atmospheric pressure",
+       "page": 29
+      },
+      {
+       "number": "3.4",
+       "title": "Pascal's Law",
+       "page": 31
+      },
+      {
+       "number": "3.5",
+       "title": "Density",
+       "page": 32
+      },
+      {
+       "number": "3.6",
+       "title": "Buoyancy",
+       "page": 34
+      },
+      {
+       "number": "3.7",
+       "title": "Archimedes' Principle",
+       "page": 34
+      },
+      {
+       "number": "3.8",
+       "title": "Laws of flotation",
+       "page": 35
+      }
+     ]
+    },
+    {
+     "key": "science-04",
+     "number": 4,
+     "title": "Electric charge and Electric current",
+     "section": "Physics",
+     "page_start": 39,
+     "page_end": 51,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_04_electric_charge_and_electric_current/chapter_04_electric_charge_and_electric_current.json",
+     "topics": [
+      {
+       "number": "4.1",
+       "title": "Electric charges",
+       "page": 39
+      },
+      {
+       "number": "4.2",
+       "title": "Electric current",
+       "page": 41
+      },
+      {
+       "number": "4.3",
+       "title": "Electric circuit diagram",
+       "page": 44
+      },
+      {
+       "number": "4.4",
+       "title": "Effects of electric current",
+       "page": 45
+      },
+      {
+       "number": "4.5",
+       "title": "Types of current",
+       "page": 46
+      },
+      {
+       "number": "4.6",
+       "title": "Dangers of electricity and precautions to be taken",
+       "page": 47
+      }
+     ]
+    },
+    {
+     "key": "science-05",
+     "number": 5,
+     "title": "Magnetism and Electromagnetism",
+     "section": "Physics",
+     "page_start": 52,
+     "page_end": 65,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_05_magnetism_and_electromagnetism/chapter_05_magnetism_and_electromagnetism.json",
+     "topics": [
+      {
+       "number": "5.1",
+       "title": "Magnetic field (B)",
+       "page": 52
+      },
+      {
+       "number": "5.2",
+       "title": "Magnetic Field Lines",
+       "page": 53
+      },
+      {
+       "number": "5.3",
+       "title": "Magnetic effect of current",
+       "page": 54
+      },
+      {
+       "number": "5.4",
+       "title": "Force on a current carrying conductor in a magnetic field",
+       "page": 55
+      },
+      {
+       "number": "5.5",
+       "title": "Force on parallel current carrying conductors",
+       "page": 56
+      },
+      {
+       "number": "5.6",
+       "title": "Electric motor",
+       "page": 58
+      },
+      {
+       "number": "5.7",
+       "title": "Electromagnetic Induction",
+       "page": 59
+      },
+      {
+       "number": "5.8",
+       "title": "Electric generator",
+       "page": 60
+      },
+      {
+       "number": "5.9",
+       "title": "Transformer",
+       "page": 61
+      },
+      {
+       "number": "5.10",
+       "title": "Applications of Electromagnets",
+       "page": 62
+      }
+     ]
+    },
+    {
+     "key": "science-06",
+     "number": 6,
+     "title": "Light",
+     "section": "Physics",
+     "page_start": 66,
+     "page_end": 79,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_06_light/chapter_06_light.json",
+     "topics": [
+      {
+       "number": "6.1",
+       "title": "Reflection of Light",
+       "page": 66
+      },
+      {
+       "number": "6.2",
+       "title": "Real and Virtual Image",
+       "page": 67
+      },
+      {
+       "number": "6.3",
+       "title": "Curved Mirrors",
+       "page": 68
+      },
+      {
+       "number": "6.4",
+       "title": "Concave Mirror",
+       "page": 69
+      },
+      {
+       "number": "6.5",
+       "title": "Convex Mirror",
+       "page": 72
+      },
+      {
+       "number": "6.6",
+       "title": "Speed of light",
+       "page": 73
+      },
+      {
+       "number": "6.7",
+       "title": "Refraction of light",
+       "page": 73
+      },
+      {
+       "number": "6.8",
+       "title": "Total Internal Reflection",
+       "page": 75
+      }
+     ]
+    },
+    {
+     "key": "science-07",
+     "number": 7,
+     "title": "Heat",
+     "section": "Physics",
+     "page_start": 80,
+     "page_end": 90,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_07_heat/chapter_07_heat.json",
+     "topics": [
+      {
+       "number": "7.1",
+       "title": "Effects of Heat",
+       "page": 80
+      },
+      {
+       "number": "7.2",
+       "title": "Transfer of Heat",
+       "page": 81
+      },
+      {
+       "number": "7.3",
+       "title": "Concept of Temperature",
+       "page": 83
+      },
+      {
+       "number": "7.4",
+       "title": "Specific Heat Capacity",
+       "page": 84
+      },
+      {
+       "number": "7.5",
+       "title": "Heat capacity or Thermal capacity",
+       "page": 85
+      },
+      {
+       "number": "7.5",
+       "title": "Change of state",
+       "page": 86
+      },
+      {
+       "number": "7.6",
+       "title": "Latent heat",
+       "page": 86
+      }
+     ]
+    },
+    {
+     "key": "science-08",
+     "number": 8,
+     "title": "Sound",
+     "section": "Physics",
+     "page_start": 91,
+     "page_end": 101,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_08_sound/chapter_08_sound.json",
+     "topics": [
+      {
+       "number": "8.1",
+       "title": "Production of Sound",
+       "page": 91
+      },
+      {
+       "number": "8.2",
+       "title": "Propagation of Sound Waves",
+       "page": 91
+      },
+      {
+       "number": "8.3",
+       "title": "Characteristics of a Sound Wave",
+       "page": 93
+      },
+      {
+       "number": "8.4",
+       "title": "Distinguishing different Sounds",
+       "page": 93
+      },
+      {
+       "number": "8.5",
+       "title": "Speed of Sound",
+       "page": 94
+      },
+      {
+       "number": "8.6",
+       "title": "Reflection of Sound",
+       "page": 96
+      },
+      {
+       "number": "8.7",
+       "title": "Echo",
+       "page": 96
+      },
+      {
+       "number": "8.8",
+       "title": "Reverberation",
+       "page": 97
+      },
+      {
+       "number": "8.9",
+       "title": "Ultrasonic Sound or Ultrasound",
+       "page": 97
+      },
+      {
+       "number": "8.10",
+       "title": "SONAR",
+       "page": 98
+      },
+      {
+       "number": "8.11",
+       "title": "Electrocardiogram (ECG)",
+       "page": 98
+      },
+      {
+       "number": "8.12",
+       "title": "Structure of Human Ear",
+       "page": 98
+      }
+     ]
+    },
+    {
+     "key": "science-09",
+     "number": 9,
+     "title": "Universe",
+     "section": "Physics",
+     "page_start": 102,
+     "page_end": 112,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Physics/chapter_09_universe/chapter_09_universe.json",
+     "topics": [
+      {
+       "number": "9.1",
+       "title": "Building block of the Universe",
+       "page": 102
+      },
+      {
+       "number": "9.2",
+       "title": "The Solar System",
+       "page": 104
+      },
+      {
+       "number": "9.3",
+       "title": "Orbital Velocity",
+       "page": 107
+      },
+      {
+       "number": "9.4",
+       "title": "Time period of a Satellite",
+       "page": 108
+      },
+      {
+       "number": "9.5",
+       "title": "Kepler’s Laws",
+       "page": 108
+      },
+      {
+       "number": "9.6",
+       "title": "International Space Station",
+       "page": 109
+      }
+     ]
+    },
+    {
+     "key": "science-10",
+     "number": 10,
+     "title": "Matter Around Us",
+     "section": "Chemistry",
+     "page_start": 113,
+     "page_end": 124,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Chemistry/chapter_10_matter_around_us/chapter_10_matter_around_us.json",
+     "topics": [
+      {
+       "number": "10.1",
+       "title": "Classification of Matter",
+       "page": 113
+      },
+      {
+       "number": "10.2",
+       "title": "Types of Mixtures",
+       "page": 116
+      },
+      {
+       "number": "10.3",
+       "title": "Separation of mixtures",
+       "page": 117
+      },
+      {
+       "number": "10.4",
+       "title": "Solutions",
+       "page": 119
+      }
+     ]
+    },
+    {
+     "key": "science-11",
+     "number": 11,
+     "title": "Atomic Structure",
+     "section": "Chemistry",
+     "page_start": 125,
+     "page_end": 137,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Chemistry/chapter_11_atomic_structure/chapter_11_atomic_structure.json",
+     "topics": [
+      {
+       "number": "11.1",
+       "title": "Discovery of Nucleus",
+       "page": 125
+      },
+      {
+       "number": "11.2",
+       "title": "Bohr’s model of an atom",
+       "page": 126
+      },
+      {
+       "number": "11.3",
+       "title": "Discovery of Neutrons",
+       "page": 127
+      },
+      {
+       "number": "11.4",
+       "title": "Characteristics of Fundamental particles",
+       "page": 127
+      },
+      {
+       "number": "11.5",
+       "title": "Atomic number and Mass number",
+       "page": 128
+      },
+      {
+       "number": "11.6",
+       "title": "Isotopes, Isobars and Isotones",
+       "page": 132
+      },
+      {
+       "number": "11.7",
+       "title": "Laws of Chemical combination",
+       "page": 133
+      },
+      {
+       "number": "11.8",
+       "title": "Quantum Numbers",
+       "page": 134
+      }
+     ]
+    },
+    {
+     "key": "science-12",
+     "number": 12,
+     "title": "Periodic Classification of Elements",
+     "section": "Chemistry",
+     "page_start": 138,
+     "page_end": 147,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Chemistry/chapter_12_periodic_classification_of_elements/chapter_12_periodic_classification_of_elements.json",
+     "topics": [
+      {
+       "number": "12.1",
+       "title": "Early Concepts of Classification of Elements",
+       "page": 138
+      },
+      {
+       "number": "12.2",
+       "title": "Modern Periodic Table",
+       "page": 141
+      },
+      {
+       "number": "12.3",
+       "title": "Metals, Non-Metals and Metalloids",
+       "page": 144
+      },
+      {
+       "number": "12.4",
+       "title": "Alloys",
+       "page": 144
+      }
+     ]
+    },
+    {
+     "key": "science-13",
+     "number": 13,
+     "title": "Chemical Bonding",
+     "section": "Chemistry",
+     "page_start": 148,
+     "page_end": 161,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Chemistry/chapter_13_chemical_bonding/chapter_13_chemical_bonding.json",
+     "topics": [
+      {
+       "number": "13.1",
+       "title": "Kossel – Lewis approach to chemical bonds",
+       "page": 148
+      },
+      {
+       "number": "13.2",
+       "title": "Lewis dot structure",
+       "page": 150
+      },
+      {
+       "number": "13.3",
+       "title": "Types of chemical bond",
+       "page": 150
+      },
+      {
+       "number": "13.4",
+       "title": "Oxidation, Reduction and Redox reactions",
+       "page": 156
+      }
+     ]
+    },
+    {
+     "key": "science-14",
+     "number": 14,
+     "title": "Acids, Bases and Salts",
+     "section": "Chemistry",
+     "page_start": 162,
+     "page_end": 171,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Chemistry/chapter_14_acids_bases_and_salts/chapter_14_acids_bases_and_salts.json",
+     "topics": [
+      {
+       "number": "14.1",
+       "title": "Acids",
+       "page": 162
+      },
+      {
+       "number": "14.2",
+       "title": "Bases",
+       "page": 165
+      },
+      {
+       "number": "14.3",
+       "title": "Tests for Acids and Bases",
+       "page": 167
+      },
+      {
+       "number": "14.4",
+       "title": "Strength of Acidic or Basic solutions",
+       "page": 168
+      },
+      {
+       "number": "14.5",
+       "title": "Salts",
+       "page": 168
+      }
+     ]
+    },
+    {
+     "key": "science-15",
+     "number": 15,
+     "title": "Carbon and its Compounds",
+     "section": "Chemistry",
+     "page_start": 172,
+     "page_end": 184,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Chemistry/chapter_15_carbon_and_its_compounds/chapter_15_carbon_and_its_compounds.json",
+     "topics": [
+      {
+       "number": "15.1",
+       "title": "Discovery of Carbon- Milestones",
+       "page": 172
+      },
+      {
+       "number": "15.2",
+       "title": "Compounds of Carbon – Classification",
+       "page": 173
+      },
+      {
+       "number": "15.3",
+       "title": "Special Features of Carbon",
+       "page": 173
+      },
+      {
+       "number": "15.4",
+       "title": "Physical properties of Carbon and its compounds",
+       "page": 177
+      },
+      {
+       "number": "15.5",
+       "title": "Chemical properties of Carbon and its compounds",
+       "page": 177
+      },
+      {
+       "number": "15.6",
+       "title": "Carbon compounds in everyday life",
+       "page": 178
+      },
+      {
+       "number": "15.7",
+       "title": "Plastics – Catenated long chain carbon compounds",
+       "page": 178
+      },
+      {
+       "number": "15.8",
+       "title": "New rules to make Tamil Nadu plastic free",
+       "page": 180
+      },
+      {
+       "number": "15.9",
+       "title": "Role of students in the prevention of plastic pollution",
+       "page": 181
+      }
+     ]
+    },
+    {
+     "key": "science-16",
+     "number": 16,
+     "title": "Applied Chemistry",
+     "section": "Chemistry",
+     "page_start": 185,
+     "page_end": 198,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Chemistry/chapter_16_applied_chemistry/chapter_16_applied_chemistry.json",
+     "topics": [
+      {
+       "number": "16.1",
+       "title": "Nanochemistry",
+       "page": 185
+      },
+      {
+       "number": "16.2",
+       "title": "Pharmaceutical chemistry",
+       "page": 187
+      },
+      {
+       "number": "16.3",
+       "title": "Electrochemistry",
+       "page": 189
+      },
+      {
+       "number": "16.4",
+       "title": "Radiochemistry",
+       "page": 191
+      },
+      {
+       "number": "16.5",
+       "title": "Dye Chemistry",
+       "page": 192
+      },
+      {
+       "number": "16.6",
+       "title": "Agricultural and Food Chemistry",
+       "page": 193
+      },
+      {
+       "number": "16.7",
+       "title": "Forensic Chemistry",
+       "page": 194
+      },
+      {
+       "number": "16.8",
+       "title": "Applications of Applied Chemistry",
+       "page": 195
+      }
+     ]
+    },
+    {
+     "key": "science-17",
+     "number": 17,
+     "title": "Animal Kingdom",
+     "section": "Biology",
+     "branch": "Zoology",
+     "page_start": 199,
+     "page_end": 209,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Biology/Zoology/chapter_17_animal_kingdom/chapter_17_animal_kingdom.json",
+     "topics": [
+      {
+       "number": "17.1",
+       "title": "Classification of Living Organisms",
+       "page": 199
+      },
+      {
+       "number": "17.2",
+       "title": "Invertebrata",
+       "page": 202
+      },
+      {
+       "number": "17.3",
+       "title": "Chordata",
+       "page": 204
+      }
+     ]
+    },
+    {
+     "key": "science-18",
+     "number": 18,
+     "title": "Organisation of Tissues",
+     "section": "Biology",
+     "page_start": 210,
+     "page_end": 225,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Biology/chapter_18_organisation_of_tissues/chapter_18_organisation_of_tissues.json",
+     "topics": [
+      {
+       "number": "18.1",
+       "title": "Plant Tissues",
+       "page": 210
+      },
+      {
+       "number": "18.2",
+       "title": "Animal Tissues",
+       "page": 214
+      },
+      {
+       "number": "18.3",
+       "title": "Cell Division",
+       "page": 219
+      }
+     ]
+    },
+    {
+     "key": "science-19",
+     "number": 19,
+     "title": "Plant Physiology",
+     "section": "Biology",
+     "branch": "Botany",
+     "page_start": 226,
+     "page_end": 232,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Biology/Botany/chapter_19_plant_physiology/chapter_19_plant_physiology.json",
+     "topics": [
+      {
+       "number": "19.1",
+       "title": "Tropism in Plants",
+       "page": 226
+      },
+      {
+       "number": "19.2",
+       "title": "Nastic Movements",
+       "page": 227
+      },
+      {
+       "number": "19.3",
+       "title": "Photosynthesis",
+       "page": 228
+      },
+      {
+       "number": "19.4",
+       "title": "Transpiration",
+       "page": 229
+      }
+     ]
+    },
+    {
+     "key": "science-20",
+     "number": 20,
+     "title": "Organ Systems in Animals",
+     "section": "Biology",
+     "branch": "Zoology",
+     "page_start": 233,
+     "page_end": 246,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Biology/Zoology/chapter_20_organ_systems_in_animals/chapter_20_organ_systems_in_animals.json",
+     "topics": [
+      {
+       "number": "20.1",
+       "title": "Human Digestive System",
+       "page": 234
+      },
+      {
+       "number": "20.2",
+       "title": "Human Excretory System",
+       "page": 239
+      },
+      {
+       "number": "20.3",
+       "title": "Human Reproductive System",
+       "page": 241
+      }
+     ]
+    },
+    {
+     "key": "science-21",
+     "number": 21,
+     "title": "Nutrition and Health",
+     "section": "Biology",
+     "branch": "Zoology",
+     "page_start": 247,
+     "page_end": 257,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Biology/Zoology/chapter_21_nutrition_and_health/chapter_21_nutrition_and_health.json",
+     "topics": [
+      {
+       "number": "21.1",
+       "title": "Classes of Nutrients",
+       "page": 247
+      },
+      {
+       "number": "21.2",
+       "title": "Protein Energy Malnutrition (PEM)",
+       "page": 248
+      },
+      {
+       "number": "21.3",
+       "title": "Food Hygiene",
+       "page": 250
+      },
+      {
+       "number": "21.4",
+       "title": "Food Preservation",
+       "page": 250
+      },
+      {
+       "number": "21.5",
+       "title": "Food Adulteration",
+       "page": 252
+      },
+      {
+       "number": "21.6",
+       "title": "Food Quality Control",
+       "page": 252
+      }
+     ]
+    },
+    {
+     "key": "science-22",
+     "number": 22,
+     "title": "World of Microbes",
+     "section": "Biology",
+     "branch": "Botany",
+     "page_start": 258,
+     "page_end": 272,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Biology/Botany/chapter_22_world_of_microbes/chapter_22_world_of_microbes.json",
+     "topics": [
+      {
+       "number": "22.1",
+       "title": "Microbes and their Types",
+       "page": 258
+      },
+      {
+       "number": "22.2",
+       "title": "Applications of Microbes",
+       "page": 261
+      },
+      {
+       "number": "22.3",
+       "title": "Microbes and Diseases",
+       "page": 262
+      },
+      {
+       "number": "22.4",
+       "title": "Airborne Diseases",
+       "page": 263
+      },
+      {
+       "number": "22.5",
+       "title": "Waterborne Diseases",
+       "page": 264
+      },
+      {
+       "number": "22.6",
+       "title": "Vector Borne Diseases",
+       "page": 265
+      },
+      {
+       "number": "22.7",
+       "title": "Diseases Transmitted by Animals",
+       "page": 266
+      },
+      {
+       "number": "22.8",
+       "title": "Sexually Transmitted Diseases",
+       "page": 267
+      },
+      {
+       "number": "22.9",
+       "title": "Immunization",
+       "page": 268
+      }
+     ]
+    },
+    {
+     "key": "science-23",
+     "number": 23,
+     "title": "Economic Biology",
+     "section": "Biology",
+     "page_start": 273,
+     "page_end": 289,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Biology/chapter_23_economic_biology/chapter_23_economic_biology.json",
+     "topics": [
+      {
+       "number": "23.1",
+       "title": "Horticulture",
+       "page": 273
+      },
+      {
+       "number": "23.2",
+       "title": "Manuring (Biomanuring)",
+       "page": 275
+      },
+      {
+       "number": "23.3",
+       "title": "Biofertilizers",
+       "page": 275
+      },
+      {
+       "number": "23.4",
+       "title": "Medicinal Plants",
+       "page": 276
+      },
+      {
+       "number": "23.5",
+       "title": "Mushroom Cultivation",
+       "page": 277
+      },
+      {
+       "number": "23.6",
+       "title": "Hydroponics",
+       "page": 278
+      },
+      {
+       "number": "23.7",
+       "title": "Aeroponics",
+       "page": 278
+      },
+      {
+       "number": "23.8",
+       "title": "Aquaponics",
+       "page": 278
+      },
+      {
+       "number": "23.9",
+       "title": "Dairy Farming",
+       "page": 279
+      },
+      {
+       "number": "23.10",
+       "title": "Aquaculture",
+       "page": 280
+      },
+      {
+       "number": "23.11",
+       "title": "Pisciculture",
+       "page": 281
+      },
+      {
+       "number": "23.12",
+       "title": "Prawn Culture",
+       "page": 282
+      },
+      {
+       "number": "23.13",
+       "title": "Vermitechnology",
+       "page": 283
+      },
+      {
+       "number": "23.14",
+       "title": "Apiculture",
+       "page": 285
+      }
+     ]
+    },
+    {
+     "key": "science-24",
+     "number": 24,
+     "title": "Environmental Science",
+     "section": "Biology",
+     "page_start": 290,
+     "page_end": 301,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Biology/chapter_24_environmental_science/chapter_24_environmental_science.json",
+     "topics": [
+      {
+       "number": "24.1",
+       "title": "Biogeochemical Cycles",
+       "page": 290
+      },
+      {
+       "number": "24.2",
+       "title": "Adaptations of Plants",
+       "page": 294
+      },
+      {
+       "number": "24.3",
+       "title": "Adaptations of Animals",
+       "page": 295
+      },
+      {
+       "number": "24.4",
+       "title": "Water Conservation",
+       "page": 296
+      },
+      {
+       "number": "24.5",
+       "title": "Farm Ponds",
+       "page": 297
+      },
+      {
+       "number": "24.6",
+       "title": "Water Recycling",
+       "page": 297
+      },
+      {
+       "number": "24.7",
+       "title": "IUCN (International Union for Conservation of Nature and Natural Resources)",
+       "page": 298
+      }
+     ]
+    },
+    {
+     "key": "science-25",
+     "number": 25,
+     "title": "Computer – LibreOffice Impress",
+     "section": "Computer Science",
+     "page_start": 302,
+     "page_end": 308,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Science/Computer_Science/chapter_25_computer_libreoffice_impress/chapter_25_computer_libreoffice_impress.json",
+     "topics": [
+      {
+       "number": "25.1",
+       "title": "Presentation",
+       "page": 302
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "social",
+   "name": "Social Science",
+   "chapters": [
+    {
+     "key": "social-01",
+     "number": 1,
+     "title": "Evolution of Humans and Society - Prehistoric Period",
+     "section": "History",
+     "page_start": 1,
+     "page_end": 15,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_01_evolution_of_humans_and_society_prehistoric_period/chapter_01_evolution_of_humans_and_society_prehistoric_period.json",
+     "topics": [
+      {
+       "number": "1.1",
+       "title": "Origin of the Earth and the Geological Ages",
+       "page": 1
+      },
+      {
+       "number": "1.2",
+       "title": "Human Enquiries into the Past and Origin of the World",
+       "page": 2
+      },
+      {
+       "number": "1.3",
+       "title": "Prehistory: From Australopithecus through Homo erectus to Homo sapiens",
+       "page": 3
+      },
+      {
+       "number": "1.4",
+       "title": "Prehistoric Tamilagam",
+       "page": 7
+      }
+     ]
+    },
+    {
+     "key": "social-02",
+     "number": 2,
+     "title": "Ancient Civilisations",
+     "section": "History",
+     "page_start": 16,
+     "page_end": 32,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_02_ancient_civilisations/chapter_02_ancient_civilisations.json",
+     "topics": [
+      {
+       "number": "2.1",
+       "title": "Ancient Civilisations",
+       "page": 16
+      },
+      {
+       "number": "2.2",
+       "title": "The Egyptian Civilisation",
+       "page": 16
+      },
+      {
+       "number": "2.3",
+       "title": "The Mesopotamian Civilisations",
+       "page": 20
+      },
+      {
+       "number": "2.4",
+       "title": "The Chinese Civilisation",
+       "page": 23
+      },
+      {
+       "number": "2.5",
+       "title": "Indus Civilisation",
+       "page": 25
+      }
+     ]
+    },
+    {
+     "key": "social-03",
+     "number": 3,
+     "title": "Early Tamil Society and Culture",
+     "section": "History",
+     "page_start": 33,
+     "page_end": 52,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_03_early_tamil_society_and_culture/chapter_03_early_tamil_society_and_culture.json",
+     "topics": [
+      {
+       "number": "3.1",
+       "title": "Sources for the study of early Tamil society",
+       "page": 33
+      },
+      {
+       "number": "3.2",
+       "title": "The Sangam Age",
+       "page": 37
+      },
+      {
+       "number": "3.3",
+       "title": "Sangam Age Polity: Political Powers of Tamilagam",
+       "page": 38
+      },
+      {
+       "number": "3.4",
+       "title": "Society in Sangam Age",
+       "page": 40
+      },
+      {
+       "number": "3.5",
+       "title": "Economy",
+       "page": 41
+      },
+      {
+       "number": "3.6",
+       "title": "Emergence of towns and ports",
+       "page": 44
+      },
+      {
+       "number": "3.7",
+       "title": "Faith and Belief System",
+       "page": 44
+      },
+      {
+       "number": "3.8",
+       "title": "Fine Arts",
+       "page": 45
+      }
+     ]
+    },
+    {
+     "key": "social-04",
+     "number": 4,
+     "title": "Intellectual Awakening and Socio-Political Changes",
+     "section": "History",
+     "page_start": 53,
+     "page_end": 65,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_04_intellectual_awakening_and_socio_political_changes/chapter_04_intellectual_awakening_and_socio_political_changes.json",
+     "topics": [
+      {
+       "number": "4.1",
+       "title": "Religion in the Sixth Century BC (BCE)",
+       "page": 53
+      },
+      {
+       "number": "4.2",
+       "title": "Confucianism and Taoism",
+       "page": 53
+      },
+      {
+       "number": "4.3",
+       "title": "Zoroastrianism",
+       "page": 55
+      },
+      {
+       "number": "4.4",
+       "title": "Impact of Iron Technology in India",
+       "page": 55
+      },
+      {
+       "number": "4.5",
+       "title": "Religion: Post-Rig Vedic",
+       "page": 56
+      },
+      {
+       "number": "4.6",
+       "title": "Jainism and Buddhism",
+       "page": 56
+      },
+      {
+       "number": "4.7",
+       "title": "Other Heterodox Sect",
+       "page": 59
+      },
+      {
+       "number": "4.8",
+       "title": "Rise of Kingdoms",
+       "page": 59
+      },
+      {
+       "number": "4.9",
+       "title": "Mauryan Empire: State and Society",
+       "page": 61
+      }
+     ]
+    },
+    {
+     "key": "social-05",
+     "number": 5,
+     "title": "The Classical World",
+     "section": "History",
+     "page_start": 66,
+     "page_end": 76,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_05_the_classical_world/chapter_05_the_classical_world.json",
+     "topics": [
+      {
+       "number": "5.1",
+       "title": "Greece: The Hellenic World",
+       "page": 66
+      },
+      {
+       "number": "5.2",
+       "title": "Rome: The Hellenistic World",
+       "page": 68
+      },
+      {
+       "number": "5.3",
+       "title": "Empire Building in East Asia: China",
+       "page": 71
+      },
+      {
+       "number": "5.4",
+       "title": "Rise of Christianity",
+       "page": 72
+      },
+      {
+       "number": "5.5",
+       "title": "Byzantium",
+       "page": 72
+      }
+     ]
+    },
+    {
+     "key": "social-06",
+     "number": 6,
+     "title": "The Middle Ages",
+     "section": "History",
+     "page_start": 77,
+     "page_end": 87,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_06_the_middle_ages/chapter_06_the_middle_ages.json",
+     "topics": [
+      {
+       "number": "6.1",
+       "title": "China: Tang Dynasty (618–907 A.D. (C.E.))",
+       "page": 78
+      },
+      {
+       "number": "6.2",
+       "title": "Japan",
+       "page": 79
+      },
+      {
+       "number": "6.3",
+       "title": "Islam and the Rise of Islamic Empires",
+       "page": 80
+      },
+      {
+       "number": "6.4",
+       "title": "Ottoman Empire",
+       "page": 83
+      },
+      {
+       "number": "6.5",
+       "title": "Feudalism",
+       "page": 83
+      }
+     ]
+    },
+    {
+     "key": "social-07",
+     "number": 7,
+     "title": "State and Society in Medieval India",
+     "section": "History",
+     "page_start": 88,
+     "page_end": 100,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_07_state_and_society_in_medieval_india/chapter_07_state_and_society_in_medieval_india.json",
+     "topics": [
+      {
+       "number": "7.1",
+       "title": "Political Changes (1000–1700)",
+       "page": 89
+      },
+      {
+       "number": "7.2",
+       "title": "Impact on Polity",
+       "page": 92
+      },
+      {
+       "number": "7.3",
+       "title": "Society",
+       "page": 93
+      },
+      {
+       "number": "7.4",
+       "title": "Culture",
+       "page": 94
+      },
+      {
+       "number": "7.5",
+       "title": "Economy",
+       "page": 95
+      },
+      {
+       "number": "7.6",
+       "title": "Urbanization",
+       "page": 97
+      }
+     ]
+    },
+    {
+     "key": "social-08",
+     "number": 8,
+     "title": "The Beginning of the Modern Age",
+     "section": "History",
+     "page_start": 101,
+     "page_end": 112,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_08_the_beginning_of_the_modern_age/chapter_08_the_beginning_of_the_modern_age.json",
+     "topics": [
+      {
+       "number": "8.1",
+       "title": "Causative Factors",
+       "page": 101
+      },
+      {
+       "number": "8.2",
+       "title": "Renaissance",
+       "page": 102
+      },
+      {
+       "number": "8.3",
+       "title": "Reformation",
+       "page": 104
+      },
+      {
+       "number": "8.4",
+       "title": "Counter Reformation",
+       "page": 106
+      },
+      {
+       "number": "8.5",
+       "title": "Geographical Discoveries",
+       "page": 106
+      },
+      {
+       "number": "8.6",
+       "title": "Impact of Geographical Discoveries",
+       "page": 108
+      }
+     ]
+    },
+    {
+     "key": "social-09",
+     "number": 9,
+     "title": "The Age of Revolutions",
+     "section": "History",
+     "page_start": 113,
+     "page_end": 129,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_09_the_age_of_revolutions/chapter_09_the_age_of_revolutions.json",
+     "topics": [
+      {
+       "number": "9.1",
+       "title": "American War of Independence",
+       "page": 114
+      },
+      {
+       "number": "9.2",
+       "title": "The French Revolution",
+       "page": 119
+      }
+     ]
+    },
+    {
+     "key": "social-10",
+     "number": 10,
+     "title": "Industrial Revolution",
+     "section": "History",
+     "page_start": 130,
+     "page_end": 141,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_10_industrial_revolution/chapter_10_industrial_revolution.json",
+     "topics": [
+      {
+       "number": "10.1",
+       "title": "Attributes of Industrial Revolution",
+       "page": 131
+      },
+      {
+       "number": "10.2",
+       "title": "Effects of Industrial Revolution in England",
+       "page": 133
+      },
+      {
+       "number": "10.3",
+       "title": "Spread of Industrial Revolution",
+       "page": 134
+      },
+      {
+       "number": "10.4",
+       "title": "Second Industrial Revolution in United States of America",
+       "page": 136
+      },
+      {
+       "number": "10.5",
+       "title": "Working Class Strikes",
+       "page": 137
+      },
+      {
+       "number": "10.6",
+       "title": "Important Inventions of the Industrial Revolution Era",
+       "page": 137
+      },
+      {
+       "number": "10.7",
+       "title": "Impact of Industrial Revolution in India",
+       "page": 138
+      }
+     ]
+    },
+    {
+     "key": "social-11",
+     "number": 11,
+     "title": "Colonialism in Asia and Africa",
+     "section": "History",
+     "page_start": 142,
+     "page_end": 155,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/History/chapter_11_colonialism_in_asia_and_africa/chapter_11_colonialism_in_asia_and_africa.json",
+     "topics": [
+      {
+       "number": "11.1",
+       "title": "Colonisation of Asia (South East Asia)",
+       "page": 143
+      },
+      {
+       "number": "11.2",
+       "title": "Colonisation of Africa",
+       "page": 145
+      },
+      {
+       "number": "11.3",
+       "title": "Colonisation of India",
+       "page": 146
+      },
+      {
+       "number": "11.4",
+       "title": "Economic Impact of British Rule",
+       "page": 148
+      }
+     ]
+    },
+    {
+     "key": "social-12",
+     "number": 1,
+     "title": "Lithosphere – I Endogenetic Processes",
+     "section": "Geography",
+     "page_start": 157,
+     "page_end": 166,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Geography/chapter_01_lithosphere_i_endogenetic_processes/chapter_01_lithosphere_i_endogenetic_processes.json",
+     "topics": [
+      {
+       "number": "1.1",
+       "title": "Spheres of the Earth",
+       "page": 157
+      },
+      {
+       "number": "1.2",
+       "title": "Structure of the Earth",
+       "page": 157
+      },
+      {
+       "number": "1.3",
+       "title": "Rocks",
+       "page": 159
+      },
+      {
+       "number": "1.4",
+       "title": "Geomorphic Processes",
+       "page": 160
+      }
+     ]
+    },
+    {
+     "key": "social-13",
+     "number": 2,
+     "title": "Lithosphere – II Exogenetic Processes",
+     "section": "Geography",
+     "page_start": 167,
+     "page_end": 179,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Geography/chapter_02_lithosphere_ii_exogenetic_processes/chapter_02_lithosphere_ii_exogenetic_processes.json",
+     "topics": [
+      {
+       "number": "2.1",
+       "title": "Weathering",
+       "page": 167
+      },
+      {
+       "number": "2.2",
+       "title": "Gradation",
+       "page": 169
+      }
+     ]
+    },
+    {
+     "key": "social-14",
+     "number": 3,
+     "title": "Atmosphere",
+     "section": "Geography",
+     "page_start": 180,
+     "page_end": 191,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Geography/chapter_03_atmosphere/chapter_03_atmosphere.json",
+     "topics": [
+      {
+       "number": "3.1",
+       "title": "Composition of the Atmosphere",
+       "page": 180
+      },
+      {
+       "number": "3.2",
+       "title": "Structure of the Atmosphere",
+       "page": 180
+      },
+      {
+       "number": "3.3",
+       "title": "Weather and Climate",
+       "page": 181
+      },
+      {
+       "number": "3.4",
+       "title": "Winds",
+       "page": 184
+      },
+      {
+       "number": "3.5",
+       "title": "Clouds",
+       "page": 186
+      },
+      {
+       "number": "3.6",
+       "title": "Rainfall",
+       "page": 188
+      },
+      {
+       "number": "3.7",
+       "title": "Humidity",
+       "page": 189
+      }
+     ]
+    },
+    {
+     "key": "social-15",
+     "number": 4,
+     "title": "Hydrosphere",
+     "section": "Geography",
+     "page_start": 192,
+     "page_end": 201,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Geography/chapter_04_hydrosphere/chapter_04_hydrosphere.json",
+     "topics": [
+      {
+       "number": "4.1",
+       "title": "Hydrosphere",
+       "page": 192
+      },
+      {
+       "number": "4.2",
+       "title": "Hydrological Cycle",
+       "page": 192
+      },
+      {
+       "number": "4.3",
+       "title": "Fresh Water",
+       "page": 193
+      },
+      {
+       "number": "4.4",
+       "title": "Oceans",
+       "page": 193
+      },
+      {
+       "number": "4.5",
+       "title": "Marine Resources",
+       "page": 197
+      }
+     ]
+    },
+    {
+     "key": "social-16",
+     "number": 5,
+     "title": "Biosphere",
+     "section": "Geography",
+     "page_start": 202,
+     "page_end": 209,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Geography/chapter_05_biosphere/chapter_05_biosphere.json",
+     "topics": [
+      {
+       "number": "5.1",
+       "title": "Ecosystem",
+       "page": 202
+      },
+      {
+       "number": "5.2",
+       "title": "Biodiversity",
+       "page": 204
+      },
+      {
+       "number": "5.3",
+       "title": "Biomes",
+       "page": 204
+      }
+     ]
+    },
+    {
+     "key": "social-17",
+     "number": 6,
+     "title": "Man and Environment",
+     "section": "Geography",
+     "page_start": 210,
+     "page_end": 219,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Geography/chapter_06_man_and_environment/chapter_06_man_and_environment.json",
+     "topics": [
+      {
+       "number": "6.1",
+       "title": "Man and Environment",
+       "page": 210
+      },
+      {
+       "number": "6.2",
+       "title": "Population",
+       "page": 211
+      },
+      {
+       "number": "6.3",
+       "title": "Human Settlements",
+       "page": 213
+      },
+      {
+       "number": "6.4",
+       "title": "Economic Activities",
+       "page": 215
+      },
+      {
+       "number": "6.5",
+       "title": "Environmental Issues",
+       "page": 215
+      },
+      {
+       "number": "6.6",
+       "title": "Sustainable Development",
+       "page": 216
+      }
+     ]
+    },
+    {
+     "key": "social-18",
+     "number": 7,
+     "title": "Mapping Skills",
+     "section": "Geography",
+     "page_start": 220,
+     "page_end": 229,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Geography/chapter_07_mapping_skills/chapter_07_mapping_skills.json",
+     "topics": [
+      {
+       "number": "7.1",
+       "title": "Map as a Tool",
+       "page": 220
+      },
+      {
+       "number": "7.2",
+       "title": "Remote Sensing as a Source of Map Data",
+       "page": 224
+      },
+      {
+       "number": "7.3",
+       "title": "Bhuvan",
+       "page": 226
+      }
+     ]
+    },
+    {
+     "key": "social-19",
+     "number": 8,
+     "title": "Disaster Management: Responding to Disasters",
+     "section": "Geography",
+     "page_start": 230,
+     "page_end": 236,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Geography/chapter_08_disaster_management_responding_to_disasters/chapter_08_disaster_management_responding_to_disasters.json",
+     "topics": [
+      {
+       "number": "8.1",
+       "title": "Disaster Response",
+       "page": 230
+      }
+     ]
+    },
+    {
+     "key": "social-20",
+     "number": 1,
+     "title": "Forms of Government and Democracy",
+     "section": "Civics",
+     "page_start": 238,
+     "page_end": 245,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Civics/chapter_01_forms_of_government_and_democracy/chapter_01_forms_of_government_and_democracy.json",
+     "topics": [
+      {
+       "number": "1.1",
+       "title": "Forms of Government",
+       "page": 238
+      },
+      {
+       "number": "1.2",
+       "title": "What is Democracy?",
+       "page": 239
+      }
+     ]
+    },
+    {
+     "key": "social-21",
+     "number": 2,
+     "title": "Election, Political Parties and Pressure Groups",
+     "section": "Civics",
+     "page_start": 246,
+     "page_end": 252,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Civics/chapter_02_election_political_parties_and_pressure_groups/chapter_02_election_political_parties_and_pressure_groups.json",
+     "topics": [
+      {
+       "number": "2.1",
+       "title": "Electoral System in India",
+       "page": 246
+      },
+      {
+       "number": "2.2",
+       "title": "Political Parties",
+       "page": 248
+      },
+      {
+       "number": "2.3",
+       "title": "Pressure Groups",
+       "page": 249
+      },
+      {
+       "number": "2.4",
+       "title": "Mobilisation and People’s Participation",
+       "page": 251
+      }
+     ]
+    },
+    {
+     "key": "social-22",
+     "number": 3,
+     "title": "Human Rights",
+     "section": "Civics",
+     "page_start": 253,
+     "page_end": 264,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Civics/chapter_03_human_rights/chapter_03_human_rights.json",
+     "topics": [
+      {
+       "number": "3.1",
+       "title": "What are Human Rights?",
+       "page": 254
+      },
+      {
+       "number": "3.2",
+       "title": "Universal Declaration of Human Rights (UDHR)",
+       "page": 254
+      },
+      {
+       "number": "3.3",
+       "title": "Fundamental Rights in India",
+       "page": 255
+      },
+      {
+       "number": "3.4",
+       "title": "Fundamental Duties",
+       "page": 257
+      },
+      {
+       "number": "3.5",
+       "title": "National Human Rights Commission",
+       "page": 257
+      },
+      {
+       "number": "3.6",
+       "title": "State Human Rights Commission (SHRC)",
+       "page": 258
+      }
+     ]
+    },
+    {
+     "key": "social-23",
+     "number": 4,
+     "title": "Forms of Government",
+     "section": "Civics",
+     "page_start": 265,
+     "page_end": 270,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Civics/chapter_04_forms_of_government/chapter_04_forms_of_government.json",
+     "topics": [
+      {
+       "number": "4.1",
+       "title": "Meaning",
+       "page": 266
+      },
+      {
+       "number": "4.2",
+       "title": "TYPES OF CONSTITUTION",
+       "page": 266
+      }
+     ]
+    },
+    {
+     "key": "social-24",
+     "number": 5,
+     "title": "Local Self Government",
+     "section": "Civics",
+     "page_start": 271,
+     "page_end": 278,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Civics/chapter_05_local_self_government/chapter_05_local_self_government.json",
+     "topics": [
+      {
+       "number": "5.1",
+       "title": "Meaning of Local Self Government",
+       "page": 271
+      },
+      {
+       "number": "5.2",
+       "title": "Historical Background",
+       "page": 271
+      },
+      {
+       "number": "5.3",
+       "title": "Local Self Governments since Independence",
+       "page": 272
+      },
+      {
+       "number": "5.4",
+       "title": "Village Panchayat",
+       "page": 273
+      }
+     ]
+    },
+    {
+     "key": "social-25",
+     "number": 6,
+     "title": "Road Safety",
+     "section": "Civics",
+     "page_start": 279,
+     "page_end": 283,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Civics/chapter_06_road_safety/chapter_06_road_safety.json",
+     "topics": [
+      {
+       "title": "DIFFERENT FACTORS TO ROAD ACCIDENTS",
+       "page": 280
+      },
+      {
+       "title": "Direct Consequences of Accidents",
+       "page": 281
+      },
+      {
+       "title": "Preventive measures for accidents",
+       "page": 281
+      },
+      {
+       "title": "Rules to Ensure Road Safety for children",
+       "page": 282
+      }
+     ]
+    },
+    {
+     "key": "social-26",
+     "number": 1,
+     "title": "Understanding Development: Perspectives, Measurement and Sustainability",
+     "section": "Economics",
+     "page_start": 285,
+     "page_end": 292,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Economics/chapter_01_understanding_development_perspectives_measurement_and_sustainability/chapter_01_understanding_development_perspectives_measurement_and_sustainability.json",
+     "topics": [
+      {
+       "number": "1.1",
+       "title": "Different Perspectives About Development",
+       "page": 285
+      },
+      {
+       "number": "1.2",
+       "title": "Indicators of Economic Development",
+       "page": 286
+      },
+      {
+       "number": "1.3",
+       "title": "Sustainability of Development",
+       "page": 287
+      },
+      {
+       "number": "1.4",
+       "title": "Policies for Sustainable Development",
+       "page": 288
+      },
+      {
+       "number": "1.5",
+       "title": "Environmental Policies in India",
+       "page": 289
+      }
+     ]
+    },
+    {
+     "key": "social-27",
+     "number": 2,
+     "title": "Employment in India and Tamil Nadu",
+     "section": "Economics",
+     "page_start": 293,
+     "page_end": 299,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Economics/chapter_02_employment_in_india_and_tamil_nadu/chapter_02_employment_in_india_and_tamil_nadu.json",
+     "topics": [
+      {
+       "number": "2.1",
+       "title": "Employment Structure in India",
+       "page": 293
+      },
+      {
+       "number": "2.2",
+       "title": "Types of Employment: Organised and Unorganised Sectors",
+       "page": 294
+      },
+      {
+       "number": "2.3",
+       "title": "Employment Pattern",
+       "page": 295
+      }
+     ]
+    },
+    {
+     "key": "social-28",
+     "number": 3,
+     "title": "Money and Credit",
+     "section": "Economics",
+     "page_start": 300,
+     "page_end": 306,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Economics/chapter_03_money_and_credit/chapter_03_money_and_credit.json",
+     "topics": [
+      {
+       "number": "3.1",
+       "title": "Barter System",
+       "page": 300
+      },
+      {
+       "number": "3.2",
+       "title": "Coins",
+       "page": 301
+      },
+      {
+       "number": "3.3",
+       "title": "Natural Money",
+       "page": 301
+      },
+      {
+       "number": "3.4",
+       "title": "Paper Money",
+       "page": 301
+      },
+      {
+       "number": "3.5",
+       "title": "Electronic Transactions",
+       "page": 303
+      },
+      {
+       "number": "3.6",
+       "title": "Role of the Reserve Bank of India",
+       "page": 303
+      },
+      {
+       "number": "3.7",
+       "title": "Relationship between Money and Prices",
+       "page": 304
+      },
+      {
+       "number": "3.8",
+       "title": "Functions of Money",
+       "page": 304
+      },
+      {
+       "number": "3.9",
+       "title": "Credit",
+       "page": 305
+      }
+     ]
+    },
+    {
+     "key": "social-29",
+     "number": 4,
+     "title": "Agriculture in Tamil Nadu",
+     "section": "Economics",
+     "page_start": 307,
+     "page_end": 312,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Economics/chapter_04_agriculture_in_tamil_nadu/chapter_04_agriculture_in_tamil_nadu.json",
+     "topics": [
+      {
+       "number": "4.1",
+       "title": "Sectors of people involved in agricultural activities",
+       "page": 307
+      },
+      {
+       "number": "4.2",
+       "title": "Types of land usage",
+       "page": 308
+      },
+      {
+       "number": "4.3",
+       "title": "Water Resource for Agriculture",
+       "page": 308
+      },
+      {
+       "number": "4.4",
+       "title": "Irrigation and Crop types",
+       "page": 309
+      },
+      {
+       "number": "4.5",
+       "title": "Decadal growth in agricultural production",
+       "page": 310
+      },
+      {
+       "number": "4.6",
+       "title": "The yield of productive crops",
+       "page": 310
+      }
+     ]
+    },
+    {
+     "key": "social-30",
+     "number": 5,
+     "title": "Migration",
+     "section": "Economics",
+     "page_start": 313,
+     "page_end": 318,
+     "source_file": "kids_ai_project/TN_StateBoard_Dataset/Class 9/Social_Science/Economics/chapter_05_migration/chapter_05_migration.json",
+     "topics": [
+      {
+       "number": "5.1",
+       "title": "Extent of migration in India and Tamil Nadu",
+       "page": 313
+      },
+      {
+       "number": "5.2",
+       "title": "Factors underlying migration",
+       "page": 315
+      },
+      {
+       "number": "5.3",
+       "title": "Migration Policies",
+       "page": 316
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

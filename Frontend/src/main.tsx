@@ -1,139 +1,56 @@
-import { useEffect } from "react";
+import "@fontsource/dm-sans/latin-400.css";
+import "@fontsource/dm-sans/latin-500.css";
+import "@fontsource/dm-sans/latin-600.css";
+import "@fontsource/dm-sans/latin-700.css";
+import "@fontsource/lexend/latin-500.css";
+import "@fontsource/lexend/latin-600.css";
+import "@fontsource/noto-sans-tamil/tamil-400.css";
+import "@fontsource/noto-sans-tamil/tamil-600.css";
+import "./styles.css";
+import { lazy, StrictMode, Suspense } from "react";
 import { createRoot } from "react-dom/client";
-import {
-  BrowserRouter,
-  Navigate,
-  Route,
-  Routes,
-  useLocation,
-  useParams,
-} from "react-router-dom";
-import { MotionConfig } from "framer-motion";
-import { AuthProvider } from "./contexts/AuthContext";
-import { Provider, useSession } from "./store/local";
-import { pages } from "./data/catalog";
-import { homeFor } from "./services/auth";
-import { Landing } from "./features/Landing";
-import { Onboarding } from "./features/Public";
-import { ProfilePage } from "./features/ProfilePage";
-import { SyllabiBrowser } from "./features/SyllabiBrowser";
-import { AdminSyllabi } from "./features/AdminSyllabi";
-import { AdminDocuments } from "./features/AdminDocuments";
-import { RequireAdmin, RequireAuth } from "./components/RouteGuards";
-import { studentRoutes } from "./features/students/routes";
-import { Shell } from "./components/Shell";
-import "./styles/base.css";
-import "./styles/public.css";
-import "./styles/workspace.css";
-import "./styles/themes.css";
-import "./styles/dashboards.css";
-import "./styles/landing.css";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { AuthProvider, useAuth } from "./auth/AuthProvider";
+import { Blocked, Setup, VerifyEmail } from "./auth/Gates";
+import { SignIn } from "./auth/SignIn";
+import { Mark } from "./ui/Brand";
 
-function Workspace() {
-  const { classId, page = "home" } = useParams();
-  const { search, hash } = useLocation();
-  const { profile } = useSession();
-  if (!profile) return <Navigate to="/signin" replace />;
-  const entry = studentRoutes.find((r) => r.config.grade === profile.grade);
-  if (!entry) return <Navigate to="/signin" replace />;
-  if (
-    !Object.hasOwn(entry.pages, page) ||
-    (classId && classId !== entry.config.id)
-  )
-    return <Navigate to={homeFor(profile)} replace />;
-  if (!classId)
+const Landing = lazy(() => import("./Landing"));
+const StudentApp = lazy(() => import("./student/StudentApp"));
+const AdminApp = lazy(() => import("./admin/AdminApp"));
+
+const Wait = () => <div className="center" role="status" aria-label="Loading"><Mark size={84} draw /></div>;
+
+function Root() {
+  const { status, account, profile, error } = useAuth();
+  if (status === "loading") return <Wait />;
+  if (status === "error") return <Blocked title="We could not open your account" text={error} retry={() => location.reload()} />;
+  if (status === "signed-out") {
+    // Any other address asks for sign-in and then opens, so shared links still work.
     return (
-      <Navigate
-        replace
-        to={"/explorers/" + entry.config.id + "/" + page + search + hash}
-      />
+      <Routes>
+        <Route path="/" element={<Landing />} />
+        <Route path="/signup" element={<SignIn key="up" mode="up" />} />
+        <Route path="/reset" element={<SignIn key="reset" mode="reset" />} />
+        <Route path="*" element={<SignIn key="in" mode="in" />} />
+      </Routes>
     );
-  const Page = entry.pages[page];
-  return (
-    <Shell key={profile.id} w={profile.world} p={page}>
-      <Page />
-    </Shell>
-  );
+  }
+  if (status === "unverified") return <VerifyEmail />;
+  if (account?.role === "admin") {
+    return <Routes><Route path="/admin/*" element={<AdminApp />} /><Route path="*" element={<Navigate to="/admin/overview" replace />} /></Routes>;
+  }
+  if (!profile?.grade_code) return <Setup />;
+  if (profile.grade_code !== "class-09") {
+    return <Blocked title="Only Class 9 is open now" text="Your account is set to another class, so there is nothing to open here yet." />;
+  }
+  return <StudentApp />;
 }
 
-function App() {
-  const { profile, values } = useSession();
-  const { pathname, hash } = useLocation();
-  const home = profile ? homeFor(profile) : "/";
-  useEffect(() => {
-    const page = pathname.split("/").at(-1) || "";
-    let title = "Sign up";
-    if (pathname === "/") title = "LearnPlay AI";
-    else if (page === "signin") title = "Sign in";
-    else if (Object.hasOwn(pages.explorers, page))
-      title = pages.explorers[page];
-    document.title = title + " · Little Explorers";
-    const target = hash && document.getElementById(hash.slice(1));
-    if (target) target.scrollIntoView();
-    else window.scrollTo(0, 0);
-    window.speechSynthesis?.cancel();
-  }, [pathname, hash]);
-  return (
-    <MotionConfig reducedMotion={values.reducedMotion ? "always" : "user"}>
-      <a className="skip" href="#main">
-        Skip to content
-      </a>
-      <Routes>
-        <Route
-          path="/"
-          element={profile ? <Navigate to={home} replace /> : <Landing />}
-        />
-        <Route path="/signin" element={<Onboarding sign />} />
-        <Route path="/register" element={<Onboarding />} />
-        <Route path="/onboarding/:step" element={<Onboarding />} />
-        <Route path="/login" element={<Navigate to="/signin" replace />} />
-        <Route path="/signup" element={<Navigate to="/register" replace />} />
-        <Route path="/profile-setup" element={<ProfilePage setup />} />
-        <Route
-          path="/profile"
-          element={
-            <RequireAuth>
-              <ProfilePage />
-            </RequireAuth>
-          }
-        />
-        <Route
-          path="/syllabi"
-          element={
-            <RequireAuth>
-              <SyllabiBrowser />
-            </RequireAuth>
-          }
-        />
-        <Route
-          path="/admin/syllabi"
-          element={
-            <RequireAdmin>
-              <AdminSyllabi />
-            </RequireAdmin>
-          }
-        />
-        <Route
-          path="/admin/documents"
-          element={
-            <RequireAdmin>
-              <AdminDocuments />
-            </RequireAdmin>
-          }
-        />
-        <Route path="/explorers/:classId/:page" element={<Workspace />} />
-        <Route path="/explorers/:page" element={<Workspace />} />
-        <Route path="*" element={<Navigate to={home} replace />} />
-      </Routes>
-    </MotionConfig>
-  );
-}
 createRoot(document.getElementById("root")!).render(
-  <BrowserRouter>
-    <AuthProvider>
-      <Provider>
-        <App />
-      </Provider>
-    </AuthProvider>
-  </BrowserRouter>,
+  <StrictMode>
+    <BrowserRouter>
+      <AuthProvider><Suspense fallback={<Wait />}><Root /></Suspense></AuthProvider>
+    </BrowserRouter>
+  </StrictMode>,
 );

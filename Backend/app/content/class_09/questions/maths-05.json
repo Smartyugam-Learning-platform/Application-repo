@@ -1,0 +1,138 @@
+[
+ {
+  "id": "maths-05-q01",
+  "kind": "mcq",
+  "prompt": "If the y-coordinate of a point is zero, then the point always lies ______",
+  "options": [
+   "in the I quadrant",
+   "in the II quadrant",
+   "on x-axis",
+   "on y-axis"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-05-q02",
+  "kind": "mcq",
+  "prompt": "The points (–5, 2) and (2, –5) lie in the ________",
+  "options": [
+   "same quadrant",
+   "II and III quadrant respectively",
+   "II and IV quadrant respectively",
+   "IV and II quadrant respectively"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "(–, +) is the II quadrant and (+, –) is the IV quadrant.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-05-q03",
+  "kind": "mcq",
+  "prompt": "On plotting the points O(0,0), A(3, –4), B(3, 4) and C(0, 4) and joining OA, AB, BC and CO, which of the following figure is obtained?",
+  "options": [
+   "Square",
+   "Rectangle",
+   "Trapezium",
+   "Rhombus"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "AB and CO are both vertical, and the other two sides are not parallel.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-05-q04",
+  "kind": "mcq",
+  "prompt": "If P(–1, 1), Q(3, –4), R(1, –1), S(–2, –3) and T(–4, 4) are plotted on a graph paper, then the points in the fourth quadrant are __________",
+  "options": [
+   "P and T",
+   "Q and R",
+   "only S",
+   "P and Q"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "In the fourth quadrant x is positive and y is negative.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-05-q05",
+  "kind": "mcq",
+  "prompt": "The point whose ordinate is 4 and which lies on the y-axis is _______________",
+  "options": [
+   "(4, 0)",
+   "(0, 4)",
+   "(1, 4)",
+   "(4, 2)"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "On the y-axis the x-coordinate is 0.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-05-q07",
+  "kind": "mcq",
+  "prompt": "If the points A (2,0), B (–6,0), C (3, a–3) lie on the x-axis then the value of a is _____",
+  "options": [
+   "0",
+   "2",
+   "3",
+   "–6"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "On the x-axis the y-coordinate is 0, so a – 3 = 0.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-05-q08",
+  "kind": "mcq",
+  "prompt": "If (x+2, 4) = (5, y–2), then the coordinates (x, y) are _____",
+  "options": [
+   "(7, 12)",
+   "(6, 3)",
+   "(3, 6)",
+   "(2, 1)"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": "x + 2 = 5 and y – 2 = 4.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-05-q11",
+  "kind": "mcq",
+  "prompt": "The coordinates of the point C dividing the line segment joining the points P(2,4) and Q(5,7) internally in the ratio 2:1 is",
+  "options": [
+   "(7/2, 11/2)",
+   "(3, 5)",
+   "(4, 4)",
+   "(4, 6)"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": "((2×5 + 2) ÷ 3, (2×7 + 4) ÷ 3) = (4, 6).",
+  "marks": 1,
+  "page": null
+ }
+]

@@ -20,6 +20,8 @@ class StudentProfile(Base):
 	grade_code: Mapped[str | None] = mapped_column(String(20), nullable=True)
 	board: Mapped[str | None] = mapped_column(String(100), nullable=True)
 	language: Mapped[str | None] = mapped_column(String(32), nullable=True)
+	nickname: Mapped[str | None] = mapped_column(String(80), nullable=True)
+	school: Mapped[str | None] = mapped_column(String(120), nullable=True)
 	updated_at: Mapped[datetime] = mapped_column(
 		DateTime(timezone=True), server_default=func.now(), onupdate=func.now(), nullable=False
 	)

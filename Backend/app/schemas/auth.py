@@ -14,6 +14,7 @@ class UserProfile(BaseModel):
 	id: UUID
 	firebase_uid: str
 	email: str | None
+	display_name: str | None = None
 	role: str
 	created_at: datetime
 

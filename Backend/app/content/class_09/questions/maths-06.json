@@ -1,0 +1,87 @@
+[
+ {
+  "id": "maths-06-q01",
+  "kind": "mcq",
+  "prompt": "If sin 30° = x and cos 60° = y, then x² + y² is",
+  "options": [
+   "1/2",
+   "0",
+   "sin 90°",
+   "cos 90°"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": "(1/2)² + (1/2)² = 1/2.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-06-q02",
+  "kind": "mcq",
+  "prompt": "If tan θ = cot 37°, then the value of θ is",
+  "options": [
+   "37°",
+   "53°",
+   "90°",
+   "1°"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "90° – 37° = 53°.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-06-q03",
+  "kind": "mcq",
+  "prompt": "The value of tan 72° tan 18° is",
+  "options": [
+   "0",
+   "1",
+   "18°",
+   "72°"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "tan 18° = cot 72°, and tan 72° × cot 72° = 1.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-06-q09",
+  "kind": "mcq",
+  "prompt": "The value of tan 1° tan 2° tan 3° ... tan 89° is",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "√3/2"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "The angles pair up as tan θ × tan(90° – θ) = 1, and tan 45° = 1.",
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "maths-06-q10",
+  "kind": "mcq",
+  "prompt": "Given that sin α = 1/2 and cos β = 1/2, then the value of α + β is",
+  "options": [
+   "0°",
+   "90°",
+   "30°",
+   "60°"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": "α = 30° and β = 60°.",
+  "marks": 1,
+  "page": null
+ }
+]

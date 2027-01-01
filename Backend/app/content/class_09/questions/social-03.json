@@ -1,0 +1,87 @@
+[
+ {
+  "id": "social-03-q01",
+  "kind": "mcq",
+  "prompt": "The name of the script used in the Sangam Age",
+  "options": [
+   "English",
+   "Devanagari",
+   "Tamil-Brahmi",
+   "Granta"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-03-q02",
+  "kind": "mcq",
+  "prompt": "The Sri Lankan chronicle composed in the Pali language mentioning about merchants and horse traders from Tamil Nadu",
+  "options": [
+   "Deepa vamsa",
+   "Arthasastra",
+   "Mahavamsa",
+   "Indica"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-03-q03",
+  "kind": "mcq",
+  "prompt": "The notable Chola king credited with bringing forest lands under the plough and developing irrigational facilities",
+  "options": [
+   "Karikalan",
+   "Rajarajan I",
+   "Kulothungan",
+   "Rajendran I"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-03-q04",
+  "kind": "mcq",
+  "prompt": "Inscription that mentions the Cheras",
+  "options": [
+   "Pugalur",
+   "Girnar",
+   "Pulimankombai",
+   "Madurai"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-03-q06",
+  "kind": "mcq",
+  "prompt": "(i) Pathitrupathu speaks about the Pandya kings and their territory. (ii) The Akanaanuru describes the trading activities at Kaveripoompattinum. (iii) The Chola Emblem was the tiger and they issued square copper coins with images of a tiger. (iv) Neythal is a sandy desert region.",
+  "options": [
+   "(i) is correct",
+   "(ii) and (iii) are correct",
+   "(iii) is correct",
+   "(iv) is correct"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

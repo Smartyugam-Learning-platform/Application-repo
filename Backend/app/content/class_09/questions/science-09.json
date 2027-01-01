@@ -1,0 +1,87 @@
+[
+ {
+  "id": "science-09-q01",
+  "kind": "mcq",
+  "prompt": "Who proposed the heliocentric model of the universe?",
+  "options": [
+   "Tycho Brahe",
+   "Nicolaus Copernicus",
+   "Ptolemy",
+   "Archimedes"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-09-q02",
+  "kind": "mcq",
+  "prompt": "Which of the following is not a part of outer solar system?",
+  "options": [
+   "Mercury",
+   "Saturn",
+   "Uranus",
+   "Neptune"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-09-q03",
+  "kind": "mcq",
+  "prompt": "Ceres is a _____",
+  "options": [
+   "Meteor",
+   "Star",
+   "Planet",
+   "Asteroid"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-09-q04",
+  "kind": "mcq",
+  "prompt": "The period of revolution of planet A around the Sun is 8 times that of planet B. How many times is the distance of planet A as great as that of planet B?",
+  "options": [
+   "4",
+   "5",
+   "2",
+   "3"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-09-q05",
+  "kind": "mcq",
+  "prompt": "The Big Bang occurred _____ years ago.",
+  "options": [
+   "13.7 billion",
+   "15 million",
+   "15 billion",
+   "20 million"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

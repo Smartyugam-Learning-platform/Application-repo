@@ -1,0 +1,172 @@
+[
+ {
+  "id": "social-14-q01",
+  "kind": "mcq",
+  "prompt": "_____ is the most important gas for the survival of living organisms.",
+  "options": [
+   "Helium",
+   "carbon-di-oxide",
+   "oxygen",
+   "methane"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q02",
+  "kind": "mcq",
+  "prompt": "The lowest layer of the atmosphere is",
+  "options": [
+   "Troposphere",
+   "Stratosphere",
+   "Exosphere",
+   "Mesosphere"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q03",
+  "kind": "mcq",
+  "prompt": "_____ reflects radio waves.",
+  "options": [
+   "Exosphere",
+   "Ionosphere",
+   "Mesosphere",
+   "Stratosphere"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q04",
+  "kind": "mcq",
+  "prompt": "The process of change of state of water from gaseous to liquid state is called",
+  "options": [
+   "Precipitation",
+   "evaporation",
+   "transpiration",
+   "condensation."
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q05",
+  "kind": "mcq",
+  "prompt": "The _____ is the chief energy source of the Earth.",
+  "options": [
+   "Sun",
+   "Moon",
+   "Stars",
+   "Clouds."
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q06",
+  "kind": "mcq",
+  "prompt": "All types of clouds are found in the",
+  "options": [
+   "Troposphere",
+   "Ionosphere",
+   "Mesosphere",
+   "Exosphere"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q07",
+  "kind": "mcq",
+  "prompt": "_____ clouds are called 'Sheep clouds'",
+  "options": [
+   "Alto-cumulus",
+   "Alto-Stratus",
+   "Nimbo - stratus",
+   "Cirro-stratus."
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q08",
+  "kind": "mcq",
+  "prompt": "The Monsoons are",
+  "options": [
+   "Prevailing winds",
+   "Periodic winds",
+   "local winds",
+   "none of the above."
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q09",
+  "kind": "mcq",
+  "prompt": "Dew in the form of ice crystals is called _____",
+  "options": [
+   "frost",
+   "fog",
+   "mist",
+   "sleet."
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-14-q11",
+  "kind": "mcq",
+  "prompt": "The vertical movement of air is called",
+  "options": [
+   "Wind",
+   "storm",
+   "Air current",
+   "drift."
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

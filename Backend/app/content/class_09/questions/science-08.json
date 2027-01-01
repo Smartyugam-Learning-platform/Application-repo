@@ -1,0 +1,70 @@
+[
+ {
+  "id": "science-08-q01",
+  "kind": "mcq",
+  "prompt": "Which of the following vibrates when a musical note is produced by the cymbals in a orchestra?",
+  "options": [
+   "stretched strings",
+   "stretched membranes",
+   "air columns",
+   "metal plates"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-08-q02",
+  "kind": "mcq",
+  "prompt": "Sound travels in air:",
+  "options": [
+   "if there is no moisture in the atmosphere.",
+   "if particles of medium travel from one place to another.",
+   "if both particles as well as disturbance move from one place to another.",
+   "if disturbance moves."
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-08-q03",
+  "kind": "mcq",
+  "prompt": "A musical instrument is producing continuous note. This note cannot be heard by a person having a normal hearing range. This note must then be passing through",
+  "options": [
+   "wax",
+   "vacuum",
+   "water",
+   "empty vessel"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-08-q05",
+  "kind": "mcq",
+  "prompt": "The sound waves travel faster",
+  "options": [
+   "in liquids",
+   "in gases",
+   "in solids",
+   "in vacuum"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

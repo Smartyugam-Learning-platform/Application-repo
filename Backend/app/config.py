@@ -41,6 +41,13 @@ class Settings(BaseSettings):
 	llm_model: str | None = None
 	llm_api_key: str | None = None
 
+	# Class 9 tutor. Groq allows a limited number of questions a day for each model, so the
+	# next model in the list takes over when one is used up.
+	groq_api_key: str | None = None
+	groq_models: str = "openai/gpt-oss-120b,qwen/qwen3.8-27b,openai/gpt-oss-20b"
+	rag_api_url: str | None = None
+	rag_api_key: str | None = None
+
 	embedding_provider: str = "mock"
 	embedding_base_url: str | None = None
 	embedding_model: str | None = None
@@ -77,6 +84,11 @@ class Settings(BaseSettings):
 	def allowed_origins_list(self) -> list[str]:
 		"""Return comma-separated allowed origins as a normalized list."""
 		return [origin.strip() for origin in self.allowed_origins.split(",") if origin.strip()]
+
+	@property
+	def groq_model_list(self) -> list[str]:
+		"""Return the tutor's models in the order they are tried."""
+		return [model.strip() for model in self.groq_models.split(",") if model.strip()]
 
 	@property
 	def r2_endpoint_url(self) -> str | None:

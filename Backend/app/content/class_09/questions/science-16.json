@@ -1,0 +1,172 @@
+[
+ {
+  "id": "science-16-q01",
+  "kind": "mcq",
+  "prompt": "One Nanometre is",
+  "options": [
+   "10⁻⁷ metre",
+   "10⁻⁸ metre",
+   "10⁻⁶ metre",
+   "10⁻⁹ metre"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q02",
+  "kind": "mcq",
+  "prompt": "The antibiotic Penicillin is obtained from _____",
+  "options": [
+   "plant",
+   "microorganism",
+   "animal",
+   "sunlight"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q03",
+  "kind": "mcq",
+  "prompt": "1% solution of Iodoform is used as",
+  "options": [
+   "antipyretic",
+   "antimalarial",
+   "antiseptic",
+   "antacid"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q04",
+  "kind": "mcq",
+  "prompt": "The cathode of an electrochemical reaction involves _____",
+  "options": [
+   "oxidation",
+   "reduction",
+   "neutralisation",
+   "catenation"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q05",
+  "kind": "mcq",
+  "prompt": "The age of a dead animal can be determined by using an isotope of _____",
+  "options": [
+   "carbon",
+   "iodine",
+   "phosphorous",
+   "oxygen"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q06",
+  "kind": "mcq",
+  "prompt": "Which of the following does not contain natural dyes?",
+  "options": [
+   "Potato",
+   "Beetroot",
+   "Carrot",
+   "Turmeric"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q07",
+  "kind": "mcq",
+  "prompt": "This type of food protect us from deficiency diseases.",
+  "options": [
+   "Carbohydrates",
+   "Vitamins",
+   "Proteins",
+   "Fats"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q08",
+  "kind": "mcq",
+  "prompt": "Radiochemistry deals with",
+  "options": [
+   "oxidants",
+   "batteries",
+   "isotopes",
+   "nanoparticles"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q09",
+  "kind": "mcq",
+  "prompt": "The groups responsible for the colour of an organic compound is called",
+  "options": [
+   "isotopes",
+   "auxochrome",
+   "chromogen",
+   "chromophore"
+  ],
+  "answer": {
+   "index": 3
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-16-q10",
+  "kind": "mcq",
+  "prompt": "Chlorinated hydrocarbons are used as",
+  "options": [
+   "fertilizers",
+   "pesticides",
+   "food colourants",
+   "preservatives"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

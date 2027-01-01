@@ -23,6 +23,7 @@ from app.schemas.learning import (
     StudentProfileUpdate,
     SyllabusOut,
 )
+from app.services import class09_content
 
 
 async def get_profile(db: AsyncSession, user_id: UUID) -> StudentProfileOut | None:
@@ -61,6 +62,16 @@ async def update_profile(
                 code="profile_track_locked",
                 status_code=409,
             )
+    syllabus = class09_content.load_syllabus()
+    if updates.get("grade_code", profile.grade_code) == syllabus.class_code:
+        # Class 9 has one syllabus, so there is no board to choose.
+        if updates.get("board") not in (None, syllabus.board):
+            raise DomainError(
+                f"Only the {syllabus.board} syllabus is available for Class 9.",
+                code="board_unavailable",
+                status_code=422,
+            )
+        updates["board"] = syllabus.board
     for field, value in updates.items():
         setattr(profile, field, value)
     profile.updated_at = datetime.now(timezone.utc)

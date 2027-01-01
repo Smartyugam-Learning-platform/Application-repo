@@ -1,0 +1,138 @@
+[
+ {
+  "id": "science-20-q01",
+  "kind": "mcq",
+  "prompt": "Which of the following is not a salivary gland?",
+  "options": [
+   "Sublingual",
+   "Lachrymal",
+   "Submaxillary",
+   "Parotid"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-20-q02",
+  "kind": "mcq",
+  "prompt": "Stomach of human beings mainly digests _____",
+  "options": [
+   "carbohydrates",
+   "proteins",
+   "fat",
+   "sucrose"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-20-q03",
+  "kind": "mcq",
+  "prompt": "To prevent the entry of food into the trachea, the opening is guarded by _____",
+  "options": [
+   "epiglottis",
+   "glottis",
+   "hard palate",
+   "soft palate"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-20-q04",
+  "kind": "mcq",
+  "prompt": "Bile helps in the digestion of _____",
+  "options": [
+   "proteins",
+   "sugar",
+   "fats",
+   "carbohydrates"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-20-q05",
+  "kind": "mcq",
+  "prompt": "The structural and functional unit of the kidney is _____",
+  "options": [
+   "villi",
+   "liver",
+   "nephron",
+   "ureter"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-20-q06",
+  "kind": "mcq",
+  "prompt": "Which one of the following substance is not a constituent of sweat?",
+  "options": [
+   "Urea",
+   "Protein",
+   "Water",
+   "Salt"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-20-q07",
+  "kind": "mcq",
+  "prompt": "The common passage meant for transporting urine and sperms in male is _____",
+  "options": [
+   "ureter",
+   "urethra",
+   "vas deferens",
+   "scrotum"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "science-20-q08",
+  "kind": "mcq",
+  "prompt": "Which of the following is not a part of female reproductive system?",
+  "options": [
+   "Ovary",
+   "Uterus",
+   "Testes",
+   "Fallopian tube"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]

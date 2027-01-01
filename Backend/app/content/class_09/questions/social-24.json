@@ -1,0 +1,70 @@
+[
+ {
+  "id": "social-24-q01",
+  "kind": "mcq",
+  "prompt": "Which committee was appointed by the planning commission in 1985.",
+  "options": [
+   "Balwant Rai Mehta",
+   "Ashok Mehta",
+   "G V K Rao",
+   "L M Singhvi"
+  ],
+  "answer": {
+   "index": 2
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-24-q02",
+  "kind": "mcq",
+  "prompt": "The Uthiramerur stone inscription show evidences of prevalent local self government during the _____ period in Tamil Nadu.",
+  "options": [
+   "Chola",
+   "Chera",
+   "Pandiya",
+   "Pallava"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-24-q03",
+  "kind": "mcq",
+  "prompt": "The 73rd and 74th constitutional Amendment Acts, was enacted during the year in _____",
+  "options": [
+   "1992",
+   "1995",
+   "1997",
+   "1990"
+  ],
+  "answer": {
+   "index": 0
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ },
+ {
+  "id": "social-24-q04",
+  "kind": "mcq",
+  "prompt": "_____ act as the inspector of Village Panchayat.",
+  "options": [
+   "Commissioner",
+   "District Collector",
+   "Councillors",
+   "Mayor"
+  ],
+  "answer": {
+   "index": 1
+  },
+  "explanation": null,
+  "marks": 1,
+  "page": null
+ }
+]
